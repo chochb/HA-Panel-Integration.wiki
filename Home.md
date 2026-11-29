@@ -11,9 +11,11 @@ Start with the README ([English](https://github.com/chochb/HA-Panel-Integration/
 
 ## Pages
 
-- [Installation](Installation) – Marketplace/HACS, app source, adb, setting up a display
-- [Security](Security) – HA user, display key, adb
-- [Screensaver](Screensaver) – clock, photos, weather, dashboard page
-- [Stargate and uninstall](Stargate-and-Uninstall) – switch back to the Shelly app, uninstall, factory reset
-- [Troubleshooting](Troubleshooting)
-- [Contributing cards](Contributing-Cards) – AI prompt and pull request path for new cards
+- [Installation](https://github.com/chochb/HA-Panel-Integration/wiki/Installation) – Marketplace/HACS, app source, adb, setting up a display
+- [Security](https://github.com/chochb/HA-Panel-Integration/wiki/Security) – HA user, display key, adb
+- [Display settings, zoom, gestures](https://github.com/chochb/HA-Panel-Integration/wiki/Display-Settings) – settings page on the display, zoom, title bar, start page, swipes and gestures
+- [Notifications](https://github.com/chochb/HA-Panel-Integration/wiki/Notifications) – notify service, live activities, mute, actions
+- [Screensaver](https://github.com/chochb/HA-Panel-Integration/wiki/Screensaver) – clock, photos, weather, dashboard page
+- [Stargate and uninstall](https://github.com/chochb/HA-Panel-Integration/wiki/Stargate-and-Uninstall) – switch back to the Shelly app, uninstall, factory reset
+- [Troubleshooting](https://github.com/chochb/HA-Panel-Integration/wiki/Troubleshooting)
+- [Contributing cards](https://github.com/chochb/HA-Panel-Integration/wiki/Contributing-Cards) – AI prompt and pull request path for new cards
