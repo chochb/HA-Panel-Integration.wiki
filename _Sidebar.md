@@ -5,5 +5,7 @@
 - [Notifications](https://github.com/chochb/HA-Panel-Integration/wiki/Notifications)
 - [Screensaver](https://github.com/chochb/HA-Panel-Integration/wiki/Screensaver)
 - [Stargate and uninstall](https://github.com/chochb/HA-Panel-Integration/wiki/Stargate-and-Uninstall)
+- [Beta channel](https://github.com/chochb/HA-Panel-Integration/wiki/Beta-Channel)
 - [Troubleshooting](https://github.com/chochb/HA-Panel-Integration/wiki/Troubleshooting)
 - [Contributing cards](https://github.com/chochb/HA-Panel-Integration/wiki/Contributing-Cards)
+- [Changelog](https://github.com/chochb/HA-Panel-Integration/blob/main/CHANGELOG.md)
