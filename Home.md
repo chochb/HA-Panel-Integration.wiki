@@ -19,5 +19,5 @@ Start with the README ([English](https://github.com/chochb/HA-Panel-Integration/
 - [Screensaver](https://github.com/chochb/HA-Panel-Integration/wiki/Screensaver) – clock, photos, weather images, photo change, dashboard page
 - [Stargate and uninstall](https://github.com/chochb/HA-Panel-Integration/wiki/Stargate-and-Uninstall) – switch back to the Shelly app, uninstall, factory reset
 - [Troubleshooting](https://github.com/chochb/HA-Panel-Integration/wiki/Troubleshooting)
-- [Contributing cards](https://github.com/chochb/HA-Panel-Integration/wiki/Contributing-Cards) – AI prompt and pull request path for new cards
+- [Contributing cards](https://github.com/chochb/HA-Panel-Integration/wiki/Contributing-Cards) – card packages (JSON, no app update), AI prompt and pull request path for new cards
 - Changelog: [app](https://github.com/chochb/HA-Panel/blob/main/CHANGELOG.md) · [integration](https://github.com/chochb/HA-Panel-Integration/blob/main/CHANGELOG.md)
