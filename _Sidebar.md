@@ -3,6 +3,7 @@
 - [Security](https://github.com/chochb/HA-Panel-Integration/wiki/Security)
 - [Display settings, zoom, gestures](https://github.com/chochb/HA-Panel-Integration/wiki/Display-Settings)
 - [Notifications](https://github.com/chochb/HA-Panel-Integration/wiki/Notifications)
+- [Screen control](https://github.com/chochb/HA-Panel-Integration/wiki/Screen)
 - [Screensaver](https://github.com/chochb/HA-Panel-Integration/wiki/Screensaver)
 - [Stargate and uninstall](https://github.com/chochb/HA-Panel-Integration/wiki/Stargate-and-Uninstall)
 - [Beta channel](https://github.com/chochb/HA-Panel-Integration/wiki/Beta-Channel)

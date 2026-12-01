@@ -16,6 +16,7 @@ Start with the README ([English](https://github.com/chochb/HA-Panel-Integration/
 - [Beta channel](https://github.com/chochb/HA-Panel-Integration/wiki/Beta-Channel) – test new versions on chosen displays first
 - [Display settings, zoom, gestures](https://github.com/chochb/HA-Panel-Integration/wiki/Display-Settings) – settings page on the display, zoom, title bar, start page, swipes and gestures
 - [Notifications](https://github.com/chochb/HA-Panel-Integration/wiki/Notifications) – notify service, live activities, dynamic badges, mute, actions
+- [Screen control](https://github.com/chochb/HA-Panel-Integration/wiki/Screen) – on/screensaver/off, waking, entities for automations
 - [Screensaver](https://github.com/chochb/HA-Panel-Integration/wiki/Screensaver) – clock, photos, weather images, photo change, dashboard page
 - [Stargate and uninstall](https://github.com/chochb/HA-Panel-Integration/wiki/Stargate-and-Uninstall) – switch back to the Shelly app, uninstall, factory reset
 - [Troubleshooting](https://github.com/chochb/HA-Panel-Integration/wiki/Troubleshooting)
