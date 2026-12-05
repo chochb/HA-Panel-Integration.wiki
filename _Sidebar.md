@@ -6,6 +6,7 @@
 - [Screen control](https://github.com/chochb/HA-Panel-Integration/wiki/Screen)
 - [Screensaver](https://github.com/chochb/HA-Panel-Integration/wiki/Screensaver)
 - [Stargate and uninstall](https://github.com/chochb/HA-Panel-Integration/wiki/Stargate-and-Uninstall)
+- [Sonoff NSPanel Pro (beta)](https://github.com/chochb/HA-Panel-Integration/wiki/NSPanel-Pro)
 - [Beta channel](https://github.com/chochb/HA-Panel-Integration/wiki/Beta-Channel)
 - [Troubleshooting](https://github.com/chochb/HA-Panel-Integration/wiki/Troubleshooting)
 - [Contributing cards](https://github.com/chochb/HA-Panel-Integration/wiki/Contributing-Cards)
