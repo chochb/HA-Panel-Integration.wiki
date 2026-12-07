@@ -2,10 +2,10 @@
 
 | Problem | What to do |
 |---|---|
-| Wizard: display does not answer on port 5555 | Switch on adb as in [Installation](https://github.com/chochb/HA-Panel-Integration/wiki/Installation#3-adb-on-the-display); after a factory reset it is off again. |
+| Wizard: display does not answer on port 5555 | Switch on adb as in [Installation](Installation.md#3-adb-on-the-display); after a factory reset it is off again. |
 | Repair “allow adb access on the display” | Confirm “Allow USB debugging?” with *Always allow*. No prompt shown: run the action **HA Panel: allow adb access**. |
 | Repair “<display> wants to connect” after reinstalling the app | Expected: the new installation has a new key. Approve it. |
-| Repair “Dashboard … not supported” | The dashboard uses cards or options the app does not render. Replace them by tiles, remove them or ignore the finding. See [Contributing cards](https://github.com/chochb/HA-Panel-Integration/wiki/Contributing-Cards) to add support. |
+| Repair “Dashboard … not supported” | The dashboard uses cards or options the app does not render. Replace them by tiles, remove them or ignore the finding. See [Contributing cards](Contributing-Cards.md) to add support. |
 | Display shows the Shelly app after a reboot | Sidebar › System: check whether it is set to Stargate; *Switch to HA Panel*. Fixed for the stuck case in integration 0.56.2 / app 2.23. |
 | Thermostat repair “sensor not reachable via Bluetooth” | Sensor too far away or battery empty; the display uses the value from HA meanwhile. Since app 2.27 the display switches Bluetooth on by itself and restarts it when Android stops accepting scans (at most hourly). |
 | Repair names the display “Pegasus”, “Jenna” or “Blake” | Android codenames; integration 0.58.0 renames such devices to the Shelly model name. |

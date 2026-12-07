@@ -20,7 +20,7 @@ Rarely used items sit on sub-pages with a back arrow; the back button closes the
 ## Proximity
 
 Select *Proximity* (sidebar › display › *Screen*): nothing, screensaver or dashboard. See
-[Screen control](https://github.com/chochb/HA-Panel-Integration/wiki/Screen).
+[Screen control](Screen.md).
 
 ## Zoom
 
