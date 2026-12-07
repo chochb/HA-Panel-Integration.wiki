@@ -5,7 +5,7 @@ Sidebar **HA Panel** › display › **Screensaver** (switch in the card header)
 - **Time until screensaver** _n_ seconds without touch. A touch shows the dashboard.
 - With **Turn off automatically** (card *Screen*) the screen goes off *Time until off* after the screensaver started.
 - **Screensaver now**: switch `switch.<display>_screensaver` for automations; turned on by HA it is held (no
-  auto-off). See [Screen control](Screen.md).
+  auto-off). See [Screen control](https://github.com/chochb/HA-Panel-Integration/wiki/Screen).
 
 ## Content
 

@@ -77,7 +77,7 @@ data:
 ```
 
 To send it to all displays, use the `notify.hapanel_*` actions of all displays (or a `notify` group); each display
-decides itself how to show it (badge mode, screensaver, [presence](Presence.md)).
+decides itself how to show it (badge mode, screensaver, [presence](https://github.com/chochb/HA-Panel-Integration/wiki/Presence)).
 
 ## Dynamic badges (live badges)
 
@@ -113,7 +113,7 @@ integration 2.4.0, beta*):
 | Tap in the screensaver | **saver stays** (details shown over the screensaver) / **end saver** (like any touch, then details on the dashboard) |
 
 `data.badge` in a notification overrides *Show live activity* for that one activity. With
-[presence](Presence.md) a display can also hide live activities and badges while nobody is there.
+[presence](https://github.com/chochb/HA-Panel-Integration/wiki/Presence) a display can also hide live activities and badges while nobody is there.
 
 ## On the display
 

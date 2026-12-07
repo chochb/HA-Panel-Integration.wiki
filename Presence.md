@@ -18,5 +18,5 @@ Settings: sidebar *HA Panel* › display › *Screen* › **Presence** (switch o
 Notes
 
 - Until a sensor reports, the display counts as *present* (nothing is hidden).
-- Screen actions use the normal [screen control](Screen.md); on displays without backlight control the
+- Screen actions use the normal [screen control](https://github.com/chochb/HA-Panel-Integration/wiki/Screen); on displays without backlight control the
   screensaver is ended directly.
