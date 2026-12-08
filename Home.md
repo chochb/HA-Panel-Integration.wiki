@@ -19,6 +19,7 @@ Start with the README ([English](https://github.com/chochb/HA-Panel-Integration/
 - [Beta channel](https://github.com/chochb/HA-Panel-Integration/wiki/Beta-Channel) – test new versions on chosen displays first
 - [Display settings, zoom, gestures](https://github.com/chochb/HA-Panel-Integration/wiki/Display-Settings) – settings page on the display, zoom, title bar, start page, swipes and gestures
 - [Automatic dashboards](https://github.com/chochb/HA-Panel-Integration/wiki/Automatic-Dashboards) – Overview, Areas, simon42, Grafit and other strategy dashboards; compatibility list
+- [Supported cards](https://github.com/chochb/HA-Panel-Integration/wiki/Cards) – every card type the app draws, with supported, partly supported and ignored options (generated from the app)
 - [M3 Cards](https://github.com/chochb/HA-Panel-Integration/wiki/M3-Cards) – all 65 Material 3 cards of j0sp0r/m3-cards, drawn natively; setup and known gaps
 - [Notifications](https://github.com/chochb/HA-Panel-Integration/wiki/Notifications) – notify service, live activities, dynamic badges (as badge, in the screensaver), mute, actions
 - [Screen control](https://github.com/chochb/HA-Panel-Integration/wiki/Screen) – on/screensaver/off, waking, entities for automations

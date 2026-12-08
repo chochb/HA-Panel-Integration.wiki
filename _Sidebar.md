@@ -3,6 +3,7 @@
 - [Security](https://github.com/chochb/HA-Panel-Integration/wiki/Security)
 - [Display settings, zoom, gestures](https://github.com/chochb/HA-Panel-Integration/wiki/Display-Settings)
 - [Automatic dashboards](https://github.com/chochb/HA-Panel-Integration/wiki/Automatic-Dashboards)
+- [Supported cards](https://github.com/chochb/HA-Panel-Integration/wiki/Cards)
 - [M3 Cards](https://github.com/chochb/HA-Panel-Integration/wiki/M3-Cards)
 - [Notifications](https://github.com/chochb/HA-Panel-Integration/wiki/Notifications)
 - [Screen control](https://github.com/chochb/HA-Panel-Integration/wiki/Screen)
