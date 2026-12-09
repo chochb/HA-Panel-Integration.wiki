@@ -4,7 +4,7 @@ Since app **2.41** HA Panel draws all **65 cards and the badge** of [M3 Cards](h
 (Material 3 Expressive cards for Home Assistant by j0sp0r) natively – the same YAML that works in the browser
 works on the display, without a WebView.
 
-![Four views with M3 cards on a Shelly Wall Display XL: home, energy, status and devices](../images/screens/m3-overview-light.jpg)
+![Four views with M3 cards on a Shelly Wall Display XL: home, energy, status and devices](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/m3-overview-light.jpg)
 
 <sub>Emulator with the Shelly Wall Display XL profile, Home Assistant demo data, app 2.42.</sub>
 

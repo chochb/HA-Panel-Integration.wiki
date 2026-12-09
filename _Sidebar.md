@@ -11,7 +11,7 @@
 - [Presence](https://github.com/chochb/HA-Panel-Integration/wiki/Presence)
 - [Battery automation (tablets)](https://github.com/chochb/HA-Panel-Integration/wiki/Battery-Automation)
 - [Stargate and uninstall](https://github.com/chochb/HA-Panel-Integration/wiki/Stargate-and-Uninstall)
-- [Sonoff NSPanel Pro (beta)](https://github.com/chochb/HA-Panel-Integration/wiki/NSPanel-Pro)
+- [Sonoff NSPanel Pro](https://github.com/chochb/HA-Panel-Integration/wiki/NSPanel-Pro)
 - [Beta channel](https://github.com/chochb/HA-Panel-Integration/wiki/Beta-Channel)
 - [Troubleshooting](https://github.com/chochb/HA-Panel-Integration/wiki/Troubleshooting)
 - [Contributing cards](https://github.com/chochb/HA-Panel-Integration/wiki/Contributing-Cards)
