@@ -1,0 +1,125 @@
+# Ustawienia wyświetlacza, zoom i gesty
+
+Większość ustawień jest w Home Assistant; wyświetlacz ma własną stronę ustawień do zmian bezpośrednio na ścianie.
+
+## Konfiguracja
+
+1. Na wyświetlaczu przesuń w prawo z pierwszego widoku lub stuknij **kartę z kołem zębatym** na pasku tytułu.
+2. Wybierz sekcję: *Ekran*, *Wygląd*, *Termostat*, *Powiadomienia*, *Gesty* lub *System*.
+3. Zmiany trafiają od razu do Home Assistant (lub przy następnym logowaniu, gdy jesteś offline).
+
+> [!TIP]
+> Strona ustawień działa bez Home Assistant i przed konfiguracją, np. do wpisania adresu HA.
+
+## Typowe sytuacje
+
+| Jeśli … | to … |
+|---|---|
+| tekst jest za mały lub za duży | **Zoom** w krokach 5 % (pasek boczny *Dashboard* › *Wyświetlanie* lub na wyświetlaczu) |
+| nie chcesz paska kart | wyłącz **Pasek tytułu**; przesuwaj, aby zmieniać widoki |
+| wyświetlacz ma wracać do widoku | **Widok startowy**: powrót po 10 s przy wyłączonym ekranie |
+| przesunięcie dwoma palcami w górę ma gasić światło | automatyzacja na zdarzeniu *Przesunięcie* `up_2` (przykład niżej) |
+| chcesz tajny gest | strona ustawień › *Gesty* › nagraj i przypisz |
+
+<!-- help:view -->
+<a id="view"></a>
+
+## Widok i encje
+
+Strona HA Panel ustawia każdy wyświetlacz osobno: u góry wybierz wyświetlacz, poniżej sekcję (Przegląd, Ekran, Termostat, Funkcje, System). Zmiany działają od razu; tylko termostat zapisuje się w całości. Widoczne karty zależą od urządzenia.
+
+System › Widok dotyczy tej przeglądarki: „Pokaż pomoc” pokazuje lub ukrywa ikony informacji, chipy pomocy i wskazówki. „Przełączniki encji” pokazuje przy każdym ustawieniu ikonę „także w urządzeniu”.
+
+Także w urządzeniu: wiele ustawień istnieje najpierw tylko tutaj, bez encji. Dotknięcie ikony tworzy je jako encję (kategoria konfiguracja) w urządzeniu, np. do automatyzacji i pulpitów; kolejne dotknięcie ją usuwa. Wartość jest zawsze ta sama, niezależnie od miejsca zmiany.
+
+„Pokaż wszystko w urządzeniu” tworzy wszystkie dla tego wyświetlacza. „Przywróć domyślne” zostawia jako encje tylko Ekran i Wygaszacz; wartości ustawień się nie zmieniają.
+
+<!-- /help:view -->
+
+<!-- help:dashboard -->
+<a id="dashboard"></a>
+
+## Dashboard
+
+![Dashboard](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/wiki/help/style.pl.svg)
+
+Pulpit i strona startowa określają, co pokazuje wyświetlacz. Motyw i tryb ustalają kolory, jak w HA.
+
+Styl Standard rysuje jak Home Assistant. M3 rysuje plakietki i okna szczegółów w stylu Material 3 z M3 Cards; M3 Cards muszą być zainstalowane w HACS. Jeśli karta sama coś ustawia (detail_mode), zachowuje to.
+
+<!-- /help:dashboard -->
+
+<!-- help:gestures -->
+<a id="gestures"></a>
+
+## Gesty i przyciski
+
+Gesty wykonujesz na ekranie: dotknięcie, długie naciśnięcie, przesunięcie, od krawędzi, 1–3 palcami. Przyciski to przyciski na ramce i wejście przełącznika (SW).
+
+Każde przypisanie uruchamia akcję: funkcja aplikacji, otwarcie widoku lub pulpitu, otwarcie lub przełączenie encji, skrypt. „Tylko zdarzenie do HA” zgłasza gest encji „Gest”, decyduje automatyzacja. Przyciski zawsze zgłaszają swoje zdarzenie, także przypisane.
+
+Awaryjny restart (5× dotknij, potem przesuń w dół) jest przypisany domyślnie i restartuje aplikację, gdy się zawiesi.
+
+<!-- /help:gestures -->
+
+<details>
+<summary>Sekcje strony ustawień</summary>
+
+| Sekcja | Zawartość |
+|---|---|
+| Ekran | jasność, automatyczna jasność, automatyczne wyłączanie, czas do wyłączenia, zbliżenie, wybudzanie dotykiem, dźwięk dotyku |
+| Wygląd | tryb jasny/ciemny, motyw, zoom, pasek tytułu |
+| Termostat | presety, harmonogram, czujnik, tryb samodzielny bez HA |
+| Powiadomienia | otwarte powiadomienia, wyciszenie, dźwięk, pozycja, kierunki przesuwania, pasek świetlny, plakietki na żywo |
+| Gesty | nagrywanie i przypisywanie gestów |
+| System | połączenie i adres HA, aktualizacja, restart aplikacji, czyszczenie pamięci podręcznej, reset zoomu/motywu, adb, log |
+
+Rzadko używane elementy są na podstronach ze strzałką wstecz.
+
+</details>
+
+<details>
+<summary>Zoom</summary>
+
+Zoom to mnożnik gęstości systemu Android w **krokach 5 %** (100 % = system). X2 i X2i sięgają
+170 % (ok. układ CSS o szerokości 240 px). Ustawia się go encją wyboru *Zoom*, na pasku bocznym
+(*Dashboard* › *Wyświetlanie*) lub na stronie ustawień. Zoom zmienia liczbę kolumn widoków
+sekcji jak węższe okno przeglądarki.
+
+</details>
+
+<details>
+<summary>Przesuwanie między widokami</summary>
+
+Strona podąża za palcem; sąsiednie widoki są przygotowywane w tle. Puść po 18 % szerokości (lub szybkim
+ruchem), aby zmienić widok. Wycięcie u góry pokazuje ikonę i tytuł widoku docelowego; ikona przyjmuje kolor
+główny, gdy puszczenie zmieni widok.
+
+</details>
+
+<details>
+<summary>Zdarzenia gestów i przykład</summary>
+
+| Encja zdarzenia | Typy zdarzeń |
+|---|---|
+| *Przesunięcie* | `from_left`, `from_right`, `from_top`, `from_bottom` (jeden palec od krawędzi), `left_2` … `down_3` (2–3 palce) |
+| *Stuknięcie* | `double_1`, `triple_1`, `long_1`, `tap_2` … `long_3` (2–3 palce) |
+| *Gest* | Twoje nagrane gesty, po nazwie |
+| *Przycisk n*, *Przycisk zasilania*, *Wejście n naciśnięcie* | `short`, `double`, `triple`, `long` |
+
+Twoje gesty mogą też uruchamiać funkcje systemowe: restart aplikacji, otwarcie ustawień, widok startowy, ponowne połączenie.
+Domyślnie: **stuknij 5 razy i przesuń w dół = restart aplikacji**.
+
+```yaml
+triggers:
+  - trigger: state
+    entity_id: event.kitchen_shelly_wall_display_x2_swipe
+    attribute: event_type
+    to: up_2
+actions:
+  - action: light.turn_off
+    target:
+      area_id: kitchen
+```
+
+</details>

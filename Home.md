@@ -1,32 +1,52 @@
 # HA Panel Wiki
 
-HA Panel is a native Home Assistant dashboard, built for Shelly Wall Displays (tested: X2, X2i, XL; compatible but
-not tested yet: X1, X1i – [please report](https://github.com/chochb/HA-Panel-Integration/issues/new)). It also
-runs on Android tablets (reported working: Teclast T65, with battery sensor) and, experimentally, on the Sonoff
-NSPanel Pro. It consists of
+HA Panel shows your Home Assistant dashboards **natively** on Android wall displays and tablets: fast, without a browser.
 
-- the **Android app** ([chochb/HA-Panel](https://github.com/chochb/HA-Panel)) that renders Lovelace natively, and
-- the **Home Assistant integration** ([chochb/HA-Panel-Integration](https://github.com/chochb/HA-Panel-Integration))
-  that installs, configures and connects the app.
+| ![Your dashboard, drawn natively](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/hero-xl.jpg) | ![Your theme, light or dark](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/themes.jpg) | ![Live activities and live badges](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/live-activities.jpg) | ![Pop-ups and more-info dialogs](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/popups.jpg) | ![Screensaver: clock, photos, weather behind glass](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/screensaver.jpg) | ![M3 Cards and popular custom cards](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/m3-overview-light.jpg) | ![Every setting in Home Assistant](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/sidebar-overview.jpg) | ![Settings on the display, even without HA](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/settings-display.jpg) |
+|---|---|---|---|---|---|---|---|
 
-Start with the README ([English](https://github.com/chochb/HA-Panel-Integration/blob/main/README.md) ·
-[Deutsch](https://github.com/chochb/HA-Panel-Integration/blob/main/README.de.md)).
+| I want to … | Page |
+|---|---|
+| set up a display | [Installation](Installation.md) |
+| control when the screen is on, dimmed or off | [Screen control](Screen.md) |
+| show a clock, photos or weather when idle | [Screensaver](Screensaver.md) |
+| send messages and live activities to a display | [Notifications](Notifications.md) |
+| show things only when someone is in the room | [Presence](Presence.md) |
+| change zoom, title bar, start page or swipes | [Display settings](Display-Settings.md) |
+| use Overview, Areas, simon42 or Grafit dashboards | [Automatic dashboards](Automatic-Dashboards.md) |
+| check whether my cards are supported | [Supported cards](Cards.md) · [M3 Cards](M3-Cards.md) |
+| let the display regulate the heating | [Thermostat](Thermostat.md) |
+| use voice, Bluetooth proxy or camera | [Features](Features.md) |
+| keep a tablet battery healthy | [Battery automation](Battery-Automation.md) |
+| use a Sonoff NSPanel Pro | [NSPanel Pro](NSPanel-Pro.md) |
+| try new versions first | [Beta channel](Beta-Channel.md) |
+| go back to the original app or uninstall | [Original app and uninstall](Stargate-and-Uninstall.md) |
+| fix a problem | [Troubleshooting](Troubleshooting.md) |
+| add support for a card | [Contributing cards](Contributing-Cards.md) |
+| understand what is protected how | [Security](Security.md) |
 
-## Pages
+> [!TIP]
+> In Home Assistant, the book icon in the **HA Panel** page header opens this wiki in your language.
 
-- [Installation](https://github.com/chochb/HA-Panel-Integration/wiki/Installation) – Marketplace/HACS, app source, adb, setting up a display
-- [Security](https://github.com/chochb/HA-Panel-Integration/wiki/Security) – HA user, display key, adb
-- [Beta channel](https://github.com/chochb/HA-Panel-Integration/wiki/Beta-Channel) – test new versions on chosen displays first
-- [Display settings, zoom, gestures](https://github.com/chochb/HA-Panel-Integration/wiki/Display-Settings) – settings page on the display, zoom, title bar, start page, swipes and gestures
-- [Automatic dashboards](https://github.com/chochb/HA-Panel-Integration/wiki/Automatic-Dashboards) – Overview, Areas, simon42, Grafit and other strategy dashboards; compatibility list
-- [Supported cards](https://github.com/chochb/HA-Panel-Integration/wiki/Cards) – every card type the app draws, with supported, partly supported and ignored options (generated from the app)
-- [M3 Cards](https://github.com/chochb/HA-Panel-Integration/wiki/M3-Cards) – all 65 Material 3 cards of j0sp0r/m3-cards, drawn natively; setup and known gaps
-- [Notifications](https://github.com/chochb/HA-Panel-Integration/wiki/Notifications) – notify service, live activities, dynamic badges (as badge, in the screensaver), mute, actions
-- [Screen control](https://github.com/chochb/HA-Panel-Integration/wiki/Screen) – on/screensaver/off, waking, entities for automations
-- [Screensaver](https://github.com/chochb/HA-Panel-Integration/wiki/Screensaver) – clock, photos, weather images, photo change, dashboard page
-- [Presence](https://github.com/chochb/HA-Panel-Integration/wiki/Presence) – live activities and badges only when someone is there; optional screen actions
-- [Battery automation](https://github.com/chochb/HA-Panel-Integration/wiki/Battery-Automation) – Android tablets: keep the battery between 20 and 80 % (device or outlet)
-- [Stargate and uninstall](https://github.com/chochb/HA-Panel-Integration/wiki/Stargate-and-Uninstall) – switch back to the Shelly app, uninstall, factory reset
-- [Troubleshooting](https://github.com/chochb/HA-Panel-Integration/wiki/Troubleshooting)
-- [Contributing cards](https://github.com/chochb/HA-Panel-Integration/wiki/Contributing-Cards) – card packages (JSON, no app update), AI prompt and pull request path for new cards
-- Changelog: [app](https://github.com/chochb/HA-Panel/blob/main/CHANGELOG.md) · [integration](https://github.com/chochb/HA-Panel-Integration/blob/main/CHANGELOG.md)
+<details>
+<summary>Supported devices</summary>
+
+- **Shelly Wall Display** X2, X2i, XL (in daily use), X1i (user report), X1 (first report)
+- **Sonoff NSPanel Pro** 86/120 Gen1 and 86 Gen2 (see [NSPanel Pro](NSPanel-Pro.md))
+- **Android tablets** from Android 7.0 (e.g. Teclast T65) and other Android wall panels
+  ([please report](https://github.com/chochb/HA-Panel-Integration/issues/new))
+
+</details>
+
+<details>
+<summary>How it is built</summary>
+
+- The **Android app** ([chochb/HA-Panel](https://github.com/chochb/HA-Panel)) draws Lovelace natively.
+- The **Home Assistant integration** ([chochb/HA-Panel-Integration](https://github.com/chochb/HA-Panel-Integration))
+  installs, configures and connects the app.
+- README: [English](https://github.com/chochb/HA-Panel-Integration/blob/main/README.md) ·
+  [Deutsch](https://github.com/chochb/HA-Panel-Integration/blob/main/README.de.md)
+- Changelog: [app](https://github.com/chochb/HA-Panel/blob/main/CHANGELOG.md) ·
+  [integration](https://github.com/chochb/HA-Panel-Integration/blob/main/CHANGELOG.md)
+
+</details>

@@ -1,0 +1,125 @@
+# Réglages du panneau, zoom et gestes
+
+La plupart des réglages se font dans Home Assistant ; le panneau a sa propre page de réglages pour ce que vous voulez changer directement au mur.
+
+## Mise en place
+
+1. Sur le panneau, balayez vers la droite depuis la première vue, ou touchez l’**onglet engrenage** dans la barre de titre.
+2. Choisissez une section : *Écran*, *Apparence*, *Thermostat*, *Notifications*, *Gestes* ou *Système*.
+3. Les changements partent tout de suite vers Home Assistant (ou à la prochaine connexion, hors ligne).
+
+> [!TIP]
+> La page de réglages fonctionne sans Home Assistant et avant l’installation, p. ex. pour saisir l’adresse de HA.
+
+## Cas typiques
+
+| Si … | alors … |
+|---|---|
+| le texte est trop petit ou trop grand | **Zoom** par pas de 5 % (barre latérale *Tableau de bord* › *Affichage*, ou sur le panneau) |
+| vous ne voulez pas la barre d’onglets | désactivez la **Barre de titre** ; balayez pour changer de vue |
+| le panneau doit revenir à une vue | **Vue d’accueil** : retour après 10 s d’écran éteint |
+| un balayage à deux doigts vers le haut doit éteindre la lumière | automatisation sur l’événement *Balayage* `up_2` (exemple ci-dessous) |
+| vous voulez un geste secret | page de réglages › *Gestes* › l’enregistrer et l’attribuer |
+
+<!-- help:view -->
+<a id="view"></a>
+
+## Affichage et entités
+
+La page HA Panel règle chaque écran séparément : choisissez l’écran en haut, puis la section (Aperçu, Écran, Thermostat, Fonctions, Système). Les modifications s’appliquent immédiatement ; seul le thermostat est enregistré en bloc. Les cartes affichées dépendent de l’appareil.
+
+Système › Affichage s’applique à ce navigateur : « Afficher l’aide » affiche ou masque les icônes d’info, les puces d’aide et les indications. « Interrupteurs d’entités » affiche l’icône « aussi sur l’appareil » à côté de chaque réglage.
+
+Aussi sur l’appareil : de nombreux réglages n’existent d’abord que sur cette page, sans entité. Un appui sur l’icône les crée comme entité (catégorie configuration) sur l’appareil, par ex. pour les automatisations et tableaux de bord ; un second appui la supprime. La valeur est toujours la même, où que vous la changiez.
+
+« Tout afficher sur l’appareil » les crée toutes pour cet écran. « Rétablir par défaut » ne garde que Écran et Économiseur d’écran comme entités ; les valeurs des réglages restent inchangées.
+
+<!-- /help:view -->
+
+<!-- help:dashboard -->
+<a id="dashboard"></a>
+
+## Tableau de bord
+
+![Tableau de bord](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/wiki/help/style.fr.svg)
+
+Le tableau de bord et la page d'accueil définissent ce que l'écran affiche. Le thème et le mode fixent les couleurs, comme dans HA.
+
+Le style Standard dessine comme Home Assistant. M3 dessine badges et fenêtres d'infos dans le style Material 3 des M3 Cards ; les M3 Cards doivent être installées dans HACS. Si une carte règle elle-même quelque chose (detail_mode), elle le garde.
+
+<!-- /help:dashboard -->
+
+<!-- help:gestures -->
+<a id="gestures"></a>
+
+## Gestes et boutons
+
+Les gestes se font sur l'écran : toucher, appui long, balayage, depuis le bord, avec 1 à 3 doigts. Les touches sont celles du cadre et l'entrée interrupteur (SW).
+
+Chaque affectation lance une action : fonction de l'app, ouvrir une vue ou un tableau de bord, ouvrir ou basculer une entité, script. « Seulement un événement vers HA » signale le geste à l'entité « Geste », une automatisation décide. Les touches signalent toujours leur événement, même affectées.
+
+Le redémarrage d'urgence (5 touchers puis balayage vers le bas) est préréglé et redémarre l'app si elle se bloque.
+
+<!-- /help:gestures -->
+
+<details>
+<summary>Sections de la page de réglages</summary>
+
+| Section | Contenu |
+|---|---|
+| Écran | luminosité, luminosité automatique, extinction automatique, délai avant extinction, approche, réveil au toucher, son des touches |
+| Apparence | mode clair/sombre, thème, zoom, barre de titre |
+| Thermostat | préréglages, programme, capteur, mode autonome sans HA |
+| Notifications | notifications ouvertes, muet, son, position, sens de balayage, barre lumineuse, badges en direct |
+| Gestes | enregistrer et attribuer des gestes |
+| Système | connexion et adresse HA, mise à jour, redémarrer l’app, vider le cache, réinitialiser zoom/thème, adb, journal |
+
+Les éléments rares sont sur des sous-pages avec une flèche retour.
+
+</details>
+
+<details>
+<summary>Zoom</summary>
+
+Le zoom est un facteur de la densité système Android par **pas de 5 %** (100 % = système). Les X2 et X2i vont jusqu’à
+170 % (environ une mise en page CSS de 240 px de large). Réglage via l’entité de sélection *Zoom*, la barre latérale
+(*Tableau de bord* › *Affichage*) ou la page de réglages. Le zoom change le nombre de colonnes des vues à sections comme une
+fenêtre de navigateur plus étroite.
+
+</details>
+
+<details>
+<summary>Balayer entre les vues</summary>
+
+La page suit votre doigt ; les vues voisines sont préparées en arrière-plan. Relâchez après 18 % de la largeur (ou d’un
+geste rapide) pour changer de vue. Une encoche en haut montre l’icône et le titre de la vue cible ; l’icône prend la
+couleur principale dès que relâcher changera de vue.
+
+</details>
+
+<details>
+<summary>Événements de gestes et exemple</summary>
+
+| Entité d’événement | Types d’événement |
+|---|---|
+| *Balayage* | `from_left`, `from_right`, `from_top`, `from_bottom` (un doigt depuis le bord), `left_2` … `down_3` (2–3 doigts) |
+| *Appuyer* | `double_1`, `triple_1`, `long_1`, `tap_2` … `long_3` (2–3 doigts) |
+| *Geste* | vos gestes enregistrés, par nom |
+| *Bouton n*, *Bouton marche/arrêt*, *Entrée n appui* | `short`, `double`, `triple`, `long` |
+
+Vos gestes peuvent aussi déclencher des fonctions système : redémarrer l’app, ouvrir les réglages, vue d’accueil,
+reconnecter. Par défaut : **toucher 5 × puis balayer vers le bas = redémarrer l’app**.
+
+```yaml
+triggers:
+  - trigger: state
+    entity_id: event.kitchen_shelly_wall_display_x2_swipe
+    attribute: event_type
+    to: up_2
+actions:
+  - action: light.turn_off
+    target:
+      area_id: kitchen
+```
+
+</details>

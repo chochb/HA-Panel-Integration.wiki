@@ -1,24 +1,55 @@
-# Notifications, live activities and dynamic badges
+# Notifications, live activities and live badges
 
-Each display gets a notify service `notify.hapanel_<display>` in the **Companion App format** – automations
-written for `notify.mobile_app_*` work with few or no changes.
+Send messages, progress bars, countdowns and cards to a display, like to the Home Assistant Companion App.
 
-```yaml
-action: notify.hapanel_kitchen
-data:
-  title: Front door
-  message: Someone rang the bell
-  data:
-    tag: doorbell
-    notification_icon: mdi:doorbell
-    color: "#ff9800"
-    image: /api/camera_proxy/camera.front_door
-    actions:
-      - action: OPEN_DOOR
-        title: Open
-```
+![A live activity is swiped away and keeps running as a pulsing badge in the badge row of the view](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/live-badges.svg)
 
-## Supported `data` fields
+## Set it up
+
+1. Each display has the action `notify.hapanel_<display>` (Companion App format). For several displays or areas use `hapanel.notify`.
+2. Send a first message:
+   ```yaml
+   action: notify.hapanel_kitchen
+   data:
+     title: Front door
+     message: Someone rang the bell
+     data:
+       tag: doorbell
+       notification_icon: mdi:doorbell
+   ```
+3. For a **live activity** add `live_update: true` and `progress` (or a countdown); send again with the same `tag` to update it.
+4. No YAML? Create a script from the blueprint **HA Panel – Mitteilung, Live-Aktivität oder Karte** (Settings › Blueprints).
+
+> [!TIP]
+> Automations written for `notify.mobile_app_*` work with few or no changes.
+
+## Typical setups
+
+| If … | then … |
+|---|---|
+| the washing machine runs | live activity with `progress` from its sensor, `entity_id` for a tap |
+| someone rings | `popup: true` + `card` (camera) opens a pop-up right away |
+| the activity should not cover the dashboard | `badge: true`: it appears as a live badge |
+| it is done | `message: clear_notification` with the same `tag` |
+| nobody is in the room | live activities wait invisibly ([Presence](Presence.md)) |
+| you swipe a live activity away | it keeps running as a badge; tap the badge to show it again |
+| you need quiet | hold a notification › mute (this one, all, or for a while) |
+
+<!-- help:live-badges -->
+<a id="live-badges"></a>
+
+## Live badges
+
+![Live badges](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/wiki/help/badges.svg)
+
+Live activities such as laundry or playback appear as glowing bars at the edge. Swiping them away collapses them into badges in the view’s badge row.
+
+Placement controls where live badges appear among existing badges: before, centered or after. Choose all views or selected views. If enabled, a badge row is created on views without one and hidden when there is no live activity.
+
+<!-- /help:live-badges -->
+
+<details>
+<summary>All <code>data</code> fields</summary>
 
 | Field | Effect |
 |---|---|
@@ -33,13 +64,19 @@ data:
 | `chronometer`, `when`, `when_relative` | live activity with countdown |
 | `tap_action`, `hold_action` | like in the dashboard: `navigate`, `more-info`, `toggle`, `perform-action`, `url`; or `clickAction` / `longClickAction` as text (path, `entityId:<id>`, `#pop-up`) |
 | `entity_id` (or `clickAction: entityId:<id>`) | tap opens the view that shows the entity and its more-info dialog |
+| `card` | A card config like in the dashboard, or a list of cards: tapping the notification shows it as a pop-up |
+| `card_size` | size of that pop-up: `normal` (default), `wide`, `fullscreen` |
+| `popup` | `true` opens the card pop-up as soon as the notification arrives |
 
 Special messages: `clear_notification` (with `data.tag`), `command_screen_on`, `command_screen_off`.
 Swiping a notification away fires `mobile_app_notification_cleared`.
 
 While a display is offline, notifications are kept in HA and delivered when it reconnects.
 
-## Live activity example
+</details>
+
+<details>
+<summary>Live activity examples</summary>
 
 ```yaml
 action: notify.hapanel_kitchen
@@ -56,10 +93,9 @@ data:
 
 Send again with the same `tag` to update it; `message: clear_notification` ends it.
 
-Add `entity_id` (e.g. `switch.washing_machine`) so that tapping the dynamic badge opens that entity.
+Add `entity_id` (e.g. `switch.washing_machine`) so that tapping the live badge opens that entity.
 
-Live activity that appears **right away as a badge** (no bar), regardless of the display setting
-(*app 2.47b2 / integration 2.4.0b3, beta*):
+Live activity that appears **right away as a badge** (no bar), regardless of the display setting:
 
 ```yaml
 action: notify.hapanel_kitchen
@@ -76,35 +112,68 @@ data:
     entity_id: switch.washing_machine
 ```
 
-To send it to all displays, use the `notify.hapanel_*` actions of all displays (or a `notify` group); each display
-decides itself how to show it (badge mode, screensaver, [presence](https://github.com/chochb/HA-Panel-Integration/wiki/Presence)).
+To send it to all displays, use `hapanel.notify` with all displays or areas; each display
+decides itself how to show it (badge mode, screensaver, [presence](Presence.md)).
 
-## Dynamic badges (live badges)
+</details>
 
-![A live activity is swiped away and keeps running as a pulsing badge in the badge row of the view](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/live-badges.svg)
+<details>
+<summary>Card pop-up example</summary>
 
-*Since app 2.27.* A live activity you swipe away does not disappear – it keeps running as a **dynamic
+```yaml
+action: notify.hapanel_living_room_wall_display_xl
+data:
+  title: Front door
+  message: Someone is at the door
+  data:
+    tag: door
+    importance: high
+    popup: true
+    card:
+      type: picture-entity
+      entity: camera.front_door
+```
+
+</details>
+
+<details>
+<summary>Action <code>hapanel.notify</code> and blueprint</summary>
+
+`hapanel.notify` takes displays (`device_id`) or areas (`area_id`) and the same `message`, `title` and `data`
+as `notify.hapanel_*` – handy for several displays at once.
+
+The integration also places the script blueprint **HA Panel – Mitteilung, Live-Aktivität oder Karte** under
+*Settings › Automations & scenes › Blueprints*. Create a script from it, pick the displays and fill in title, text,
+icon, colour, live activity (progress from a sensor in %, countdown to a timestamp sensor), entity and card. Run the
+script again to update the notification; run it with the field *Beenden* to remove it. Text fields accept templates.
+
+</details>
+
+<details>
+<summary>Live badges</summary>
+
+
+A live activity you swipe away does not disappear: it keeps running as a **live
 badge** in the badge row at the top of the view, next to your normal badges:
 
 - **Swipe up, right or fully left** on a live activity to turn it into a badge. (A half swipe left still shows
   *mute* and *delete*.)
 - The badge shows icon, title and progress in %; its border pulses softly in the notification `color`.
-- If the view has no badges, the badge row is shown just for the dynamic badges and hidden again when the
+- If the view has no badges, the badge row is shown just for the live badges and hidden again when the
   activity ends.
-- **Tap:** opens the more-info dialog of `data.entity_id`; without an entity it shows the live activity again.
-  **Hold:** shows the live activity again.
+- **Tap:** shows the live activity again. **Hold**, or tapping the live activity itself, opens the more-info
+  dialog of `data.entity_id` as a pop-up. In HA (*Live badges* › *Tapping a badge*) you can swap this: tap = entity, hold = activity.
 - Updates with the same `tag` update the badge; `clear_notification` removes it.
 
 Settings on the display (settings page › *Notifications*):
 
 | Setting | Options |
 |---|---|
-| Dynamic badges | on (default) / off – off: hidden activities are shown by the glow bar as before |
+| Live badges | on (default) / off – off: hidden activities are shown by the glow bar as before |
 | Show on | all views (default) / start page only |
 | Position | centre (default) / left of the first badge / right of the last badge |
 
-Per display in Home Assistant (sidebar *HA Panel* › display › *Functions* › **Live badges**, *since app 2.47 /
-integration 2.4.0*):
+Per display in Home Assistant (sidebar *HA Panel* › display › *Features* › **Live badges**):
 
 | Setting | Options |
 |---|---|
@@ -113,13 +182,16 @@ integration 2.4.0*):
 | Tap in the screensaver | **saver stays** (details shown over the screensaver) / **end saver** (like any touch, then details on the dashboard) |
 
 `data.badge` in a notification overrides *Show live activity* for that one activity. With
-[presence](https://github.com/chochb/HA-Panel-Integration/wiki/Presence) a display can also hide live activities and badges while nobody is there.
+[presence](Presence.md) a display can also hide live activities and badges while nobody is there.
 
-## On the display
+</details>
+
+<details>
+<summary>On the display: stack, swipe, mute</summary>
 
 - Banners appear at the top in your theme. Several open ones **stack like on iOS**; tap the stack to unfold
   it (count, *less*, *clear all*).
-- Hidden live activities become [dynamic badges](#dynamic-badges-live-badges). With dynamic badges off, a
+- Hidden live activities become live badges. With live badges off, a
   **glow bar** lights up at the top edge instead (pulse, glow, line or off); tap it or swipe down on it to show
   them again.
 - **Swipe half left** for *mute* and *delete*. Normal notifications: fully left deletes, up/down/right only
@@ -127,9 +199,14 @@ integration 2.4.0*):
 - **Hold** a notification (without `hold_action`) to mute: this one, all running ones, or all for 15 min,
   1 h, 4 h or until 7 am. Muted = no banner, no sound, no wake-up.
 
-## Settings
+</details>
+
+<details>
+<summary>Settings</summary>
 
 On the display: settings page › **Notifications** (position top/middle/bottom, distance to the edge, swipe
-directions, sound off/important/always, on notification (nothing/screensaver/dashboard, important ones always wake), display time, glow bar style, test sound, dynamic
+directions, sound off/important/always, on notification (nothing/screensaver/dashboard, important ones always wake), display time, glow bar style, test sound, live
 badges on/off, all views or start page, position).
 In HA: switch *Mute notifications*, sensor *Notifications* (number of open notifications).
+
+</details>

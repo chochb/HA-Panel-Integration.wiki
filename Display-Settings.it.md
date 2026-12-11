@@ -1,0 +1,125 @@
+# Impostazioni del display, zoom e gesti
+
+La maggior parte delle impostazioni sta in Home Assistant; il display ha una propria pagina di impostazioni per ciò che vuoi cambiare direttamente a parete.
+
+## Configurazione
+
+1. Sul display scorri a destra dalla prima vista, o tocca la **scheda ingranaggio** nella barra del titolo.
+2. Scegli una sezione: *Schermo*, *Aspetto*, *Termostato*, *Notifiche*, *Gesti* o *Sistema*.
+3. Le modifiche vanno subito a Home Assistant (o al prossimo accesso, se offline).
+
+> [!TIP]
+> La pagina delle impostazioni funziona senza Home Assistant e prima della configurazione, es. per inserire l’indirizzo di HA.
+
+## Casi tipici
+
+| Se … | allora … |
+|---|---|
+| il testo è troppo piccolo o grande | **Zoom** a passi del 5 % (barra laterale *Plancia* › *Visualizzazione*, o sul display) |
+| non vuoi la barra delle schede | disattiva la **Barra del titolo**; scorri per cambiare vista |
+| il display deve tornare a una vista | **Vista iniziale**: ci torna dopo 10 s di schermo spento |
+| scorrere con due dita in su deve spegnere la luce | automazione sull’evento *Scorrimento* `up_2` (esempio sotto) |
+| vuoi un gesto segreto | pagina impostazioni › *Gesti* › registralo e assegnalo |
+
+<!-- help:view -->
+<a id="view"></a>
+
+## Vista ed entità
+
+La pagina HA Panel configura ogni display separatamente: scegli il display in alto, poi la sezione (Panoramica, Schermo, Termostato, Funzioni, Sistema). Le modifiche valgono subito; solo il termostato si salva tutto insieme. Le schede mostrate dipendono dal dispositivo.
+
+Sistema › Vista vale per questo browser: «Mostra aiuto» mostra o nasconde icone informative, chip di aiuto e suggerimenti. «Interruttori entità» mostra accanto a ogni impostazione l’icona «anche sul dispositivo».
+
+Anche sul dispositivo: molte impostazioni all’inizio esistono solo qui, senza entità. Un tocco sull’icona le crea come entità (categoria configurazione) sul dispositivo, ad es. per automazioni e dashboard; un altro tocco la rimuove. Il valore è sempre lo stesso, ovunque lo cambi.
+
+«Mostra tutto sul dispositivo» le crea tutte per questo display. «Ripristina predefiniti» lascia solo Schermo e Salvaschermo come entità; i valori restano invariati.
+
+<!-- /help:view -->
+
+<!-- help:dashboard -->
+<a id="dashboard"></a>
+
+## Plancia
+
+![Plancia](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/wiki/help/style.it.svg)
+
+Dashboard e pagina iniziale stabiliscono cosa mostra il display. Tema e modalità definiscono i colori, come in HA.
+
+Lo stile Standard disegna come Home Assistant. M3 disegna badge e finestre di dettaglio nello stile Material 3 delle M3 Cards; le M3 Cards devono essere installate in HACS. Se una scheda imposta qualcosa da sé (detail_mode), lo mantiene.
+
+<!-- /help:dashboard -->
+
+<!-- help:gestures -->
+<a id="gestures"></a>
+
+## Gesti e tasti
+
+I gesti si fanno sullo schermo: tocco, pressione lunga, scorrimento, dal bordo, con 1–3 dita. I tasti sono quelli sulla cornice e l'ingresso interruttore (SW).
+
+Ogni assegnazione avvia un'azione: funzione dell'app, aprire vista o dashboard, aprire o commutare un'entità, script. «Solo evento a HA» segnala il gesto all'entità «Gesto», decide un'automazione. I tasti segnalano sempre il loro evento, anche se assegnati.
+
+Il riavvio di emergenza (5 tocchi, poi scorrere verso il basso) è preimpostato e riavvia l'app se si blocca.
+
+<!-- /help:gestures -->
+
+<details>
+<summary>Sezioni della pagina impostazioni</summary>
+
+| Sezione | Contenuto |
+|---|---|
+| Schermo | luminosità, luminosità automatica, spegnimento automatico, tempo fino allo spegnimento, avvicinamento, risveglio al tocco, suono al tocco |
+| Aspetto | modalità chiara/scura, tema, zoom, barra del titolo |
+| Termostato | preimpostazioni, programma, sensore, modalità autonoma senza HA |
+| Notifiche | notifiche aperte, silenzioso, suono, posizione, direzioni di scorrimento, barra luminosa, badge live |
+| Gesti | registrare e assegnare gesti |
+| Sistema | connessione e indirizzo HA, aggiornamento, riavvia app, svuota cache, ripristina zoom/tema, adb, log |
+
+Le voci poco usate stanno in sottopagine con freccia indietro.
+
+</details>
+
+<details>
+<summary>Zoom</summary>
+
+Lo zoom è un fattore della densità di sistema Android a **passi del 5 %** (100 % = sistema). X2 e X2i arrivano a 170 %
+(circa un layout CSS largo 240 px). Si imposta con l’entità di selezione *Zoom*, la barra laterale (*Plancia* ›
+*Visualizzazione*) o la pagina impostazioni. Lo zoom cambia il numero di colonne delle viste a sezioni come una finestra
+del browser più stretta.
+
+</details>
+
+<details>
+<summary>Scorrere tra le viste</summary>
+
+La pagina segue il dito; le viste vicine vengono preparate in background. Rilascia dopo il 18 % della larghezza (o con un
+gesto rapido) per cambiare vista. Una tacca in alto mostra icona e titolo della vista di destinazione; l’icona prende il
+colore principale quando il rilascio cambierà vista.
+
+</details>
+
+<details>
+<summary>Eventi dei gesti e un esempio</summary>
+
+| Entità evento | Tipi di evento |
+|---|---|
+| *Scorrimento* | `from_left`, `from_right`, `from_top`, `from_bottom` (un dito dal bordo), `left_2` … `down_3` (2–3 dita) |
+| *Tocco* | `double_1`, `triple_1`, `long_1`, `tap_2` … `long_3` (2–3 dita) |
+| *Gesto* | i tuoi gesti registrati, per nome |
+| *Pulsante n*, *Tasto di accensione*, *Ingresso n pressione* | `short`, `double`, `triple`, `long` |
+
+I tuoi gesti possono anche avviare funzioni di sistema: riavvia app, apri impostazioni, vista iniziale, riconnetti.
+Predefinito: **tocca 5 volte poi scorri in giù = riavvia app**.
+
+```yaml
+triggers:
+  - trigger: state
+    entity_id: event.kitchen_shelly_wall_display_x2_swipe
+    attribute: event_type
+    to: up_2
+actions:
+  - action: light.turn_off
+    target:
+      area_id: kitchen
+```
+
+</details>

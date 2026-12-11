@@ -1,0 +1,124 @@
+# Display-Einstellungen, Zoom und Gesten
+
+Die meisten Einstellungen liegen in Home Assistant; das Display hat eine eigene Einstellungsseite für das, was du direkt an der Wand ändern willst.
+
+## Einrichten
+
+1. Am Display von der ersten Ansicht nach rechts wischen oder auf den **Zahnrad-Reiter** in der Titelleiste tippen.
+2. Einen Bereich wählen: *Bildschirm*, *Darstellung*, *Thermostat*, *Mitteilungen*, *Gesten* oder *System*.
+3. Änderungen gehen sofort an Home Assistant (oder bei der nächsten Anmeldung, wenn offline).
+
+> [!TIP]
+> Die Einstellungsseite funktioniert ohne Home Assistant und vor der Einrichtung, z. B. um die HA-Adresse einzutragen.
+
+## Typische Fälle
+
+| Wenn … | dann … |
+|---|---|
+| Text zu klein oder zu groß ist | **Zoom** in 5-%-Schritten (Seitenleiste *Dashboard* › *Anzeige*, oder am Display) |
+| du die Reiterleiste nicht willst | **Titelleiste** aus; zum Ansichtswechsel wischen |
+| das Display zu einer Ansicht zurückkehren soll | **Startseite**: dorthin, nachdem der Bildschirm 10 s aus war |
+| Wischen mit zwei Fingern nach oben das Licht ausschalten soll | Automation auf das *Wischen*-Ereignis `up_2` (Beispiel unten) |
+| du eine geheime Geste willst | Einstellungsseite › *Gesten* › aufnehmen und zuweisen |
+
+<!-- help:view -->
+<a id="view"></a>
+
+## Ansicht und Entitäten
+
+Die Seite HA Panel stellt jedes Display einzeln ein: oben das Display wählen, darunter den Bereich (Übersicht, Bildschirm, Thermostat, Funktionen, System). Änderungen gelten sofort, nur das Thermostat wird gesammelt gespeichert. Welche Karten erscheinen, hängt vom Gerät ab.
+
+System › Ansicht gilt für diesen Browser: „Hilfen anzeigen“ blendet Info-Symbole, Hilfe-Chips und Hinweise ein oder aus. „Entitäts-Schalter“ zeigt an jeder Einstellung das Symbol „auch im Gerät“.
+
+Auch im Gerät: Viele Einstellungen gibt es zunächst nur hier, ohne Entität. Ein Tipp auf das Symbol legt sie als Entität (Kategorie Konfiguration) am Gerät an, z. B. für Automationen und Dashboards; ein zweiter Tipp entfernt sie wieder. Der Wert ist immer derselbe, egal wo du ihn änderst.
+
+„Alle im Gerät zeigen“ legt für dieses Display alle an. „Standard wiederherstellen“ lässt nur Bildschirm und Bildschirmschoner als Entität; die Einstellungswerte bleiben unverändert.
+
+<!-- /help:view -->
+
+<!-- help:dashboard -->
+<a id="dashboard"></a>
+
+## Dashboard
+
+![Dashboard](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/wiki/help/style.de.svg)
+
+Dashboard und Startseite legen fest, was das Display zeigt. Theme und Modus bestimmen die Farben, wie in HA.
+
+Kartenstil Standard zeichnet wie Home Assistant. M3 zeichnet Badges und Mehr-Infos-Fenster im Material-3-Stil der M3 Cards; dafür müssen die M3 Cards in HACS installiert sein. Stellt eine Karte selbst etwas ein (detail_mode), behält sie das.
+
+<!-- /help:dashboard -->
+
+<!-- help:gestures -->
+<a id="gestures"></a>
+
+## Gesten und Tasten
+
+Gesten führst du auf dem Bildschirm aus: Tippen, lang drücken, Wischen, vom Rand, mit 1 bis 3 Fingern. Tasten sind die Tasten am Rahmen und der Schalteingang (SW).
+
+Jede Belegung startet eine Aktion: App-Funktion, Ansicht oder Dashboard öffnen, Entität öffnen oder umschalten, Skript. „Nur Ereignis an HA“ meldet die Geste an die Entität „Geste“, eine Automation entscheidet. Tasten melden ihr Ereignis immer, auch wenn sie belegt sind.
+
+Der Notfall-Neustart (5× Tippen, dann nach unten wischen) ist vorbelegt und startet die App neu, wenn sie hängt.
+
+<!-- /help:gestures -->
+
+<details>
+<summary>Bereiche der Einstellungsseite</summary>
+
+| Bereich | Inhalt |
+|---|---|
+| Bildschirm | Helligkeit, automatische Helligkeit, automatisch ausschalten, Zeit bis aus, Annäherung, Wecken per Berührung, Tippton |
+| Darstellung | Hell/Dunkel, Theme, Zoom, Titelleiste |
+| Thermostat | Voreinstellungen, Zeitplan, Sensor, Standalone-Modus ohne HA |
+| Mitteilungen | offene Mitteilungen, stumm, Ton, Position, Wischrichtungen, Leuchtleiste, Live-Badges |
+| Gesten | Gesten aufnehmen und zuweisen |
+| System | Verbindung und HA-Adresse, Update, App neu starten, Cache leeren, Zoom/Theme zurücksetzen, adb, Log |
+
+Selten genutzte Punkte liegen auf Unterseiten mit Zurück-Pfeil.
+
+</details>
+
+<details>
+<summary>Zoom</summary>
+
+Zoom ist ein Faktor auf die Android-Systemdichte in **5-%-Schritten** (100 % = System). X2 und X2i gehen bis 170 %
+(etwa ein 240 px breites CSS-Layout). Einstellbar über die Auswahl-Entität *Zoom*, die Seitenleiste (*Dashboard* ›
+*Anzeige*) oder die Einstellungsseite. Zoom ändert die Spaltenzahl von Abschnitts-Ansichten wie ein schmaleres Browserfenster.
+
+</details>
+
+<details>
+<summary>Zwischen Ansichten wischen</summary>
+
+Die Seite folgt dem Finger; Nachbaransichten werden im Hintergrund vorbereitet. Nach 18 % der Breite (oder mit einem
+schnellen Wisch) loslassen, um die Ansicht zu wechseln. Eine Kerbe oben zeigt Symbol und Titel der Zielansicht; das
+Symbol wird in der Primärfarbe gezeigt, sobald Loslassen wechselt.
+
+</details>
+
+<details>
+<summary>Gesten-Ereignisse und ein Beispiel</summary>
+
+| Ereignis-Entität | Ereignistypen |
+|---|---|
+| *Wischen* | `from_left`, `from_right`, `from_top`, `from_bottom` (ein Finger vom Rand), `left_2` … `down_3` (2–3 Finger) |
+| *Tippen* | `double_1`, `triple_1`, `long_1`, `tap_2` … `long_3` (2–3 Finger) |
+| *Geste* | eigene aufgenommene Gesten, nach Name |
+| *Taste n*, *Ein/Aus-Taste*, *Eingang n Druck* | `short`, `double`, `triple`, `long` |
+
+Eigene Gesten können auch Systemfunktionen auslösen: App neu starten, Einstellungen öffnen, Startseite, neu verbinden.
+Standard: **5 × tippen, dann nach unten wischen = App neu starten**.
+
+```yaml
+triggers:
+  - trigger: state
+    entity_id: event.kitchen_shelly_wall_display_x2_swipe
+    attribute: event_type
+    to: up_2
+actions:
+  - action: light.turn_off
+    target:
+      area_id: kitchen
+```
+
+</details>
