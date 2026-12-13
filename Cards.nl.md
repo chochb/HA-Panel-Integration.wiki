@@ -11,6 +11,8 @@ HA Panel tekent **193 kaarttypen** native: Home Assistant-kaarten, populaire HAC
 
 > [!TIP]
 > `card_mod`-stijlen werken op alle native kaarten (ook Jinja-templates en icoonstijlen). Vanaf app 3.2 ook `@keyframes`/`animation` (dekking, transform, gloed, rand- en icoonkleur) – per display uit te schakelen onder Weergave › Animaties, in de schermbeveiliging altijd stil.
+>
+> **Card Style Studio** (visuele editor voor card_mod): achtergrond, verloop, rand, hoeken, icoonkleur en -grootte, accentkleur, drempelkleuren en kopstijl worden vanaf app 3.2.1b5 native getoond. Nog niet: filters (grijstinten, helderheid, vervaging) en tekstkleur/lettertype.
 
 ## Typische situaties
 
@@ -654,8 +656,8 @@ Gegenereerd uit de app-code; nieuwste stabiele app-versie: **2.53**. Kaarten met
 #### `custom:mini-graph-card`
 
 - **Since:** app 3.2
-- **Options:** `entities`, `icon`, `icon_image`, `name`, `unit`, `group`, `hours_to_show`, `points_per_hour`, `aggregate_func`, `group_by`, `update_interval`, `height`, `bar_spacing`, `line_width`, `line_color`, `color_thresholds`, `color_thresholds_transition`, `decimals`, `hour24`, `font_size`, `font_size_header`, `align_header`, `align_icon`, `align_state`, `lower_bound`, `upper_bound`, `min_bound_range`, `lower_bound_secondary`, `upper_bound_secondary`, `min_bound_range_secondary`, `smoothing`, `state_map`, `value_factor`, `logarithmic`
-- **Partly:** `show` – Points/labels: hover are hidden (no hover on the display); no tooltip when tapping the graph; `tap_action` – Url and fire-dom-event have no effect
+- **Options:** `entities`, `icon`, `icon_image`, `name`, `unit`, `group`, `hours_to_show`, `points_per_hour`, `aggregate_func`, `group_by`, `update_interval`, `height`, `bar_spacing`, `line_width`, `line_color`, `color_thresholds`, `color_thresholds_transition`, `decimals`, `hour24`, `font_size`, `font_size_header`, `align_header`, `align_icon`, `align_state`, `lower_bound`, `upper_bound`, `min_bound_range`, `lower_bound_secondary`, `upper_bound_secondary`, `min_bound_range_secondary`, `smoothing`, `state_map`, `value_factor`, `logarithmic`, `show`
+- **Partly:** `show.points`, `show.labels`, `show.labels_secondary`: `hover` – no hover on the display, they stay hidden; `tap_action` – Url and fire-dom-event have no effect
 - **Ignored:** `cache`, `animate`, `compress`, `hold_action`, `double_tap_action`
 
 #### `custom:mushroom-alarm-control-panel-card`
