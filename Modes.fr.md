@@ -6,7 +6,7 @@ Préréglages : **Do not disturb**, **Focus** et **Sleep** (noms modifiables). V
 
 ## Modifier un mode
 
-![Pastilles d’état avec la pastille du mode](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/4e15caf605614fb03cc8c66079dd14a3247c34f6/docs/images/wiki/modes-pills.png)
+![Pastilles d’état avec la pastille du mode](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/wiki/modes-pills.png)
 
 1. Ouvrez **HA Panel** dans la barre latérale et choisissez un écran.
 2. Touchez la **pastille du mode** dans la barre d’état (icône et nom, d’abord *Standard*) et choisissez un mode ou **＋ Nouveau mode**.
@@ -16,7 +16,7 @@ Préréglages : **Do not disturb**, **Focus** et **Sleep** (noms modifiables). V
 
 Choisir un mode dans la pastille ne l’**active pas** ; cela affiche seulement ses réglages.
 
-![Réglages du mode Sleep](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/4e15caf605614fb03cc8c66079dd14a3247c34f6/docs/images/wiki/modes-layer.jpg)
+![Réglages du mode Sleep](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/wiki/modes-layer.jpg)
 
 | La ligne affiche | Signification |
 |---|---|

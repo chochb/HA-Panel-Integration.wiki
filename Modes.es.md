@@ -6,7 +6,7 @@ Predefinidos: **Do not disturb**, **Focus** y **Sleep** (nombres editables). Pue
 
 ## Editar un modo
 
-![Píldoras de estado con la píldora del modo](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/4e15caf605614fb03cc8c66079dd14a3247c34f6/docs/images/wiki/modes-pills.png)
+![Píldoras de estado con la píldora del modo](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/wiki/modes-pills.png)
 
 1. Abre **HA Panel** en la barra lateral y elige una pantalla.
 2. Toca la **píldora del modo** en la barra de estado (icono y nombre, al principio *Estándar*) y elige un modo o **＋ Nuevo modo**.
@@ -16,7 +16,7 @@ Predefinidos: **Do not disturb**, **Focus** y **Sleep** (nombres editables). Pue
 
 Elegir un modo en la píldora **no** lo activa; solo muestra sus ajustes.
 
-![Ajustes del modo Sleep](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/4e15caf605614fb03cc8c66079dd14a3247c34f6/docs/images/wiki/modes-layer.jpg)
+![Ajustes del modo Sleep](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/wiki/modes-layer.jpg)
 
 | La fila muestra | Significado |
 |---|---|

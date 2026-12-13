@@ -6,7 +6,7 @@ Presets: **Do not disturb**, **Focus** and **Sleep**. You can change them, delet
 
 ## Edit a mode
 
-![Status pills with the mode pill](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/4e15caf605614fb03cc8c66079dd14a3247c34f6/docs/images/wiki/modes-pills.png)
+![Status pills with the mode pill](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/wiki/modes-pills.png)
 
 1. Open **HA Panel** in the sidebar and pick a display.
 2. Tap the **mode pill** in the status bar (icon and name, *Standard* at first) and pick a mode, or **＋ New mode**.
@@ -16,7 +16,7 @@ Presets: **Do not disturb**, **Focus** and **Sleep**. You can change them, delet
 
 Picking a mode in the pill does **not** switch it on; it only shows its settings.
 
-![Settings of the Sleep mode](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/4e15caf605614fb03cc8c66079dd14a3247c34f6/docs/images/wiki/modes-layer.jpg)
+![Settings of the Sleep mode](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/wiki/modes-layer.jpg)
 
 | Row shows | Meaning |
 |---|---|

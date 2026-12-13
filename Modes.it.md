@@ -6,7 +6,7 @@ Predefinite: **Do not disturb**, **Focus** e **Sleep** (nomi modificabili). Puoi
 
 ## Modificare una modalità
 
-![Pillole di stato con la pillola della modalità](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/4e15caf605614fb03cc8c66079dd14a3247c34f6/docs/images/wiki/modes-pills.png)
+![Pillole di stato con la pillola della modalità](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/wiki/modes-pills.png)
 
 1. Apri **HA Panel** nella barra laterale e scegli un display.
 2. Tocca la **pillola della modalità** nella barra di stato (icona e nome, all’inizio *Standard*) e scegli una modalità o **＋ Nuova modalità**.
@@ -16,7 +16,7 @@ Predefinite: **Do not disturb**, **Focus** e **Sleep** (nomi modificabili). Puoi
 
 Scegliere una modalità nella pillola **non** la attiva; ne mostra solo le impostazioni.
 
-![Impostazioni della modalità Sleep](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/4e15caf605614fb03cc8c66079dd14a3247c34f6/docs/images/wiki/modes-layer.jpg)
+![Impostazioni della modalità Sleep](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/wiki/modes-layer.jpg)
 
 | La riga mostra | Significato |
 |---|---|

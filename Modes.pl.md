@@ -6,7 +6,7 @@ Gotowe tryby: **Do not disturb**, **Focus** i **Sleep** (nazwy do zmiany). Może
 
 ## Edycja trybu
 
-![Pigułki stanu z pigułką trybu](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/4e15caf605614fb03cc8c66079dd14a3247c34f6/docs/images/wiki/modes-pills.png)
+![Pigułki stanu z pigułką trybu](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/wiki/modes-pills.png)
 
 1. Otwórz **HA Panel** na pasku bocznym i wybierz wyświetlacz.
 2. Dotknij **pigułki trybu** na pasku stanu (ikona i nazwa, na początku *Standard*) i wybierz tryb lub **＋ Nowy tryb**.
@@ -16,7 +16,7 @@ Gotowe tryby: **Do not disturb**, **Focus** i **Sleep** (nazwy do zmiany). Może
 
 Wybór trybu w pigułce **nie** włącza go; pokazuje tylko jego ustawienia.
 
-![Ustawienia trybu Sleep](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/4e15caf605614fb03cc8c66079dd14a3247c34f6/docs/images/wiki/modes-layer.jpg)
+![Ustawienia trybu Sleep](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/wiki/modes-layer.jpg)
 
 | Wiersz pokazuje | Znaczenie |
 |---|---|

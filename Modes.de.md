@@ -6,7 +6,7 @@ Vorgaben: **Nicht stören**, **Fokus** und **Schlafen**. Du kannst sie ändern, 
 
 ## Modus bearbeiten
 
-![Statuspillen mit Modus-Pille](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/4e15caf605614fb03cc8c66079dd14a3247c34f6/docs/images/wiki/modes-pills.png)
+![Statuspillen mit Modus-Pille](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/wiki/modes-pills.png)
 
 1. **HA Panel** in der Seitenleiste öffnen, Display wählen.
 2. Die **Modus-Pille** in der Statusleiste antippen (Symbol und Name, anfangs *Standard*) und einen Modus wählen oder **＋ Neuer Modus**.
@@ -16,7 +16,7 @@ Vorgaben: **Nicht stören**, **Fokus** und **Schlafen**. Du kannst sie ändern, 
 
 Einen Modus in der Pille wählen schaltet ihn **nicht** ein, es zeigt nur seine Einstellungen.
 
-![Einstellungen des Modus Schlafen](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/4e15caf605614fb03cc8c66079dd14a3247c34f6/docs/images/wiki/modes-layer.jpg)
+![Einstellungen des Modus Schlafen](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/wiki/modes-layer.jpg)
 
 | Zeile zeigt | Bedeutung |
 |---|---|

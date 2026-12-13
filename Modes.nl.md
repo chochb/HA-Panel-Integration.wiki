@@ -6,7 +6,7 @@ Standaardmodi: **Do not disturb**, **Focus** en **Sleep** (namen aanpasbaar). Je
 
 ## Modus bewerken
 
-![Statuspillen met de moduspil](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/4e15caf605614fb03cc8c66079dd14a3247c34f6/docs/images/wiki/modes-pills.png)
+![Statuspillen met de moduspil](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/wiki/modes-pills.png)
 
 1. Open **HA Panel** in de zijbalk en kies een display.
 2. Tik op de **moduspil** in de statusbalk (pictogram en naam, eerst *Standaard*) en kies een modus of **＋ Nieuwe modus**.
@@ -16,7 +16,7 @@ Standaardmodi: **Do not disturb**, **Focus** en **Sleep** (namen aanpasbaar). Je
 
 Een modus kiezen in de pil zet hem **niet** aan; je ziet alleen zijn instellingen.
 
-![Instellingen van de modus Sleep](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/4e15caf605614fb03cc8c66079dd14a3247c34f6/docs/images/wiki/modes-layer.jpg)
+![Instellingen van de modus Sleep](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/wiki/modes-layer.jpg)
 
 | Rij toont | Betekenis |
 |---|---|
