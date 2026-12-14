@@ -51,7 +51,7 @@ Instala la integración una vez; después cada pantalla se configura con un asis
 <details>
 <summary>adb en un NSPanel Pro, tableta u otro panel</summary>
 
-- **NSPanel Pro:** ver [NSPanel Pro](NSPanel-Pro.md). Acepta adb sin preguntar.
+- **NSPanel Pro:** ver [NSPanel Pro](NSPanel-Pro). Acepta adb sin preguntar.
 - **Tabletas:** Ajustes de Android › Acerca de › toca 7 veces **Número de compilación** › Opciones de desarrollador › **Depuración USB** activada.
   Android 11+: **Depuración inalámbrica** activada; más antiguo: una vez por USB, `adb devices`, confirmar, `adb tcpip 5555`.
   Algunos paneles ya traen adb en el puerto 5555.
@@ -104,6 +104,6 @@ versión anterior se conserva (`hapanel-prev.apk`) para volver atrás. Los APK p
 encajan. Deja el campo vacío para poner tú mismo `hapanel.apk` y `hapanel.json` en `/config/hapanel/`.
 
 Las nuevas versiones de la app aparecen como `update.<display>_app`; instalar conserva acceso, clave y ajustes. Las
-actualizaciones de la integración llegan por el Marketplace (o HACS). Ver también [Canal beta](Beta-Channel.md).
+actualizaciones de la integración llegan por el Marketplace (o HACS). Ver también [Canal beta](Beta-Channel).
 
 </details>

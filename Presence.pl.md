@@ -57,7 +57,7 @@ Co się wtedy dzieje, ustawiasz w dwóch miejscach: Funkcje › Plakietki na ży
 
 - Dopóki czujnik nic nie zgłosi, wyświetlacz uznaje się za *obecny* (nic nie jest ukrywane).
 - Ręczne włączenie ekranu (dotyk, HA) znosi blokadę obecności, aż ekran się wyłączy.
-- Akcje ekranu używają zwykłego [sterowania ekranem](Screen.md); na wyświetlaczach bez sterowania podświetleniem wygaszacz jest po prostu zamykany.
+- Akcje ekranu używają zwykłego [sterowania ekranem](Screen); na wyświetlaczach bez sterowania podświetleniem wygaszacz jest po prostu zamykany.
 - Od aplikacji 2.47 / integracji 2.4.0.
 
 </details>

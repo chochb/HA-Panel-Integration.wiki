@@ -21,7 +21,7 @@ HA Panel draws **193 card types** natively: Home Assistant cards, popular HACS c
 | a card type is listed below | it is drawn natively, like in the browser |
 | an option is under *Partly* | it works with the limitation in the note |
 | an option is under *Ignored* | it makes no sense on a wall display and causes no finding |
-| a card is missing | open a [card request](https://github.com/chochb/HA-Panel/issues/new?template=card_request.yml) or see [Contributing cards](Contributing-Cards.md) |
+| a card is missing | open a [card request](https://github.com/chochb/HA-Panel/issues/new?template=card_request.yml) or see [Contributing cards](Contributing-Cards) |
 
 <details>
 <summary>How to read the list</summary>

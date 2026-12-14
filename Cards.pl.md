@@ -21,7 +21,7 @@ HA Panel rysuje natywnie **193 typów kart**: karty Home Assistant, popularne ka
 | typ karty jest na liście poniżej | jest rysowany natywnie, jak w przeglądarce |
 | opcja jest w *Partly* | działa z ograniczeniem z uwagi |
 | opcja jest w *Ignored* | nie ma sensu na wyświetlaczu ściennym i nie tworzy ustalenia |
-| brakuje karty | otwórz [prośbę o kartę](https://github.com/chochb/HA-Panel/issues/new?template=card_request.yml) lub zobacz [Dodawanie kart](Contributing-Cards.md) |
+| brakuje karty | otwórz [prośbę o kartę](https://github.com/chochb/HA-Panel/issues/new?template=card_request.yml) lub zobacz [Dodawanie kart](Contributing-Cards) |
 
 <details>
 <summary>Jak czytać listę</summary>

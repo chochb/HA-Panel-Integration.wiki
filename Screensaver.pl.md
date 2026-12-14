@@ -23,7 +23,7 @@ Gdy nikt nie dotyka ekranu, zamiast panelu pokazuje zegar, zdjęcia, ruchomą po
 | masz własne zdjęcia w HA, Immich lub Zdjęciach Google | źródło **Własne** › foldery multimediów |
 | chcesz widzieć kamery w spoczynku | źródło **Encje obrazu** (do 8, rotacja lub siatka) |
 | zdjęcia mają pasować do pory dnia | zmiana **Przy zmianie pory dnia** (własne zdjęcia: foldery jak `Sunset`, `Night`) |
-| automatyzacja ma pokazać wygaszacz | `switch.<display>_screensaver` włączony (przytrzymany, bez auto-wyłączenia; zob. [Sterowanie ekranem](Screen.md)) |
+| automatyzacja ma pokazać wygaszacz | `switch.<display>_screensaver` włączony (przytrzymany, bez auto-wyłączenia; zob. [Sterowanie ekranem](Screen)) |
 | tekst słabo widać na jasnym zdjęciu | tło za zegarem i informacjami dopasowuje się samo (*Zdjęcia › Czytelność*) |
 
 <!-- help:screensaver -->
@@ -66,7 +66,7 @@ Zmiana zdjęć według czasu, przy zmianie pory dnia i pogody, dowolnie łączon
 | Widok pulpitu | jeden widok przypisanego pulpitu |
 
 Stuknięcie pogody lub bloku multimediów otwiera odpowiednie okno szczegółów. Aktywności na żywo i plakietki mogą
-pojawiać się w wygaszaczu ([Powiadomienia](Notifications.md)).
+pojawiać się w wygaszaczu ([Powiadomienia](Notifications)).
 
 </details>
 

@@ -18,7 +18,7 @@ Invia messaggi, barre di avanzamento, conti alla rovescia e schede a un display,
        notification_icon: mdi:doorbell
    ```
 3. Per un'**attività live** aggiungi `live_update: true` e `progress` (o un conto alla rovescia); reinvia con lo stesso `tag` per aggiornarla.
-4. Niente YAML? Crea uno script dal blueprint **HA Panel – Mitteilung, Live-Aktivität oder Karte** ([Blueprint](Notifications.md#blueprint)).
+4. Niente YAML? Crea uno script dal blueprint **HA Panel – Mitteilung, Live-Aktivität oder Karte** ([Blueprint](Notifications#blueprint)).
 
 > [!TIP]
 > Le automazioni scritte per `notify.mobile_app_*` funzionano con poche o nessuna modifica.
@@ -46,7 +46,7 @@ Usa lo script nelle automazioni come qualsiasi altra azione. I campi di testo ac
 | suona il campanello | `popup: true` + `card` (telecamera) apre subito un pop-up |
 | l'attività non deve coprire il pannello | `badge: true`: compare come badge live |
 | ha finito | `message: clear_notification` con lo stesso `tag` |
-| nella stanza non c'è nessuno | le attività attendono invisibili ([Presenza](Presence.md)) |
+| nella stanza non c'è nessuno | le attività attendono invisibili ([Presenza](Presence)) |
 | scorri via un'attività live | resta come badge; tocca il badge per rivederla |
 | vuoi tranquillità | tieni premuta una notifica › silenzia (questa, tutte o per un po') |
 
@@ -128,7 +128,7 @@ data:
 ```
 
 Per tutti i display: `hapanel.notify` con tutti i display o aree; ogni display decide come mostrarla (modalità
-badge, salvaschermo, [presenza](Presence.md)).
+badge, salvaschermo, [presenza](Presence)).
 
 </details>
 
@@ -197,7 +197,7 @@ Per display in Home Assistant (barra laterale *HA Panel* › display › *Funzio
 | Tocco nel salvaschermo | **Resta attivo** (dettagli sopra il salvaschermo) / **Termina** (come ogni tocco, poi dettagli nel pannello) |
 
 `data.badge` in una notifica sostituisce *Mostra attività live* per quell'attività. Con la
-[presenza](Presence.md) un display può nascondere attività e badge mentre non c'è nessuno.
+[presenza](Presence) un display può nascondere attività e badge mentre non c'è nessuno.
 
 </details>
 

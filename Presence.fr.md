@@ -57,7 +57,7 @@ Ce qui se passe alors se règle à deux endroits : Fonctions › Badges en direc
 
 - Tant qu’aucun capteur n’a répondu, le panneau compte comme *présent* (rien n’est masqué).
 - Allumer l’écran à la main (toucher, HA) lève le verrou de présence jusqu’à ce que l’écran s’éteigne.
-- Les actions d’écran utilisent le [contrôle de l’écran](Screen.md) normal ; sur les panneaux sans contrôle du rétroéclairage, l’écran de veille est quitté directement.
+- Les actions d’écran utilisent le [contrôle de l’écran](Screen) normal ; sur les panneaux sans contrôle du rétroéclairage, l’écran de veille est quitté directement.
 - Depuis l’app 2.47 / l’intégration 2.4.0.
 
 </details>

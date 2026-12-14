@@ -4,7 +4,7 @@ HA Panel dibuja cada tarjeta de forma nativa en Kotlin, así que cada tipo de ta
 
 ## Conseguir soporte para una tarjeta
 
-1. Mira [Tarjetas compatibles](Cards.md): quizá ya está o solo falta una opción.
+1. Mira [Tarjetas compatibles](Cards): quizá ya está o solo falta una opción.
 2. Abre una [solicitud de tarjeta](https://github.com/chochb/HA-Panel/issues/new?template=card_request.yml) con el YAML de la tarjeta, una captura de Home Assistant y un enlace a su código fuente.
 3. O constrúyela: usa el prompt de IA de abajo en Claude Code, Codex, Cursor … en un fork de `chochb/HA-Panel`.
 4. Abre una pull request con capturas **HA vs. HA Panel** lado a lado.

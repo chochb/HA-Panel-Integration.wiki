@@ -7,26 +7,26 @@ HA Panel wyświetla pulpity Home Assistant **natywnie** na panelach ściennych i
 
 | Chcę … | Strona |
 |---|---|
-| skonfigurować wyświetlacz | [Instalacja](Installation.md) |
-| sterować, kiedy ekran jest włączony, przyciemniony lub wyłączony | [Sterowanie ekranem](Screen.md) |
-| pokazywać zegar, zdjęcia lub pogodę w spoczynku | [Wygaszacz ekranu](Screensaver.md) |
-| wysyłać powiadomienia i aktywności na żywo | [Powiadomienia](Notifications.md) |
-| tworzyć powiadomienia bez YAML | [Powiadomienia › Blueprint](Notifications.md#blueprint) |
-| pokazywać rzeczy tylko, gdy ktoś jest w pokoju | [Obecność](Presence.md) |
-| przełączać kilka ustawień naraz (Nie przeszkadzać, Sen …) | [Tryby](Modes.pl.md) |
-| zmienić zoom, pasek tytułu, widok startowy lub przesunięcia | [Ustawienia wyświetlacza](Display-Settings.md) |
-| używać Przeglądu, Obszarów, simon42 lub Grafit | [Pulpity automatyczne](Automatic-Dashboards.md) |
-| sprawdzić, czy moje karty są obsługiwane | [Obsługiwane karty](Cards.md) · [M3 Cards](M3-Cards.md) |
-| pozwolić wyświetlaczowi sterować ogrzewaniem | [Termostat](Thermostat.md) |
-| używać głosu, proxy Bluetooth lub kamery | [Funkcje](Features.md) |
-| dbać o baterię tabletu | [Automatyka baterii](Battery-Automation.md) |
-| używać Sonoff NSPanel Pro | [NSPanel Pro](NSPanel-Pro.md) |
-| testować nowe wersje jako pierwszy | [Kanał beta](Beta-Channel.md) |
-| wrócić do oryginalnej aplikacji lub odinstalować | [Oryginalna aplikacja i odinstalowanie](Stargate-and-Uninstall.md) |
-| rozwiązać problem | [Rozwiązywanie problemów](Troubleshooting.md) |
-| zgłosić problem | [Zgłaszanie problemów](Reporting-Issues.md) |
-| dodać obsługę karty | [Dodawanie kart](Contributing-Cards.md) |
-| zrozumieć, co i jak jest chronione | [Bezpieczeństwo](Security.md) |
+| skonfigurować wyświetlacz | [Instalacja](Installation) |
+| sterować, kiedy ekran jest włączony, przyciemniony lub wyłączony | [Sterowanie ekranem](Screen) |
+| pokazywać zegar, zdjęcia lub pogodę w spoczynku | [Wygaszacz ekranu](Screensaver) |
+| wysyłać powiadomienia i aktywności na żywo | [Powiadomienia](Notifications) |
+| tworzyć powiadomienia bez YAML | [Powiadomienia › Blueprint](Notifications#blueprint) |
+| pokazywać rzeczy tylko, gdy ktoś jest w pokoju | [Obecność](Presence) |
+| przełączać kilka ustawień naraz (Nie przeszkadzać, Sen …) | [Tryby](Modes.pl) |
+| zmienić zoom, pasek tytułu, widok startowy lub przesunięcia | [Ustawienia wyświetlacza](Display-Settings) |
+| używać Przeglądu, Obszarów, simon42 lub Grafit | [Pulpity automatyczne](Automatic-Dashboards) |
+| sprawdzić, czy moje karty są obsługiwane | [Obsługiwane karty](Cards) · [M3 Cards](M3-Cards) |
+| pozwolić wyświetlaczowi sterować ogrzewaniem | [Termostat](Thermostat) |
+| używać głosu, proxy Bluetooth lub kamery | [Funkcje](Features) |
+| dbać o baterię tabletu | [Automatyka baterii](Battery-Automation) |
+| używać Sonoff NSPanel Pro | [NSPanel Pro](NSPanel-Pro) |
+| testować nowe wersje jako pierwszy | [Kanał beta](Beta-Channel) |
+| wrócić do oryginalnej aplikacji lub odinstalować | [Oryginalna aplikacja i odinstalowanie](Stargate-and-Uninstall) |
+| rozwiązać problem | [Rozwiązywanie problemów](Troubleshooting) |
+| zgłosić problem | [Zgłaszanie problemów](Reporting-Issues) |
+| dodać obsługę karty | [Dodawanie kart](Contributing-Cards) |
+| zrozumieć, co i jak jest chronione | [Bezpieczeństwo](Security) |
 
 > [!TIP]
 > W Home Assistant ikona książki w nagłówku strony **HA Panel** otwiera tę wiki w Twoim języku.
@@ -35,7 +35,7 @@ HA Panel wyświetla pulpity Home Assistant **natywnie** na panelach ściennych i
 <summary>Obsługiwane urządzenia</summary>
 
 - **Shelly Wall Display** X2, X2i, XL (w codziennym użyciu), X1i (raport użytkownika), X1 (pierwszy raport)
-- **Sonoff NSPanel Pro** 86/120 Gen1 i 86 Gen2 (zob. [NSPanel Pro](NSPanel-Pro.md))
+- **Sonoff NSPanel Pro** 86/120 Gen1 i 86 Gen2 (zob. [NSPanel Pro](NSPanel-Pro))
 - **Tablety z Androidem** od Androida 7.0 (np. Teclast T65) i inne panele ścienne z Androidem
   ([daj nam znać](https://github.com/chochb/HA-Panel-Integration/issues/new))
 

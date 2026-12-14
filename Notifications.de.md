@@ -18,7 +18,7 @@ Nachrichten, Fortschrittsbalken, Countdowns und Karten an ein Display senden, wi
        notification_icon: mdi:doorbell
    ```
 3. Für eine **Live-Aktivität** `live_update: true` und `progress` (oder einen Countdown) ergänzen; mit demselben `tag` erneut senden, um sie zu aktualisieren.
-4. Ohne YAML: ein Skript aus der Blueprint **HA Panel – Mitteilung, Live-Aktivität oder Karte** anlegen ([Blueprint](Notifications.md#blueprint)).
+4. Ohne YAML: ein Skript aus der Blueprint **HA Panel – Mitteilung, Live-Aktivität oder Karte** anlegen ([Blueprint](Notifications#blueprint)).
 
 > [!TIP]
 > Automationen für `notify.mobile_app_*` funktionieren mit wenigen oder keinen Änderungen.
@@ -46,7 +46,7 @@ Das Skript lässt sich in Automationen wie jede andere Aktion nutzen. Textfelder
 | es klingelt | `popup: true` + `card` (Kamera) öffnet sofort ein Pop-up |
 | die Aktivität das Dashboard nicht verdecken soll | `badge: true`: sie erscheint als Live-Badge |
 | sie fertig ist | `message: clear_notification` mit demselben `tag` |
-| niemand im Raum ist | Live-Aktivitäten warten unsichtbar ([Anwesenheit](Presence.md)) |
+| niemand im Raum ist | Live-Aktivitäten warten unsichtbar ([Anwesenheit](Presence)) |
 | du eine Live-Aktivität wegwischst | läuft sie als Badge weiter; Badge tippen zeigt sie wieder |
 | du Ruhe brauchst | Mitteilung halten › stumm (diese, alle oder für eine Weile) |
 
@@ -128,7 +128,7 @@ data:
 ```
 
 An alle Displays senden: `hapanel.notify` mit allen Displays oder Bereichen; jedes Display entscheidet selbst, wie es sie
-zeigt (Badge-Modus, Schoner, [Anwesenheit](Presence.md)).
+zeigt (Badge-Modus, Schoner, [Anwesenheit](Presence)).
 
 </details>
 
@@ -197,7 +197,7 @@ Je Display in Home Assistant (Seitenleiste *HA Panel* › Display › *Funktione
 | Tippen im Schoner | **Schoner bleibt** (Details über dem Schoner) / **Schoner beenden** (wie jede Berührung, dann Details auf dem Dashboard) |
 
 `data.badge` in einer Mitteilung überschreibt *Live-Aktivität zeigen* für diese eine Aktivität. Mit
-[Anwesenheit](Presence.md) kann ein Display Live-Aktivitäten und Badges auch ausblenden, solange niemand da ist.
+[Anwesenheit](Presence) kann ein Display Live-Aktivitäten und Badges auch ausblenden, solange niemand da ist.
 
 </details>
 

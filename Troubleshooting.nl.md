@@ -8,7 +8,7 @@ Zoek je probleem hieronder. Elk antwoord begint met wat je moet doen.
 <details>
 <summary>De wizard zegt dat het display niet antwoordt op poort 5555</summary>
 
-Zet adb aan zoals in [Installatie](Installation.md). Na een fabrieksreset staat het weer uit.
+Zet adb aan zoals in [Installatie](Installation). Na een fabrieksreset staat het weer uit.
 
 </details>
 
@@ -30,7 +30,7 @@ Verwacht: de nieuwe installatie heeft een nieuwe sleutel. Keur hem goed.
 <summary>Reparatie „Dashboard … niet ondersteund”</summary>
 
 Het dashboard gebruikt kaarten of opties die de app niet tekent. Vervang ze (bijv. door tegels), verwijder ze of negeer
-het probleem. Zie [Ondersteunde kaarten](Cards.md) en [Kaarten bijdragen](Contributing-Cards.md).
+het probleem. Zie [Ondersteunde kaarten](Cards) en [Kaarten bijdragen](Contributing-Cards).
 
 </details>
 
@@ -62,7 +62,7 @@ Bluetooth zelf aan en herstart het als Android stopt met scannen (hooguit elk uu
 <summary>Een live-activiteit is na het vegen verdwenen</summary>
 
 Ze loopt door als badge in de badgerij (of als gloeibalk als live-badges uit staan). Houd de badge vast om haar weer te
-tonen. Zie [Meldingen](Notifications.md).
+tonen. Zie [Meldingen](Notifications).
 
 </details>
 
@@ -70,7 +70,7 @@ tonen. Zie [Meldingen](Notifications.md).
 <summary>Een app-update mislukt of wordt niet aangeboden</summary>
 
 Controleer of adb aangezet kan worden (zijbalk › Systeem) en de app-bron in de integratie-opties. Bèta’s komen alleen
-met updatekanaal *Bèta* ([Bètakanaal](Beta-Channel.md)).
+met updatekanaal *Bèta* ([Bètakanaal](Beta-Channel)).
 
 </details>
 
@@ -84,6 +84,6 @@ Dat zijn Android-codenamen. HA Panel hernoemt zulke apparaten naar de modelnaam;
 <details>
 <summary>Een probleem melden</summary>
 
-Download de diagnose van het display en open een bugmelding: [Een probleem melden](Reporting-Issues.md).
+Download de diagnose van het display en open een bugmelding: [Een probleem melden](Reporting-Issues).
 
 </details>

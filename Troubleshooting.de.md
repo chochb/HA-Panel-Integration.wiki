@@ -8,7 +8,7 @@ Such dein Problem unten. Jede Antwort beginnt mit dem, was zu tun ist.
 <details>
 <summary>Der Assistent sagt, das Display antwortet nicht auf Port 5555</summary>
 
-adb wie unter [Installation](Installation.md) einschalten. Nach einem Werksreset ist es wieder aus.
+adb wie unter [Installation](Installation) einschalten. Nach einem Werksreset ist es wieder aus.
 
 </details>
 
@@ -30,7 +30,7 @@ Erwartet: die neue Installation hat einen neuen Schlüssel. Freigeben.
 <summary>Reparatur „Dashboard … nicht unterstützt“</summary>
 
 Das Dashboard nutzt Karten oder Optionen, die die App nicht zeichnet. Ersetzen (z. B. durch Kacheln), entfernen oder
-den Befund ignorieren. Siehe [Unterstützte Karten](Cards.md) und [Karten beitragen](Contributing-Cards.md).
+den Befund ignorieren. Siehe [Unterstützte Karten](Cards) und [Karten beitragen](Contributing-Cards).
 
 </details>
 
@@ -63,7 +63,7 @@ Bluetooth selbst ein und startet es neu, wenn Android nicht mehr scannt (höchst
 <summary>Eine Live-Aktivität ist nach dem Wischen verschwunden</summary>
 
 Sie läuft als Badge in der Badge-Reihe weiter (oder als Leuchtleiste, wenn Live-Badges aus sind). Badge halten, um sie
-wieder zu zeigen. Siehe [Mitteilungen](Notifications.md).
+wieder zu zeigen. Siehe [Mitteilungen](Notifications).
 
 </details>
 
@@ -71,7 +71,7 @@ wieder zu zeigen. Siehe [Mitteilungen](Notifications.md).
 <summary>Ein App-Update scheitert oder wird nicht angeboten</summary>
 
 Prüfen, ob adb eingeschaltet werden kann (Seitenleiste › System), und die App-Quelle in den Integrationsoptionen.
-Betas gibt es nur mit Update-Kanal *Beta* ([Beta-Kanal](Beta-Channel.md)).
+Betas gibt es nur mit Update-Kanal *Beta* ([Beta-Kanal](Beta-Channel)).
 
 </details>
 
@@ -85,6 +85,6 @@ Das sind Android-Codenamen. HA Panel benennt solche Geräte in den Modellnamen u
 <details>
 <summary>Fehler melden</summary>
 
-Diagnose des Displays herunterladen und eine Fehlermeldung anlegen: [Fehler melden](Reporting-Issues.md).
+Diagnose des Displays herunterladen und eine Fehlermeldung anlegen: [Fehler melden](Reporting-Issues).
 
 </details>

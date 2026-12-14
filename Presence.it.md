@@ -57,7 +57,7 @@ Cosa succede allora si imposta in due punti: Funzioni › Badge live («solo con
 
 - Finché nessun sensore risponde, il display conta come *presente* (non si nasconde nulla).
 - Accendere lo schermo a mano (tocco, HA) toglie il blocco di presenza finché lo schermo non si spegne.
-- Le azioni sullo schermo usano il normale [controllo dello schermo](Screen.md); sui display senza controllo della retroilluminazione il salvaschermo viene chiuso direttamente.
+- Le azioni sullo schermo usano il normale [controllo dello schermo](Screen); sui display senza controllo della retroilluminazione il salvaschermo viene chiuso direttamente.
 - Dall’app 2.47 / integrazione 2.4.0.
 
 </details>

@@ -8,7 +8,7 @@ Find your problem below. Each answer starts with what to do.
 <details>
 <summary>The wizard says the display does not answer on port 5555</summary>
 
-Switch on adb as in [Installation](Installation.md). After a factory reset it is off again.
+Switch on adb as in [Installation](Installation). After a factory reset it is off again.
 
 </details>
 
@@ -30,7 +30,7 @@ Expected: the new installation has a new key. Approve it.
 <summary>Repair “Dashboard … not supported”</summary>
 
 The dashboard uses cards or options the app does not draw. Replace them (e.g. by tiles), remove them or ignore the
-issue. See [Supported cards](Cards.md) and [Contributing cards](Contributing-Cards.md).
+issue. See [Supported cards](Cards) and [Contributing cards](Contributing-Cards).
 
 </details>
 
@@ -63,7 +63,7 @@ Bluetooth on by itself and restarts it when Android stops scanning (at most hour
 <summary>A live activity disappeared after swiping</summary>
 
 It runs on as a badge in the badge row (or the glow bar if live badges are off). Hold the badge to show it again.
-See [Notifications](Notifications.md).
+See [Notifications](Notifications).
 
 </details>
 
@@ -71,7 +71,7 @@ See [Notifications](Notifications.md).
 <summary>An app update fails or is not offered</summary>
 
 Check that adb can be switched on (sidebar › System) and the app source URL in the integration options. Betas only
-come with update channel *Beta* ([Beta channel](Beta-Channel.md)).
+come with update channel *Beta* ([Beta channel](Beta-Channel)).
 
 </details>
 
@@ -85,6 +85,6 @@ These are Android codenames. HA Panel renames such devices to the model name; up
 <details>
 <summary>Report a problem</summary>
 
-Download the diagnostics of the display and open a bug report: [Reporting issues](Reporting-Issues.md).
+Download the diagnostics of the display and open a bug report: [Reporting issues](Reporting-Issues).
 
 </details>

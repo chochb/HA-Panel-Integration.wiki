@@ -57,7 +57,7 @@ Was dann passiert, stellst du an zwei Stellen ein: Funktionen › Live-Badges (�
 
 - Bis ein Melder meldet, gilt das Display als *anwesend* (nichts wird versteckt).
 - Wird der Bildschirm von Hand eingeschaltet (Berührung, HA), gilt die Anwesenheitssperre nicht, bis der Bildschirm wieder aus ist.
-- Bildschirmaktionen nutzen die normale [Bildschirmsteuerung](Screen.md); bei Displays ohne Hintergrundbeleuchtungs-Steuerung wird der Schoner direkt beendet.
+- Bildschirmaktionen nutzen die normale [Bildschirmsteuerung](Screen); bei Displays ohne Hintergrundbeleuchtungs-Steuerung wird der Schoner direkt beendet.
 - Seit App 2.47 / Integration 2.4.0.
 
 </details>

@@ -8,7 +8,7 @@ Znajdź swój problem poniżej. Każda odpowiedź zaczyna się od tego, co zrobi
 <details>
 <summary>Kreator mówi, że wyświetlacz nie odpowiada na porcie 5555</summary>
 
-Włącz adb jak w [Instalacji](Installation.md). Po przywróceniu ustawień fabrycznych jest znów wyłączone.
+Włącz adb jak w [Instalacji](Installation). Po przywróceniu ustawień fabrycznych jest znów wyłączone.
 
 </details>
 
@@ -30,7 +30,7 @@ To normalne: nowa instalacja ma nowy klucz. Zatwierdź go.
 <summary>Naprawa „Pulpit … nieobsługiwany”</summary>
 
 Pulpit używa kart lub opcji, których aplikacja nie rysuje. Zastąp je (np. kafelkami), usuń lub zignoruj
-problem. Zob. [Obsługiwane karty](Cards.md) i [Dodawanie kart](Contributing-Cards.md).
+problem. Zob. [Obsługiwane karty](Cards) i [Dodawanie kart](Contributing-Cards).
 
 </details>
 
@@ -62,7 +62,7 @@ Bluetooth i restartuje go, gdy Android przestaje skanować (najwyżej raz na god
 <summary>Aktywność na żywo zniknęła po przesunięciu</summary>
 
 Jest dalej jako plakietka w rzędzie plakietek (lub jako pasek świetlny, gdy plakietki na żywo są wyłączone).
-Przytrzymaj plakietkę, aby znów ją pokazać. Zob. [Powiadomienia](Notifications.md).
+Przytrzymaj plakietkę, aby znów ją pokazać. Zob. [Powiadomienia](Notifications).
 
 </details>
 
@@ -70,7 +70,7 @@ Przytrzymaj plakietkę, aby znów ją pokazać. Zob. [Powiadomienia](Notificatio
 <summary>Aktualizacja aplikacji się nie udaje lub nie jest oferowana</summary>
 
 Sprawdź, czy adb da się włączyć (pasek boczny › System) i URL źródła aplikacji w opcjach
-integracji. Bety przychodzą tylko w kanale *Beta* ([Kanał beta](Beta-Channel.md)).
+integracji. Bety przychodzą tylko w kanale *Beta* ([Kanał beta](Beta-Channel)).
 
 </details>
 
@@ -84,6 +84,6 @@ To nazwy kodowe Androida. HA Panel zmienia nazwy takich urządzeń na nazwę mod
 <details>
 <summary>Zgłaszanie problemów</summary>
 
-Pobierz diagnostykę wyświetlacza i utwórz zgłoszenie błędu: [Zgłaszanie problemów](Reporting-Issues.md).
+Pobierz diagnostykę wyświetlacza i utwórz zgłoszenie błędu: [Zgłaszanie problemów](Reporting-Issues).
 
 </details>

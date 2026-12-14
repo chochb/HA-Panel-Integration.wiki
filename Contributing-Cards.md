@@ -4,7 +4,7 @@ HA Panel draws every card natively in Kotlin, so each card type needs its own im
 
 ## Get a card supported
 
-1. Check [Supported cards](Cards.md): maybe it is there already, or only an option is missing.
+1. Check [Supported cards](Cards): maybe it is there already, or only an option is missing.
 2. Open a [card request](https://github.com/chochb/HA-Panel/issues/new?template=card_request.yml) with the card YAML, a screenshot from Home Assistant and a link to the card's source.
 3. Or build it yourself: copy the AI prompt below into Claude Code, Codex, Cursor … in a fork of `chochb/HA-Panel`.
 4. Open a pull request with screenshots **HA vs. HA Panel** side by side.

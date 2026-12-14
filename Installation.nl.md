@@ -51,7 +51,7 @@ Installeer de integratie één keer; daarna stel je elk display in met een wizar
 <details>
 <summary>adb op een NSPanel Pro, tablet of ander paneel</summary>
 
-- **NSPanel Pro:** zie [NSPanel Pro](NSPanel-Pro.md). Het accepteert adb zonder vraag.
+- **NSPanel Pro:** zie [NSPanel Pro](NSPanel-Pro). Het accepteert adb zonder vraag.
 - **Tablets:** Android-instellingen › Over › tik 7 × op **Buildnummer** › Ontwikkelaarsopties › **USB-foutopsporing** aan.
   Android 11+: **Draadloze foutopsporing** aan; ouder: één keer via USB, `adb devices`, bevestigen, `adb tcpip 5555`.
   Sommige panelen hebben adb al aan op poort 5555.
@@ -104,6 +104,6 @@ is. De vorige versie blijft bewaard (`hapanel-prev.apk`) om terug te gaan. APK�
 gebruikt waar ze passen. Laat het veld leeg om `hapanel.apk` en `hapanel.json` zelf in `/config/hapanel/` te zetten.
 
 Nieuwe app-versies verschijnen als `update.<display>_app`; installeren behoudt toegang, sleutel en instellingen.
-Integratie-updates komen via de Marketplace (of HACS). Zie ook [Bètakanaal](Beta-Channel.md).
+Integratie-updates komen via de Marketplace (of HACS). Zie ook [Bètakanaal](Beta-Channel).
 
 </details>

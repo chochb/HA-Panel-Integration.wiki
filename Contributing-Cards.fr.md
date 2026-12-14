@@ -4,7 +4,7 @@ HA Panel dessine chaque carte en natif en Kotlin, donc chaque type de carte a be
 
 ## Faire prendre en charge une carte
 
-1. Regardez [Cartes prises en charge](Cards.md) : elle y est peut-être déjà, ou seule une option manque.
+1. Regardez [Cartes prises en charge](Cards) : elle y est peut-être déjà, ou seule une option manque.
 2. Ouvrez une [demande de carte](https://github.com/chochb/HA-Panel/issues/new?template=card_request.yml) avec le YAML de la carte, une capture depuis Home Assistant et un lien vers le code source de la carte.
 3. Ou construisez-la : utilisez le prompt IA ci-dessous dans Claude Code, Codex, Cursor … dans un fork de `chochb/HA-Panel`.
 4. Ouvrez une pull request avec des captures **HA vs. HA Panel** côte à côte.

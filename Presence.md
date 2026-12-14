@@ -57,7 +57,7 @@ What happens then is set in two places: Features › Live badges (“only when p
 
 - Until a sensor reports, the display counts as *present* (nothing is hidden).
 - Turning the screen on by hand (touch, HA) lifts the presence lock until the screen goes off again.
-- Screen actions use the normal [screen control](Screen.md); on displays without backlight control the screensaver is ended directly.
+- Screen actions use the normal [screen control](Screen); on displays without backlight control the screensaver is ended directly.
 - Since app 2.47 / integration 2.4.0.
 
 </details>

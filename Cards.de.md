@@ -21,7 +21,7 @@ HA Panel zeichnet **193 Kartentypen** nativ: Home-Assistant-Karten, beliebte HAC
 | ein Kartentyp unten steht | wird er nativ gezeichnet, wie im Browser |
 | eine Option unter *Partly* steht | funktioniert sie mit der Einschränkung im Hinweis |
 | eine Option unter *Ignored* steht | ist sie auf einem Wanddisplay sinnlos und erzeugt keinen Befund |
-| eine Karte fehlt | eine [Kartenanfrage](https://github.com/chochb/HA-Panel/issues/new?template=card_request.yml) öffnen oder [Karten beitragen](Contributing-Cards.md) lesen |
+| eine Karte fehlt | eine [Kartenanfrage](https://github.com/chochb/HA-Panel/issues/new?template=card_request.yml) öffnen oder [Karten beitragen](Contributing-Cards) lesen |
 
 <details>
 <summary>So liest du die Liste</summary>

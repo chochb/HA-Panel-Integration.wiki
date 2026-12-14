@@ -18,7 +18,7 @@ Envía mensajes, barras de progreso, cuentas atrás y tarjetas a una pantalla, c
        notification_icon: mdi:doorbell
    ```
 3. Para una **actividad en directo** añade `live_update: true` y `progress` (o una cuenta atrás); reenvía con el mismo `tag` para actualizarla.
-4. ¿Sin YAML? Crea un script desde el blueprint **HA Panel – Mitteilung, Live-Aktivität oder Karte** ([Blueprint](Notifications.md#blueprint)).
+4. ¿Sin YAML? Crea un script desde el blueprint **HA Panel – Mitteilung, Live-Aktivität oder Karte** ([Blueprint](Notifications#blueprint)).
 
 > [!TIP]
 > Las automatizaciones escritas para `notify.mobile_app_*` funcionan con pocos o ningún cambio.
@@ -46,7 +46,7 @@ Usa el script en automatizaciones como cualquier otra acción. Los campos de tex
 | suena el timbre | `popup: true` + `card` (cámara) abre un pop-up al instante |
 | la actividad no debe tapar el panel | `badge: true`: aparece como insignia en vivo |
 | ha terminado | `message: clear_notification` con el mismo `tag` |
-| no hay nadie en la habitación | las actividades esperan invisibles ([Presencia](Presence.md)) |
+| no hay nadie en la habitación | las actividades esperan invisibles ([Presencia](Presence)) |
 | deslizas una actividad en directo | sigue como insignia; toca la insignia para verla otra vez |
 | quieres tranquilidad | mantén pulsada una notificación › silenciar (esta, todas o un rato) |
 
@@ -128,7 +128,7 @@ data:
 ```
 
 Para todas las pantallas: `hapanel.notify` con todas las pantallas o áreas; cada pantalla decide cómo mostrarla (modo
-insignia, salvapantallas, [presencia](Presence.md)).
+insignia, salvapantallas, [presencia](Presence)).
 
 </details>
 
@@ -197,7 +197,7 @@ Por pantalla en Home Assistant (barra lateral *HA Panel* › pantalla › *Funci
 | Tocar en salvapantallas | **Sigue activo** (detalles sobre el salvapantallas) / **Salir** (como cualquier toque, luego detalles en el panel) |
 
 `data.badge` en una notificación sustituye *Mostrar actividad en directo* para esa actividad. Con la
-[presencia](Presence.md), una pantalla puede ocultar actividades e insignias mientras no hay nadie.
+[presencia](Presence), una pantalla puede ocultar actividades e insignias mientras no hay nadie.
 
 </details>
 

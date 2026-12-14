@@ -18,7 +18,7 @@ Send messages, progress bars, countdowns and cards to a display, like to the Hom
        notification_icon: mdi:doorbell
    ```
 3. For a **live activity** add `live_update: true` and `progress` (or a countdown); send again with the same `tag` to update it.
-4. No YAML? Create a script from the blueprint **HA Panel – Mitteilung, Live-Aktivität oder Karte** ([Blueprint](Notifications.md#blueprint)).
+4. No YAML? Create a script from the blueprint **HA Panel – Mitteilung, Live-Aktivität oder Karte** ([Blueprint](Notifications#blueprint)).
 
 > [!TIP]
 > Automations written for `notify.mobile_app_*` work with few or no changes.
@@ -46,7 +46,7 @@ Use the script in automations like any other action. Text fields accept template
 | someone rings | `popup: true` + `card` (camera) opens a pop-up right away |
 | the activity should not cover the dashboard | `badge: true`: it appears as a live badge |
 | it is done | `message: clear_notification` with the same `tag` |
-| nobody is in the room | live activities wait invisibly ([Presence](Presence.md)) |
+| nobody is in the room | live activities wait invisibly ([Presence](Presence)) |
 | you swipe a live activity away | it keeps running as a badge; tap the badge to show it again |
 | you need quiet | hold a notification › mute (this one, all, or for a while) |
 
@@ -128,7 +128,7 @@ data:
 ```
 
 To send it to all displays, use `hapanel.notify` with all displays or areas; each display
-decides itself how to show it (badge mode, screensaver, [presence](Presence.md)).
+decides itself how to show it (badge mode, screensaver, [presence](Presence)).
 
 </details>
 
@@ -197,7 +197,7 @@ Per display in Home Assistant (sidebar *HA Panel* › display › *Features* ›
 | Tap in the screensaver | **saver stays** (details shown over the screensaver) / **end saver** (like any touch, then details on the dashboard) |
 
 `data.badge` in a notification overrides *Show live activity* for that one activity. With
-[presence](Presence.md) a display can also hide live activities and badges while nobody is there.
+[presence](Presence) a display can also hide live activities and badges while nobody is there.
 
 </details>
 

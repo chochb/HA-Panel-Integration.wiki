@@ -21,7 +21,7 @@ HA Panel dessine **193 types de cartes** en natif : cartes Home Assistant, carte
 | un type de carte figure ci-dessous | il est dessiné en natif, comme dans le navigateur |
 | une option est sous *Partly* | elle fonctionne avec la limite indiquée |
 | une option est sous *Ignored* | elle n’a pas de sens sur un écran mural et ne crée pas de constat |
-| une carte manque | ouvrez une [demande de carte](https://github.com/chochb/HA-Panel/issues/new?template=card_request.yml) ou voyez [Contribuer des cartes](Contributing-Cards.md) |
+| une carte manque | ouvrez une [demande de carte](https://github.com/chochb/HA-Panel/issues/new?template=card_request.yml) ou voyez [Contribuer des cartes](Contributing-Cards) |
 
 <details>
 <summary>Comment lire la liste</summary>

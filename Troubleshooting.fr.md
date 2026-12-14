@@ -8,7 +8,7 @@ Cherchez votre problème ci-dessous. Chaque réponse commence par ce qu’il fau
 <details>
 <summary>L’assistant dit que le panneau ne répond pas sur le port 5555</summary>
 
-Activez adb comme décrit dans [Installation](Installation.md). Après une réinitialisation d’usine, il est de nouveau désactivé.
+Activez adb comme décrit dans [Installation](Installation). Après une réinitialisation d’usine, il est de nouveau désactivé.
 
 </details>
 
@@ -30,7 +30,7 @@ Normal : la nouvelle installation a une nouvelle clé. Approuvez-la.
 <summary>Réparation « Tableau de bord … non pris en charge »</summary>
 
 Le tableau de bord utilise des cartes ou options que l’app ne dessine pas. Remplacez-les (p. ex. par des tuiles),
-supprimez-les ou ignorez le problème. Voir [Cartes prises en charge](Cards.md) et [Contribuer des cartes](Contributing-Cards.md).
+supprimez-les ou ignorez le problème. Voir [Cartes prises en charge](Cards) et [Contribuer des cartes](Contributing-Cards).
 
 </details>
 
@@ -62,7 +62,7 @@ Bluetooth lui-même et le redémarre quand Android cesse de scanner (au plus une
 <summary>Une activité en direct a disparu après un balayage</summary>
 
 Elle continue comme badge dans la rangée de badges (ou comme barre lumineuse si les badges en direct sont désactivés).
-Maintenez le badge pour l’afficher à nouveau. Voir [Notifications](Notifications.md).
+Maintenez le badge pour l’afficher à nouveau. Voir [Notifications](Notifications).
 
 </details>
 
@@ -70,7 +70,7 @@ Maintenez le badge pour l’afficher à nouveau. Voir [Notifications](Notificati
 <summary>Une mise à jour de l’app échoue ou n’est pas proposée</summary>
 
 Vérifiez qu’adb peut être activé (barre latérale › Système) et l’URL de la source de l’app dans les options de
-l’intégration. Les bêtas ne viennent qu’avec le canal *Bêta* ([Canal bêta](Beta-Channel.md)).
+l’intégration. Les bêtas ne viennent qu’avec le canal *Bêta* ([Canal bêta](Beta-Channel)).
 
 </details>
 
@@ -84,6 +84,6 @@ Ce sont des noms de code Android. HA Panel renomme ces appareils avec le nom du 
 <details>
 <summary>Signaler un problème</summary>
 
-Téléchargez les diagnostics de l'écran et ouvrez un rapport de bug : [Signaler un problème](Reporting-Issues.md).
+Téléchargez les diagnostics de l'écran et ouvrez un rapport de bug : [Signaler un problème](Reporting-Issues).
 
 </details>

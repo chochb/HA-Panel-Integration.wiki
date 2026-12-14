@@ -23,7 +23,7 @@ Quando nessuno tocca lo schermo, al suo posto mostra un orologio, foto, il meteo
 | hai le tue foto in HA, Immich o Google Foto | fonte **Proprie** › cartelle multimediali |
 | vuoi vedere le telecamere a riposo | fonte **Entità immagine** (fino a 8, a rotazione o in griglia) |
 | le foto devono seguire il momento della giornata | cambio **Al cambio del momento della giornata** (foto proprie: cartelle come `Sunset`, `Night`) |
-| un'automazione deve mostrare il salvaschermo | `switch.<display>_screensaver` acceso (trattenuto, senza spegnimento auto; vedi [Controllo dello schermo](Screen.md)) |
+| un'automazione deve mostrare il salvaschermo | `switch.<display>_screensaver` acceso (trattenuto, senza spegnimento auto; vedi [Controllo dello schermo](Screen)) |
 | il testo si legge male su una foto chiara | lo sfondo dietro orologio e info si adatta da solo (*Foto › Leggibilità*) |
 
 <!-- help:screensaver -->
@@ -66,7 +66,7 @@ Cambio foto a tempo, al cambio di momento della giornata e di meteo, combinabili
 | Vista della plancia | una vista della plancia assegnata |
 
 Toccare il meteo o il blocco multimediale apre la finestra di dettaglio corrispondente. Attività live e badge possono
-comparire nel salvaschermo ([Notifiche](Notifications.md)).
+comparire nel salvaschermo ([Notifiche](Notifications)).
 
 </details>
 

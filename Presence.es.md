@@ -57,7 +57,7 @@ Lo que ocurre entonces se ajusta en dos sitios: Funciones › Insignias en vivo 
 
 - Hasta que un sensor informe, la pantalla cuenta como *presente* (no se oculta nada).
 - Encender la pantalla a mano (toque, HA) anula el bloqueo de presencia hasta que la pantalla se apague.
-- Las acciones de pantalla usan el [control de pantalla](Screen.md) normal; en pantallas sin control de retroiluminación se cierra el salvapantallas directamente.
+- Las acciones de pantalla usan el [control de pantalla](Screen) normal; en pantallas sin control de retroiluminación se cierra el salvapantallas directamente.
 - Desde la app 2.47 / integración 2.4.0.
 
 </details>

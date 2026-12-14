@@ -21,7 +21,7 @@ HA Panel tekent **193 kaarttypen** native: Home Assistant-kaarten, populaire HAC
 | een kaarttype hieronder staat | wordt het native getekend, zoals in de browser |
 | een optie onder *Partly* staat | werkt ze met de beperking uit de notitie |
 | een optie onder *Ignored* staat | heeft ze geen zin op een wanddisplay en geeft ze geen bevinding |
-| een kaart ontbreekt | open een [kaartverzoek](https://github.com/chochb/HA-Panel/issues/new?template=card_request.yml) of zie [Kaarten bijdragen](Contributing-Cards.md) |
+| een kaart ontbreekt | open een [kaartverzoek](https://github.com/chochb/HA-Panel/issues/new?template=card_request.yml) of zie [Kaarten bijdragen](Contributing-Cards) |
 
 <details>
 <summary>Zo lees je de lijst</summary>

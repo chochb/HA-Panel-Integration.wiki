@@ -18,7 +18,7 @@ Stuur berichten, voortgangsbalken, aftellers en kaarten naar een display, zoals 
        notification_icon: mdi:doorbell
    ```
 3. Voor een **live-activiteit** voeg je `live_update: true` en `progress` (of een afteller) toe; stuur opnieuw met dezelfde `tag` om bij te werken.
-4. Geen YAML? Maak een script van de blueprint **HA Panel – Mitteilung, Live-Aktivität oder Karte** ([Blueprint](Notifications.md#blueprint)).
+4. Geen YAML? Maak een script van de blueprint **HA Panel – Mitteilung, Live-Aktivität oder Karte** ([Blueprint](Notifications#blueprint)).
 
 > [!TIP]
 > Automatiseringen voor `notify.mobile_app_*` werken met weinig of geen aanpassingen.
@@ -46,7 +46,7 @@ Gebruik het script in automatiseringen zoals elke andere actie. Tekstvelden acce
 | er wordt aangebeld | `popup: true` + `card` (camera) opent meteen een pop-up |
 | de activiteit het dashboard niet mag bedekken | `badge: true`: ze verschijnt als live-badge |
 | het klaar is | `message: clear_notification` met dezelfde `tag` |
-| er niemand in de kamer is | live-activiteiten wachten onzichtbaar ([Aanwezigheid](Presence.md)) |
+| er niemand in de kamer is | live-activiteiten wachten onzichtbaar ([Aanwezigheid](Presence)) |
 | je een live-activiteit wegveegt | loopt ze door als badge; tik de badge om haar weer te tonen |
 | je rust wilt | houd een melding vast › dempen (deze, alle of een tijdje) |
 
@@ -128,7 +128,7 @@ data:
 ```
 
 Naar alle displays sturen: `hapanel.notify` met alle displays of ruimtes; elk display beslist zelf hoe het haar toont
-(badgemodus, schermbeveiliging, [aanwezigheid](Presence.md)).
+(badgemodus, schermbeveiliging, [aanwezigheid](Presence)).
 
 </details>
 
@@ -196,7 +196,7 @@ Per display in Home Assistant (zijbalk *HA Panel* › display › *Functies* ›
 | Tikken in beveiliging | **Blijft staan** (details over de schermbeveiliging) / **Beëindigen** (zoals elke aanraking, dan details op het dashboard) |
 
 `data.badge` in een melding overschrijft *Live-activiteit tonen* voor die ene activiteit. Met
-[aanwezigheid](Presence.md) kan een display live-activiteiten en badges ook verbergen zolang er niemand is.
+[aanwezigheid](Presence) kan een display live-activiteiten en badges ook verbergen zolang er niemand is.
 
 </details>
 

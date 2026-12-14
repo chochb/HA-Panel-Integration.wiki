@@ -23,7 +23,7 @@ Als niemand het display aanraakt, toont het in plaats daarvan een klok, foto’s
 | je eigen foto’s in HA, Immich of Google Foto’s hebt | bron **Eigen** › mediamappen |
 | je in rust camera’s wilt zien | bron **Afbeeldingsentiteiten** (tot 8, wisselend of raster) |
 | foto’s bij het tijdstip moeten passen | fotowissel **Bij wisseling van tijdstip** (eigen foto’s: mappen zoals `Sunset`, `Night`) |
-| een automatisering de schermbeveiliging moet tonen | `switch.<display>_screensaver` aan (vastgehouden, geen auto-uit; zie [Schermbediening](Screen.md)) |
+| een automatisering de schermbeveiliging moet tonen | `switch.<display>_screensaver` aan (vastgehouden, geen auto-uit; zie [Schermbediening](Screen)) |
 | tekst slecht leesbaar is op een lichte foto | de achtergrond achter klok en info past zich vanzelf aan (*Foto's › Leesbaarheid*) |
 
 <!-- help:screensaver -->
@@ -66,7 +66,7 @@ Fotowissel na tijd, bij wisseling van dagdeel en van weer, vrij te combineren. H
 | Dashboardweergave | één weergave van het toegewezen dashboard |
 
 Tikken op het weer of het mediablok opent het bijbehorende meer-info-venster. Live-activiteiten en badges kunnen op de
-schermbeveiliging verschijnen ([Meldingen](Notifications.md)).
+schermbeveiliging verschijnen ([Meldingen](Notifications)).
 
 </details>
 

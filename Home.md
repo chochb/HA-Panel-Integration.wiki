@@ -7,26 +7,26 @@ HA Panel shows your Home Assistant dashboards **natively** on Android wall displ
 
 | I want to … | Page |
 |---|---|
-| set up a display | [Installation](Installation.md) |
-| control when the screen is on, dimmed or off | [Screen control](Screen.md) |
-| show a clock, photos or weather when idle | [Screensaver](Screensaver.md) |
-| send messages and live activities to a display | [Notifications](Notifications.md) |
-| create notifications without YAML | [Notifications › Blueprint](Notifications.md#blueprint) |
-| show things only when someone is in the room | [Presence](Presence.md) |
-| switch several settings at once (Do not disturb, Sleep …) | [Modes](Modes.md) |
-| change zoom, title bar, start page or swipes | [Display settings](Display-Settings.md) |
-| use Overview, Areas, simon42 or Grafit dashboards | [Automatic dashboards](Automatic-Dashboards.md) |
-| check whether my cards are supported | [Supported cards](Cards.md) · [M3 Cards](M3-Cards.md) |
-| let the display regulate the heating | [Thermostat](Thermostat.md) |
-| use voice, Bluetooth proxy or camera | [Features](Features.md) |
-| keep a tablet battery healthy | [Battery automation](Battery-Automation.md) |
-| use a Sonoff NSPanel Pro | [NSPanel Pro](NSPanel-Pro.md) |
-| try new versions first | [Beta channel](Beta-Channel.md) |
-| go back to the original app or uninstall | [Original app and uninstall](Stargate-and-Uninstall.md) |
-| fix a problem | [Troubleshooting](Troubleshooting.md) |
-| report a problem | [Reporting issues](Reporting-Issues.md) |
-| add support for a card | [Contributing cards](Contributing-Cards.md) |
-| understand what is protected how | [Security](Security.md) |
+| set up a display | [Installation](Installation) |
+| control when the screen is on, dimmed or off | [Screen control](Screen) |
+| show a clock, photos or weather when idle | [Screensaver](Screensaver) |
+| send messages and live activities to a display | [Notifications](Notifications) |
+| create notifications without YAML | [Notifications › Blueprint](Notifications#blueprint) |
+| show things only when someone is in the room | [Presence](Presence) |
+| switch several settings at once (Do not disturb, Sleep …) | [Modes](Modes) |
+| change zoom, title bar, start page or swipes | [Display settings](Display-Settings) |
+| use Overview, Areas, simon42 or Grafit dashboards | [Automatic dashboards](Automatic-Dashboards) |
+| check whether my cards are supported | [Supported cards](Cards) · [M3 Cards](M3-Cards) |
+| let the display regulate the heating | [Thermostat](Thermostat) |
+| use voice, Bluetooth proxy or camera | [Features](Features) |
+| keep a tablet battery healthy | [Battery automation](Battery-Automation) |
+| use a Sonoff NSPanel Pro | [NSPanel Pro](NSPanel-Pro) |
+| try new versions first | [Beta channel](Beta-Channel) |
+| go back to the original app or uninstall | [Original app and uninstall](Stargate-and-Uninstall) |
+| fix a problem | [Troubleshooting](Troubleshooting) |
+| report a problem | [Reporting issues](Reporting-Issues) |
+| add support for a card | [Contributing cards](Contributing-Cards) |
+| understand what is protected how | [Security](Security) |
 
 > [!TIP]
 > In Home Assistant, the book icon in the **HA Panel** page header opens this wiki in your language.
@@ -35,7 +35,7 @@ HA Panel shows your Home Assistant dashboards **natively** on Android wall displ
 <summary>Supported devices</summary>
 
 - **Shelly Wall Display** X2, X2i, XL (in daily use), X1i (user report), X1 (first report)
-- **Sonoff NSPanel Pro** 86/120 Gen1 and 86 Gen2 (see [NSPanel Pro](NSPanel-Pro.md))
+- **Sonoff NSPanel Pro** 86/120 Gen1 and 86 Gen2 (see [NSPanel Pro](NSPanel-Pro))
 - **Android tablets** from Android 7.0 (e.g. Teclast T65) and other Android wall panels
   ([please report](https://github.com/chochb/HA-Panel-Integration/issues/new))
 

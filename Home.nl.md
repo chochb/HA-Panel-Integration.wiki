@@ -7,26 +7,26 @@ HA Panel toont je Home Assistant-dashboards **native** op Android-wanddisplays e
 
 | Ik wil … | Pagina |
 |---|---|
-| een display instellen | [Installatie](Installation.md) |
-| regelen wanneer het scherm aan, gedimd of uit is | [Schermbediening](Screen.md) |
-| in rust een klok, foto’s of het weer tonen | [Schermbeveiliging](Screensaver.md) |
-| meldingen en live-activiteiten naar een display sturen | [Meldingen](Notifications.md) |
-| meldingen zonder YAML maken | [Meldingen › Blueprint](Notifications.md#blueprint) |
-| dingen alleen tonen als er iemand in de kamer is | [Aanwezigheid](Presence.md) |
-| meerdere instellingen tegelijk omschakelen (Niet storen, Slapen …) | [Modi](Modes.nl.md) |
-| zoom, titelbalk, startweergave of vegen aanpassen | [Display-instellingen](Display-Settings.md) |
-| Overzicht, Ruimtes, simon42 of Grafit gebruiken | [Automatische dashboards](Automatic-Dashboards.md) |
-| controleren of mijn kaarten ondersteund worden | [Ondersteunde kaarten](Cards.md) · [M3 Cards](M3-Cards.md) |
-| de verwarming door het scherm laten regelen | [Thermostaat](Thermostat.md) |
-| spraak, Bluetooth-proxy of camera gebruiken | [Functies](Features.md) |
-| de accu van een tablet sparen | [Accu-automatisering](Battery-Automation.md) |
-| een Sonoff NSPanel Pro gebruiken | [NSPanel Pro](NSPanel-Pro.md) |
-| nieuwe versies als eerste testen | [Bètakanaal](Beta-Channel.md) |
-| terug naar de originele app of verwijderen | [Originele app en verwijderen](Stargate-and-Uninstall.md) |
-| een probleem oplossen | [Probleemoplossing](Troubleshooting.md) |
-| een probleem melden | [Een probleem melden](Reporting-Issues.md) |
-| ondersteuning voor een kaart bijdragen | [Kaarten bijdragen](Contributing-Cards.md) |
-| begrijpen wat hoe beschermd is | [Beveiliging](Security.md) |
+| een display instellen | [Installatie](Installation) |
+| regelen wanneer het scherm aan, gedimd of uit is | [Schermbediening](Screen) |
+| in rust een klok, foto’s of het weer tonen | [Schermbeveiliging](Screensaver) |
+| meldingen en live-activiteiten naar een display sturen | [Meldingen](Notifications) |
+| meldingen zonder YAML maken | [Meldingen › Blueprint](Notifications#blueprint) |
+| dingen alleen tonen als er iemand in de kamer is | [Aanwezigheid](Presence) |
+| meerdere instellingen tegelijk omschakelen (Niet storen, Slapen …) | [Modi](Modes.nl) |
+| zoom, titelbalk, startweergave of vegen aanpassen | [Display-instellingen](Display-Settings) |
+| Overzicht, Ruimtes, simon42 of Grafit gebruiken | [Automatische dashboards](Automatic-Dashboards) |
+| controleren of mijn kaarten ondersteund worden | [Ondersteunde kaarten](Cards) · [M3 Cards](M3-Cards) |
+| de verwarming door het scherm laten regelen | [Thermostaat](Thermostat) |
+| spraak, Bluetooth-proxy of camera gebruiken | [Functies](Features) |
+| de accu van een tablet sparen | [Accu-automatisering](Battery-Automation) |
+| een Sonoff NSPanel Pro gebruiken | [NSPanel Pro](NSPanel-Pro) |
+| nieuwe versies als eerste testen | [Bètakanaal](Beta-Channel) |
+| terug naar de originele app of verwijderen | [Originele app en verwijderen](Stargate-and-Uninstall) |
+| een probleem oplossen | [Probleemoplossing](Troubleshooting) |
+| een probleem melden | [Een probleem melden](Reporting-Issues) |
+| ondersteuning voor een kaart bijdragen | [Kaarten bijdragen](Contributing-Cards) |
+| begrijpen wat hoe beschermd is | [Beveiliging](Security) |
 
 > [!TIP]
 > In Home Assistant opent het boekpictogram in de kop van de pagina **HA Panel** deze wiki in jouw taal.
@@ -35,7 +35,7 @@ HA Panel toont je Home Assistant-dashboards **native** op Android-wanddisplays e
 <summary>Ondersteunde apparaten</summary>
 
 - **Shelly Wall Display** X2, X2i, XL (dagelijks in gebruik), X1i (gebruikersmelding), X1 (eerste melding)
-- **Sonoff NSPanel Pro** 86/120 Gen1 en 86 Gen2 (zie [NSPanel Pro](NSPanel-Pro.md))
+- **Sonoff NSPanel Pro** 86/120 Gen1 en 86 Gen2 (zie [NSPanel Pro](NSPanel-Pro))
 - **Android-tablets** vanaf Android 7.0 (bijv. Teclast T65) en andere Android-wandpanelen
   ([graag melden](https://github.com/chochb/HA-Panel-Integration/issues/new))
 

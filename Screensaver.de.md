@@ -23,7 +23,7 @@ Wenn niemand das Display berührt, zeigt es stattdessen eine Uhr, Fotos, bewegte
 | du eigene Fotos in HA, Immich oder Google Fotos hast | Quelle **Eigene** › Medienordner |
 | du im Ruhezustand Kameras sehen willst | Quelle **Bildentitäten** (bis 8, wechselnd oder Raster) |
 | die Fotos zur Tageszeit passen sollen | Fotowechsel **Bei Tageszeitwechsel** (eigene Fotos: Ordner wie `Sonnenuntergang`, `Nacht`) |
-| eine Automation den Schoner zeigen soll | `switch.<display>_screensaver` an (gehalten, kein Auto-Aus; siehe [Bildschirmsteuerung](Screen.md)) |
+| eine Automation den Schoner zeigen soll | `switch.<display>_screensaver` an (gehalten, kein Auto-Aus; siehe [Bildschirmsteuerung](Screen)) |
 | Text auf einem hellen Foto schwer lesbar ist | die Hinterlegung hinter Uhr und Infos passt sich selbst an (*Fotos › Lesbarkeit*) |
 
 <!-- help:screensaver -->
@@ -66,7 +66,7 @@ Bildwechsel nach Zeit, bei Tageszeit- und bei Wetterwechsel, beliebig kombinierb
 | Dashboard-Seite | eine Ansicht des zugewiesenen Dashboards |
 
 Tippen auf das Wetter oder den Medienblock öffnet den passenden Mehr-Infos-Dialog. Live-Aktivitäten und Badges können
-im Schoner erscheinen ([Mitteilungen](Notifications.md)).
+im Schoner erscheinen ([Mitteilungen](Notifications)).
 
 </details>
 

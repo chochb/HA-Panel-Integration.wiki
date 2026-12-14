@@ -7,26 +7,26 @@ HA Panel zeigt deine Home-Assistant-Dashboards **nativ** auf Android-Wanddisplay
 
 | Ich möchte … | Seite |
 |---|---|
-| ein Display einrichten | [Installation](Installation.md) |
-| steuern, wann der Bildschirm an, gedimmt oder aus ist | [Bildschirmsteuerung](Screen.md) |
-| im Ruhezustand Uhr, Fotos oder Wetter zeigen | [Bildschirmschoner](Screensaver.md) |
-| Mitteilungen und Live-Aktivitäten an ein Display senden | [Mitteilungen](Notifications.md) |
-| Mitteilungen ohne YAML anlegen | [Mitteilungen › Blueprint](Notifications.md#blueprint) |
-| Dinge nur zeigen, wenn jemand im Raum ist | [Anwesenheit](Presence.md) |
-| mehrere Einstellungen auf einmal umschalten (Nicht stören, Schlafen …) | [Modi](Modes.de.md) |
-| Zoom, Titelleiste, Startseite oder Wischen ändern | [Display-Einstellungen](Display-Settings.md) |
-| Übersicht, Bereiche, simon42 oder Grafit nutzen | [Automatische Dashboards](Automatic-Dashboards.md) |
-| prüfen, ob meine Karten unterstützt werden | [Unterstützte Karten](Cards.md) · [M3 Cards](M3-Cards.md) |
-| die Heizung vom Display regeln lassen | [Thermostat](Thermostat.md) |
-| Sprache, Bluetooth-Proxy oder Kamera nutzen | [Funktionen](Features.md) |
-| einen Tablet-Akku schonen | [Akkuautomatik](Battery-Automation.md) |
-| ein Sonoff NSPanel Pro nutzen | [NSPanel Pro](NSPanel-Pro.md) |
-| neue Versionen zuerst testen | [Beta-Kanal](Beta-Channel.md) |
-| zur Original-App zurück oder deinstallieren | [Original-App und Deinstallation](Stargate-and-Uninstall.md) |
-| ein Problem lösen | [Fehlersuche](Troubleshooting.md) |
-| einen Fehler melden | [Fehler melden](Reporting-Issues.md) |
-| Unterstützung für eine Karte beitragen | [Karten beitragen](Contributing-Cards.md) |
-| verstehen, was wie geschützt ist | [Sicherheit](Security.md) |
+| ein Display einrichten | [Installation](Installation) |
+| steuern, wann der Bildschirm an, gedimmt oder aus ist | [Bildschirmsteuerung](Screen) |
+| im Ruhezustand Uhr, Fotos oder Wetter zeigen | [Bildschirmschoner](Screensaver) |
+| Mitteilungen und Live-Aktivitäten an ein Display senden | [Mitteilungen](Notifications) |
+| Mitteilungen ohne YAML anlegen | [Mitteilungen › Blueprint](Notifications#blueprint) |
+| Dinge nur zeigen, wenn jemand im Raum ist | [Anwesenheit](Presence) |
+| mehrere Einstellungen auf einmal umschalten (Nicht stören, Schlafen …) | [Modi](Modes.de) |
+| Zoom, Titelleiste, Startseite oder Wischen ändern | [Display-Einstellungen](Display-Settings) |
+| Übersicht, Bereiche, simon42 oder Grafit nutzen | [Automatische Dashboards](Automatic-Dashboards) |
+| prüfen, ob meine Karten unterstützt werden | [Unterstützte Karten](Cards) · [M3 Cards](M3-Cards) |
+| die Heizung vom Display regeln lassen | [Thermostat](Thermostat) |
+| Sprache, Bluetooth-Proxy oder Kamera nutzen | [Funktionen](Features) |
+| einen Tablet-Akku schonen | [Akkuautomatik](Battery-Automation) |
+| ein Sonoff NSPanel Pro nutzen | [NSPanel Pro](NSPanel-Pro) |
+| neue Versionen zuerst testen | [Beta-Kanal](Beta-Channel) |
+| zur Original-App zurück oder deinstallieren | [Original-App und Deinstallation](Stargate-and-Uninstall) |
+| ein Problem lösen | [Fehlersuche](Troubleshooting) |
+| einen Fehler melden | [Fehler melden](Reporting-Issues) |
+| Unterstützung für eine Karte beitragen | [Karten beitragen](Contributing-Cards) |
+| verstehen, was wie geschützt ist | [Sicherheit](Security) |
 
 > [!TIP]
 > In Home Assistant öffnet das Buch-Symbol in der Kopfzeile der Seite **HA Panel** dieses Wiki in deiner Sprache.
@@ -35,7 +35,7 @@ HA Panel zeigt deine Home-Assistant-Dashboards **nativ** auf Android-Wanddisplay
 <summary>Unterstützte Geräte</summary>
 
 - **Shelly Wall Display** X2, X2i, XL (im Alltag im Einsatz), X1i (Nutzerbericht), X1 (erster Bericht)
-- **Sonoff NSPanel Pro** 86/120 Gen1 und 86 Gen2 (siehe [NSPanel Pro](NSPanel-Pro.md))
+- **Sonoff NSPanel Pro** 86/120 Gen1 und 86 Gen2 (siehe [NSPanel Pro](NSPanel-Pro))
 - **Android-Tablets** ab Android 7.0 (z. B. Teclast T65) und andere Android-Wandpanels
   ([bitte melden](https://github.com/chochb/HA-Panel-Integration/issues/new))
 

@@ -8,7 +8,7 @@ Busca tu problema abajo. Cada respuesta empieza por lo que hay que hacer.
 <details>
 <summary>El asistente dice que la pantalla no responde en el puerto 5555</summary>
 
-Activa adb como en [Instalación](Installation.md). Tras un restablecimiento de fábrica vuelve a estar desactivado.
+Activa adb como en [Instalación](Installation). Tras un restablecimiento de fábrica vuelve a estar desactivado.
 
 </details>
 
@@ -30,7 +30,7 @@ Es normal: la nueva instalación tiene una clave nueva. Apruébala.
 <summary>Reparación «Panel … no compatible»</summary>
 
 El panel usa tarjetas u opciones que la app no dibuja. Sustitúyelas (p. ej. por mosaicos), elimínalas o ignora el
-problema. Ver [Tarjetas compatibles](Cards.md) y [Contribuir tarjetas](Contributing-Cards.md).
+problema. Ver [Tarjetas compatibles](Cards) y [Contribuir tarjetas](Contributing-Cards).
 
 </details>
 
@@ -62,7 +62,7 @@ el Bluetooth y lo reinicia cuando Android deja de escanear (como mucho cada hora
 <summary>Una actividad en directo desapareció al deslizarla</summary>
 
 Sigue como insignia en la fila de insignias (o como barra luminosa si las insignias en vivo están desactivadas).
-Mantén pulsada la insignia para mostrarla otra vez. Ver [Notificaciones](Notifications.md).
+Mantén pulsada la insignia para mostrarla otra vez. Ver [Notificaciones](Notifications).
 
 </details>
 
@@ -70,7 +70,7 @@ Mantén pulsada la insignia para mostrarla otra vez. Ver [Notificaciones](Notifi
 <summary>Una actualización de la app falla o no se ofrece</summary>
 
 Comprueba que adb se puede activar (barra lateral › Sistema) y la URL de origen de la app en las opciones de la
-integración. Las betas solo llegan con el canal *Beta* ([Canal beta](Beta-Channel.md)).
+integración. Las betas solo llegan con el canal *Beta* ([Canal beta](Beta-Channel)).
 
 </details>
 
@@ -84,6 +84,6 @@ Son nombres en clave de Android. HA Panel renombra esos dispositivos con el nomb
 <details>
 <summary>Informar de un problema</summary>
 
-Descarga los diagnósticos de la pantalla y abre un informe de error: [Informar de un problema](Reporting-Issues.md).
+Descarga los diagnósticos de la pantalla y abre un informe de error: [Informar de un problema](Reporting-Issues).
 
 </details>

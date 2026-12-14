@@ -21,7 +21,7 @@ HA Panel dibuja **193 tipos de tarjeta** de forma nativa: tarjetas de Home Assis
 | un tipo de tarjeta aparece abajo | se dibuja de forma nativa, como en el navegador |
 | una opción está en *Partly* | funciona con la limitación de la nota |
 | una opción está en *Ignored* | no tiene sentido en una pantalla de pared y no genera hallazgo |
-| falta una tarjeta | abre una [solicitud de tarjeta](https://github.com/chochb/HA-Panel/issues/new?template=card_request.yml) o mira [Contribuir tarjetas](Contributing-Cards.md) |
+| falta una tarjeta | abre una [solicitud de tarjeta](https://github.com/chochb/HA-Panel/issues/new?template=card_request.yml) o mira [Contribuir tarjetas](Contributing-Cards) |
 
 <details>
 <summary>Cómo leer la lista</summary>

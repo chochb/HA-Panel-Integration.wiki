@@ -4,7 +4,7 @@ HA Panel disegna ogni scheda in modo nativo in Kotlin, quindi ogni tipo di sched
 
 ## Ottenere il supporto per una scheda
 
-1. Guarda [Schede supportate](Cards.md): forse c'è già o manca solo un'opzione.
+1. Guarda [Schede supportate](Cards): forse c'è già o manca solo un'opzione.
 2. Apri una [richiesta di scheda](https://github.com/chochb/HA-Panel/issues/new?template=card_request.yml) con lo YAML della scheda, uno screenshot da Home Assistant e un link al suo codice sorgente.
 3. Oppure costruiscila: usa il prompt IA qui sotto in Claude Code, Codex, Cursor … in un fork di `chochb/HA-Panel`.
 4. Apri una pull request con screenshot **HA vs. HA Panel** affiancati.

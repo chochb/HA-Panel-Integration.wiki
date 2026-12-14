@@ -23,7 +23,7 @@ When nobody touches the display, it shows a clock, photos, moving weather or a d
 | you have your own photos in HA, Immich or Google Photos | source **Own** › media folders |
 | you want cameras while idle | source **Image entities** (up to 8, rotating or grid) |
 | photos should fit the time of day | photo change **On time-of-day change** (own photos: folders like `Sunset`, `Night`) |
-| an automation should show the screensaver | `switch.<display>_screensaver` on (held, no auto-off; see [Screen control](Screen.md)) |
+| an automation should show the screensaver | `switch.<display>_screensaver` on (held, no auto-off; see [Screen control](Screen)) |
 | text is hard to read on a bright photo | the backdrop behind clock and infos adjusts by itself (*Photos › Readability*) |
 
 <!-- help:screensaver -->
@@ -66,7 +66,7 @@ Change photos by time, on time-of-day and on weather change, in any combination.
 | Dashboard page | one view of the assigned dashboard |
 
 Tapping the weather or the media block opens the matching more-info dialog. Live activities and badges can show on the
-screensaver ([Notifications](Notifications.md)).
+screensaver ([Notifications](Notifications)).
 
 </details>
 

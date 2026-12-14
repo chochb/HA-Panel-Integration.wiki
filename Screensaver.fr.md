@@ -23,7 +23,7 @@ Quand personne ne touche le panneau, il affiche à la place une horloge, des pho
 | vous avez vos photos dans HA, Immich ou Google Photos | source **Personnelles** › dossiers multimédias |
 | vous voulez voir des caméras au repos | source **Entités image** (jusqu’à 8, en rotation ou en grille) |
 | les photos doivent suivre le moment de la journée | changement **Au changement de moment de la journée** (photos perso : dossiers comme `Sunset`, `Night`) |
-| une automatisation doit afficher la veille | `switch.<display>_screensaver` activé (maintenu, pas d’extinction auto ; voir [Contrôle de l’écran](Screen.md)) |
+| une automatisation doit afficher la veille | `switch.<display>_screensaver` activé (maintenu, pas d’extinction auto ; voir [Contrôle de l’écran](Screen)) |
 | le texte se lit mal sur une photo claire | l’arrière-plan derrière l’horloge et les infos s’adapte tout seul (*Photos › Lisibilité*) |
 
 <!-- help:screensaver -->
@@ -66,7 +66,7 @@ Changement de photo selon le temps, au changement de moment de la journée et de
 | Vue du tableau de bord | une vue du tableau de bord attribué |
 
 Toucher la météo ou le bloc média ouvre la boîte de dialogue plus d’infos correspondante. Les activités en direct et
-badges peuvent s’afficher sur l’écran de veille ([Notifications](Notifications.md)).
+badges peuvent s’afficher sur l’écran de veille ([Notifications](Notifications)).
 
 </details>
 

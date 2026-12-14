@@ -8,7 +8,7 @@ Cerca il tuo problema qui sotto. Ogni risposta inizia con cosa fare.
 <details>
 <summary>La procedura dice che il display non risponde sulla porta 5555</summary>
 
-Attiva adb come in [Installazione](Installation.md). Dopo un ripristino di fabbrica è di nuovo disattivato.
+Attiva adb come in [Installazione](Installation). Dopo un ripristino di fabbrica è di nuovo disattivato.
 
 </details>
 
@@ -30,7 +30,7 @@ Normale: la nuova installazione ha una nuova chiave. Approvala.
 <summary>Riparazione «Plancia … non supportata»</summary>
 
 La plancia usa card o opzioni che l’app non disegna. Sostituiscile (es. con riquadri), rimuovile o ignora il problema.
-Vedi [Card supportate](Cards.md) e [Contribuire card](Contributing-Cards.md).
+Vedi [Card supportate](Cards) e [Contribuire card](Contributing-Cards).
 
 </details>
 
@@ -62,7 +62,7 @@ il Bluetooth da solo e lo riavvia quando Android smette di scansionare (al massi
 <summary>Un’attività live è sparita dopo uno scorrimento</summary>
 
 Continua come badge nella riga dei badge (o come barra luminosa se i badge live sono disattivati). Tieni premuto il badge
-per mostrarla di nuovo. Vedi [Notifiche](Notifications.md).
+per mostrarla di nuovo. Vedi [Notifiche](Notifications).
 
 </details>
 
@@ -70,7 +70,7 @@ per mostrarla di nuovo. Vedi [Notifiche](Notifications.md).
 <summary>Un aggiornamento dell’app fallisce o non viene proposto</summary>
 
 Controlla che adb si possa attivare (barra laterale › Sistema) e l’URL sorgente dell’app nelle opzioni dell’integrazione.
-Le beta arrivano solo con il canale *Beta* ([Canale beta](Beta-Channel.md)).
+Le beta arrivano solo con il canale *Beta* ([Canale beta](Beta-Channel)).
 
 </details>
 
@@ -84,6 +84,6 @@ Sono nomi in codice Android. HA Panel rinomina questi dispositivi con il nome de
 <details>
 <summary>Segnalare un problema</summary>
 
-Scarica la diagnostica del display e apri una segnalazione di bug: [Segnalare un problema](Reporting-Issues.md).
+Scarica la diagnostica del display e apri una segnalazione di bug: [Segnalare un problema](Reporting-Issues).
 
 </details>

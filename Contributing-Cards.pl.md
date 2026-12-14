@@ -4,7 +4,7 @@ HA Panel rysuje każdą kartę natywnie w Kotlinie, więc każdy typ karty wymag
 
 ## Jak uzyskać obsługę karty
 
-1. Sprawdź [Obsługiwane karty](Cards.md): może już jest albo brakuje tylko opcji.
+1. Sprawdź [Obsługiwane karty](Cards): może już jest albo brakuje tylko opcji.
 2. Otwórz [prośbę o kartę](https://github.com/chochb/HA-Panel/issues/new?template=card_request.yml) z YAML karty, zrzutem ekranu z Home Assistant i linkiem do jej kodu źródłowego.
 3. Albo zbuduj ją: użyj poniższego promptu AI w Claude Code, Codex, Cursor … w forku `chochb/HA-Panel`.
 4. Otwórz pull request ze zrzutami **HA vs. HA Panel** obok siebie.

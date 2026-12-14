@@ -4,7 +4,7 @@ HA Panel tekent elke kaart native in Kotlin, dus elk kaarttype heeft een eigen i
 
 ## Een kaart ondersteund krijgen
 
-1. Kijk in [Ondersteunde kaarten](Cards.md): misschien staat ze er al, of ontbreekt alleen een optie.
+1. Kijk in [Ondersteunde kaarten](Cards): misschien staat ze er al, of ontbreekt alleen een optie.
 2. Open een [kaartverzoek](https://github.com/chochb/HA-Panel/issues/new?template=card_request.yml) met de kaart-YAML, een screenshot uit Home Assistant en een link naar de broncode van de kaart.
 3. Of bouw haar zelf: gebruik de AI-prompt hieronder in Claude Code, Codex, Cursor … in een fork van `chochb/HA-Panel`.
 4. Open een pull request met screenshots **HA vs. HA Panel** naast elkaar.

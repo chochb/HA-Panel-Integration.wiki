@@ -18,7 +18,7 @@ Wysyłaj wiadomości, paski postępu, odliczania i karty na wyświetlacz, jak do
        notification_icon: mdi:doorbell
    ```
 3. Dla **aktywności na żywo** dodaj `live_update: true` i `progress` (lub odliczanie); wyślij ponownie z tym samym `tag`, aby ją zaktualizować.
-4. Bez YAML? Utwórz skrypt z blueprintu **HA Panel – Mitteilung, Live-Aktivität oder Karte** ([Blueprint](Notifications.md#blueprint)).
+4. Bez YAML? Utwórz skrypt z blueprintu **HA Panel – Mitteilung, Live-Aktivität oder Karte** ([Blueprint](Notifications#blueprint)).
 
 > [!TIP]
 > Automatyzacje napisane dla `notify.mobile_app_*` działają z niewielkimi zmianami lub bez nich.
@@ -46,7 +46,7 @@ Używaj skryptu w automatyzacjach jak każdej innej akcji. Pola tekstowe przyjmu
 | dzwoni dzwonek | `popup: true` + `card` (kamera) od razu otwiera pop-up |
 | aktywność nie ma zasłaniać panelu | `badge: true`: pojawia się jako plakietka na żywo |
 | skończone | `message: clear_notification` z tym samym `tag` |
-| nikogo nie ma w pokoju | aktywności czekają niewidoczne ([Obecność](Presence.md)) |
+| nikogo nie ma w pokoju | aktywności czekają niewidoczne ([Obecność](Presence)) |
 | zsuwasz aktywność na żywo | zostaje jako plakietka; stuknij ją, aby znów ją zobaczyć |
 | chcesz spokoju | przytrzymaj powiadomienie › wycisz (to, wszystkie lub na chwilę) |
 
@@ -128,7 +128,7 @@ data:
 ```
 
 Dla wszystkich wyświetlaczy: `hapanel.notify` ze wszystkimi wyświetlaczami lub obszarami; każdy wyświetlacz sam decyduje, jak ją pokazać (tryb
-plakietki, wygaszacz, [obecność](Presence.md)).
+plakietki, wygaszacz, [obecność](Presence)).
 
 </details>
 
@@ -197,7 +197,7 @@ Dla każdego wyświetlacza w Home Assistant (pasek boczny *HA Panel* › wyświe
 | Stuknięcie w wygaszaczu | **Pozostań aktywny** (szczegóły nad wygaszaczem) / **Zakończ** (jak każde stuknięcie, potem szczegóły w panelu) |
 
 `data.badge` w powiadomieniu zastępuje *Pokaż aktywność na żywo* dla tej aktywności. Z
-[obecnością](Presence.md) wyświetlacz może ukrywać aktywności i plakietki, gdy nikogo nie ma.
+[obecnością](Presence) wyświetlacz może ukrywać aktywności i plakietki, gdy nikogo nie ma.
 
 </details>
 

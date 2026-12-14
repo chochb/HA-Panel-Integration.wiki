@@ -57,7 +57,7 @@ Wat er dan gebeurt, stel je op twee plekken in: Functies › Live-badges („all
 
 - Tot een sensor iets meldt, telt het display als *aanwezig* (niets wordt verborgen).
 - Het scherm met de hand aanzetten (aanraking, HA) heft de aanwezigheidsvergrendeling op tot het scherm weer uit gaat.
-- Schermacties gebruiken de normale [schermbediening](Screen.md); op displays zonder regeling van de achtergrondverlichting wordt de schermbeveiliging direct beëindigd.
+- Schermacties gebruiken de normale [schermbediening](Screen); op displays zonder regeling van de achtergrondverlichting wordt de schermbeveiliging direct beëindigd.
 - Sinds app 2.47 / integratie 2.4.0.
 
 </details>

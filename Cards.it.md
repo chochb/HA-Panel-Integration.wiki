@@ -21,7 +21,7 @@ HA Panel disegna in modo nativo **193 tipi di card**: card di Home Assistant, ca
 | un tipo di card è elencato sotto | viene disegnato in modo nativo, come nel browser |
 | un’opzione è sotto *Partly* | funziona con il limite indicato nella nota |
 | un’opzione è sotto *Ignored* | non ha senso su un display a parete e non genera rilievi |
-| manca una card | apri una [richiesta card](https://github.com/chochb/HA-Panel/issues/new?template=card_request.yml) o vedi [Contribuire card](Contributing-Cards.md) |
+| manca una card | apri una [richiesta card](https://github.com/chochb/HA-Panel/issues/new?template=card_request.yml) o vedi [Contribuire card](Contributing-Cards) |
 
 <details>
 <summary>Come leggere l’elenco</summary>

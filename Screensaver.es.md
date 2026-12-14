@@ -23,7 +23,7 @@ Cuando nadie toca la pantalla, muestra en su lugar un reloj, fotos, el tiempo an
 | tienes tus fotos en HA, Immich o Google Fotos | fuente **Propias** › carpetas multimedia |
 | quieres ver cámaras en reposo | fuente **Entidades de imagen** (hasta 8, rotando o en cuadrícula) |
 | las fotos deben ir con la hora del día | cambio **Al cambiar la hora del día** (fotos propias: carpetas como `Sunset`, `Night`) |
-| una automatización debe mostrar el salvapantallas | `switch.<display>_screensaver` encendido (retenido, sin apagado auto; ver [Control de pantalla](Screen.md)) |
+| una automatización debe mostrar el salvapantallas | `switch.<display>_screensaver` encendido (retenido, sin apagado auto; ver [Control de pantalla](Screen)) |
 | el texto se lee mal sobre una foto clara | el fondo tras el reloj y la información se adapta solo (*Fotos › Legibilidad*) |
 
 <!-- help:screensaver -->
@@ -66,7 +66,7 @@ Cambio de foto por tiempo, al cambiar la hora del día y el tiempo, combinables.
 | Vista del panel de control | una vista del panel asignado |
 
 Tocar el tiempo o el bloque multimedia abre el diálogo de más información correspondiente. Las actividades en directo e
-insignias pueden aparecer en el salvapantallas ([Notificaciones](Notifications.md)).
+insignias pueden aparecer en el salvapantallas ([Notificaciones](Notifications)).
 
 </details>
 

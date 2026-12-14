@@ -18,7 +18,7 @@ Envoyez des messages, barres de progression, comptes à rebours et cartes à un 
        notification_icon: mdi:doorbell
    ```
 3. Pour une **activité en direct**, ajoutez `live_update: true` et `progress` (ou un compte à rebours) ; renvoyez avec le même `tag` pour la mettre à jour.
-4. Sans YAML : créez un script à partir du blueprint **HA Panel – Mitteilung, Live-Aktivität oder Karte** ([Blueprint](Notifications.md#blueprint)).
+4. Sans YAML : créez un script à partir du blueprint **HA Panel – Mitteilung, Live-Aktivität oder Karte** ([Blueprint](Notifications#blueprint)).
 
 > [!TIP]
 > Les automatisations écrites pour `notify.mobile_app_*` marchent avec peu ou pas de changements.
@@ -46,7 +46,7 @@ Le script s’utilise dans les automatisations comme toute autre action. Les cha
 | on sonne | `popup: true` + `card` (caméra) ouvre aussitôt un pop-up |
 | l’activité ne doit pas couvrir le tableau de bord | `badge: true` : elle apparaît en badge en direct |
 | c’est terminé | `message: clear_notification` avec le même `tag` |
-| personne n’est dans la pièce | les activités attendent de manière invisible ([Présence](Presence.md)) |
+| personne n’est dans la pièce | les activités attendent de manière invisible ([Présence](Presence)) |
 | vous balayez une activité en direct | elle continue en badge ; touchez le badge pour la revoir |
 | vous voulez du calme | maintenez une notification › muet (celle-ci, toutes ou pour un temps) |
 
@@ -128,7 +128,7 @@ data:
 ```
 
 Pour tous les panneaux : `hapanel.notify` avec tous les panneaux ou pièces ; chaque panneau décide lui-même comment
-l’afficher (mode badge, écran de veille, [présence](Presence.md)).
+l’afficher (mode badge, écran de veille, [présence](Presence)).
 
 </details>
 
@@ -197,7 +197,7 @@ Par panneau dans Home Assistant (barre latérale *HA Panel* › panneau › *Fon
 | Toucher dans l'économiseur | **Économiseur reste** (détails par-dessus la veille) / **Le quitter** (comme tout toucher, puis détails sur le tableau de bord) |
 
 `data.badge` dans une notification remplace *Afficher l'activité en direct* pour cette activité. Avec la
-[présence](Presence.md), un panneau peut aussi masquer activités et badges tant que personne n’est là.
+[présence](Presence), un panneau peut aussi masquer activités et badges tant que personne n’est là.
 
 </details>
 
