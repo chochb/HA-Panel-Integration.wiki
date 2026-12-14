@@ -6,10 +6,10 @@ Gotowe tryby: **Do not disturb**, **Focus** i **Sleep** (nazwy do zmiany). Może
 
 ## Edycja trybu
 
-![Pigułki stanu z pigułką trybu](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/wiki/modes-pills.png)
+![Tytuł strony z pigułką trybu](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/wiki/modes-pills.png)
 
 1. Otwórz **HA Panel** na pasku bocznym i wybierz wyświetlacz.
-2. Dotknij **pigułki trybu** na pasku stanu (ikona i nazwa, na początku *Standard*) i wybierz tryb lub **＋ Nowy tryb**.
+2. Otwórz sekcję **Tryby** i dotknij trybu na liście albo **＋ Nowy tryb**. **Pigułka trybu** obok tytułu strony (ikona i nazwa, na początku *Standard*) robi to samo z każdej sekcji.
 3. Wszystkie obszary pokazują teraz **ustawienia tego trybu**. Baner u góry podaje nazwę trybu.
 4. Zmień wartość: obowiązuje **tylko w tym trybie** (● oznacza odstępstwo, ↺ wraca do Standard).
 5. **Gotowe** na banerze (lub wybór *Standard*) zamyka tryb.
@@ -60,4 +60,4 @@ data:
 ```
 
 > [!TIP]
-> W **Powiadomienia › Plakietki na żywo › W wygaszaczu** ikona aktywnego trybu może stać po lewej na pasku plakietek wygaszacza (*Ikona trybu*, domyślnie wyłączona).
+> W **Plakietki na żywo › W wygaszaczu** ikona aktywnego trybu może stać po lewej na pasku plakietek wygaszacza (*Ikona trybu*, domyślnie wyłączona).

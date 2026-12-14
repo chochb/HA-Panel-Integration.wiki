@@ -6,10 +6,10 @@ Vorgaben: **Nicht stören**, **Fokus** und **Schlafen**. Du kannst sie ändern, 
 
 ## Modus bearbeiten
 
-![Statuspillen mit Modus-Pille](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/wiki/modes-pills.png)
+![Seitentitel mit Modus-Pille](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/wiki/modes-pills.png)
 
 1. **HA Panel** in der Seitenleiste öffnen, Display wählen.
-2. Die **Modus-Pille** in der Statusleiste antippen (Symbol und Name, anfangs *Standard*) und einen Modus wählen oder **＋ Neuer Modus**.
+2. Den Bereich **Modi** öffnen und in der Liste einen Modus antippen oder **＋ Neuer Modus**. Die **Modus-Pille** neben dem Seitentitel (Symbol und Name, anfangs *Standard*) macht dasselbe aus jedem Bereich.
 3. Alle Bereiche zeigen jetzt **die Einstellungen dieses Modus**. Ein Banner oben nennt den Modus.
 4. Wert ändern: Er gilt **nur in diesem Modus** (● markiert eine Abweichung, ↺ setzt auf Standard zurück).
 5. **Fertig** im Banner (oder *Standard* wählen) verlässt den Modus.
@@ -60,4 +60,4 @@ data:
 ```
 
 > [!TIP]
-> Unter **Mitteilungen › Live-Badges › Im Bildschirmschoner** kann das Symbol des aktiven Modus links in der Badge-Leiste des Schoners stehen (*Modus-Symbol*, standardmäßig aus).
+> Unter **Live-Badges › Im Bildschirmschoner** kann das Symbol des aktiven Modus links in der Badge-Leiste des Schoners stehen (*Modus-Symbol*, standardmäßig aus).

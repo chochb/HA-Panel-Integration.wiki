@@ -6,10 +6,10 @@ Préréglages : **Do not disturb**, **Focus** et **Sleep** (noms modifiables). V
 
 ## Modifier un mode
 
-![Pastilles d’état avec la pastille du mode](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/wiki/modes-pills.png)
+![Titre de la page avec la pastille du mode](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/wiki/modes-pills.png)
 
 1. Ouvrez **HA Panel** dans la barre latérale et choisissez un écran.
-2. Touchez la **pastille du mode** dans la barre d’état (icône et nom, d’abord *Standard*) et choisissez un mode ou **＋ Nouveau mode**.
+2. Ouvrez la rubrique **Modes** et touchez un mode dans la liste, ou **＋ Nouveau mode**. La **pastille du mode** à côté du titre de la page (icône et nom, d’abord *Standard*) fait la même chose depuis n’importe quelle rubrique.
 3. Toutes les zones affichent alors **les réglages de ce mode**. Un bandeau en haut indique le mode.
 4. Modifiez une valeur : elle ne vaut **que dans ce mode** (● marque un écart, ↺ revient à Standard).
 5. **Terminé** dans le bandeau (ou *Standard*) quitte le mode.
@@ -60,4 +60,4 @@ data:
 ```
 
 > [!TIP]
-> Sous **Notifications › Badges en direct › Dans l'économiseur**, l’icône du mode actif peut s’afficher à gauche de la barre de badges de l’économiseur (*Icône du mode*, désactivé par défaut).
+> Sous **Badges en direct › Dans l'économiseur**, l’icône du mode actif peut s’afficher à gauche de la barre de badges de l’économiseur (*Icône du mode*, désactivé par défaut).

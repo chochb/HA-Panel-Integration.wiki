@@ -6,10 +6,10 @@ Predefinite: **Do not disturb**, **Focus** e **Sleep** (nomi modificabili). Puoi
 
 ## Modificare una modalità
 
-![Pillole di stato con la pillola della modalità](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/wiki/modes-pills.png)
+![Titolo della pagina con la pillola della modalità](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/wiki/modes-pills.png)
 
 1. Apri **HA Panel** nella barra laterale e scegli un display.
-2. Tocca la **pillola della modalità** nella barra di stato (icona e nome, all’inizio *Standard*) e scegli una modalità o **＋ Nuova modalità**.
+2. Apri la sezione **Modalità** e tocca una modalità nell’elenco, oppure **＋ Nuova modalità**. La **pillola della modalità** accanto al titolo della pagina (icona e nome, all’inizio *Standard*) fa lo stesso da qualsiasi sezione.
 3. Tutte le aree mostrano ora **le impostazioni di quella modalità**. Un banner in alto indica la modalità.
 4. Cambia un valore: vale **solo in questa modalità** (● segna una differenza, ↺ torna a Standard).
 5. **Fatto** nel banner (o scegliere *Standard*) esce dalla modalità.
@@ -60,4 +60,4 @@ data:
 ```
 
 > [!TIP]
-> In **Notifiche › Badge live › Nello screensaver** l’icona della modalità attiva può comparire a sinistra nella barra dei badge dello screensaver (*Icona della modalità*, spenta di default).
+> In **Badge live › Nello screensaver** l’icona della modalità attiva può comparire a sinistra nella barra dei badge dello screensaver (*Icona della modalità*, spenta di default).
