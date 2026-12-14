@@ -1,6 +1,6 @@
 # Wiki HA Panel
 
-HA Panel wyświetla pulpity Home Assistant **natywnie** na panelach ściennych i tabletach z Androidem: szybko i bez przeglądarki.
+HA Panel wyświetla pulpity Home Assistant **natywnie** na dowolnym urządzeniu z Androidem – tablecie lub panelu ściennym: szybko i bez przeglądarki.
 
 | ![Twój pulpit, rysowany natywnie](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/hero-xl.jpg) | ![Twój motyw, jasny lub ciemny](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/themes.jpg) | ![Aktywności i plakietki na żywo](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/live-activities.jpg) | ![Pop-upy i okna szczegółów](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/popups.jpg) | ![Wygaszacz: zegar, zdjęcia, pogoda za szybą](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/screensaver.jpg) | ![M3 Cards i popularne karty niestandardowe](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/m3-overview-light.jpg) | ![Wszystkie ustawienia w Home Assistant](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/sidebar-overview.jpg) | ![Ustawienia na wyświetlaczu, także bez HA](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/settings-display.jpg) |
 |---|---|---|---|---|---|---|---|

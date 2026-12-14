@@ -1,6 +1,6 @@
 # Wiki di HA Panel
 
-HA Panel mostra le tue plance di Home Assistant **in modo nativo** su display a parete e tablet Android: veloce e senza browser.
+HA Panel mostra le tue plance di Home Assistant **in modo nativo** su qualsiasi dispositivo Android, tablet o pannello a parete: veloce e senza browser.
 
 | ![La tua plancia, disegnata in modo nativo](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/hero-xl.jpg) | ![Il tuo tema, chiaro o scuro](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/themes.jpg) | ![Attività live e badge live](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/live-activities.jpg) | ![Pop-up e finestre di dettaglio](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/popups.jpg) | ![Salvaschermo: orologio, foto, meteo dietro il vetro](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/screensaver.jpg) | ![M3 Cards e schede personalizzate popolari](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/m3-overview-light.jpg) | ![Tutte le impostazioni in Home Assistant](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/sidebar-overview.jpg) | ![Impostazioni sul display, anche senza HA](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/settings-display.jpg) |
 |---|---|---|---|---|---|---|---|

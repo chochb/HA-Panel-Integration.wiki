@@ -1,6 +1,6 @@
 # Wiki HA Panel
 
-HA Panel affiche vos tableaux de bord Home Assistant **en natif** sur des écrans muraux et tablettes Android : rapide et sans navigateur.
+HA Panel affiche vos tableaux de bord Home Assistant **en natif** sur n'importe quel appareil Android, tablette ou panneau mural : rapide et sans navigateur.
 
 | ![Votre tableau de bord, dessiné en natif](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/hero-xl.jpg) | ![Votre thème, clair ou sombre](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/themes.jpg) | ![Activités en direct et badges en direct](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/live-activities.jpg) | ![Pop-ups et dialogues de détails](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/popups.jpg) | ![Économiseur : horloge, photos, météo derrière la vitre](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/screensaver.jpg) | ![M3 Cards et cartes personnalisées populaires](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/m3-overview-light.jpg) | ![Tous les réglages dans Home Assistant](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/sidebar-overview.jpg) | ![Réglages sur l'écran, même sans HA](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/settings-display.jpg) |
 |---|---|---|---|---|---|---|---|

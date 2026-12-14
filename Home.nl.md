@@ -1,6 +1,6 @@
 # HA Panel-wiki
 
-HA Panel toont je Home Assistant-dashboards **native** op Android-wanddisplays en tablets: snel en zonder browser.
+HA Panel toont je Home Assistant-dashboards **native** op elk Android-apparaat, tablet of wandpaneel: snel en zonder browser.
 
 | ![Je dashboard, native getekend](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/hero-xl.jpg) | ![Je thema, licht of donker](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/themes.jpg) | ![Live-activiteiten en live-badges](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/live-activities.jpg) | ![Pop-ups en detailvensters](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/popups.jpg) | ![Schermbeveiliging: klok, foto's, weer achter glas](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/screensaver.jpg) | ![M3 Cards en populaire custom cards](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/m3-overview-light.jpg) | ![Alle instellingen in Home Assistant](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/sidebar-overview.jpg) | ![Instellingen op het scherm, ook zonder HA](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/screens/settings-display.jpg) |
 |---|---|---|---|---|---|---|---|
