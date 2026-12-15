@@ -40,11 +40,30 @@ Installez l’intégration une fois ; chaque panneau est ensuite configuré par 
 <summary>adb sur un Shelly Wall Display</summary>
 
 1. Panneau : Paramètres › Général › À propos de l’appareil. Touchez les lignes **Firmware (F)** et **Hardware (H)** :
-   - X2/X2i avec firmware 2.8.4 ou plus récent : `H F H H F F F F`
-   - firmware plus ancien et autres modèles : `F H F F H F H H`
+   - firmware 2.8.4 et 2.8.5, tous les modèles : `H F H H F F F F`
+   - firmware jusqu’à 2.8.3 : `F H F F H F H H`
 2. Les options développeur Shelly s’ouvrent. Touchez **Ouvrir les paramètres Android** › Options pour les développeurs › **Débogage USB** activé.
 3. À partir du firmware 2.8.5 : activez **Enable ADB over WiFi**. Firmware plus ancien : branchez un ordinateur en USB,
    lancez `adb devices` (confirmez sur le panneau) et `adb tcpip 5555`, débranchez. Le port 5555 reste ouvert après redémarrage.
+
+**Firmware 2.8.6 :** la séquence de touches n’ouvre plus les options développeur ([ShellyElevate #125](https://github.com/RapierXbox/ShellyElevate/issues/125)). Retour
+sans ouvrir le panneau : envoyez `curl -X POST http://<IP>/rpc/Shelly.UninstallAllUpdates` depuis un ordinateur du même réseau (avec un mot de passe d’appareil, ajoutez
+`--digest -u admin:<mot de passe>`). Le panneau revient au firmware d’origine. **Il est alors réinitialisé aux réglages
+d’usine** : le Wi-Fi reste, les réglages et scènes Shelly sont perdus. Activez ensuite adb comme ci-dessus et installez
+HA Panel. Restez sur ce firmware ou mettez à jour au plus vers 2.8.5 ; on ne sait pas encore si adb survit à une mise à jour
+vers 2.8.6.
+
+</details>
+
+<details>
+<summary>Firmware 2.8.6 et adb</summary>
+
+- Jusqu’au firmware **2.8.5**, le déverrouillage ci-dessus fonctionne. À partir de **2.8.6**, Shelly l’a supprimé : les appuis n’ont aucun effet.
+- Donc **activez adb avant toute mise à jour du firmware**. adb est resté actif après les mises à jour jusqu’à 2.8.5 ; on ne sait
+  pas encore s’il survit à une mise à jour vers 2.8.6, restez donc en 2.8.5 au maximum pour l’instant.
+- L’assistant lit le firmware de l’écran et avertit en conséquence. Tant que HA Panel n’est pas installé, une
+  réparation avertit aussi lorsque l’intégration Shelly propose une mise à jour au-delà de 2.8.5.
+- Déjà en 2.8.6 : voir le retour ci-dessus.
 
 </details>
 
@@ -82,7 +101,7 @@ de verrouillage sur le NSPanel Pro, batterie et caméra sur les tablettes.
 <details>
 <summary>La page HA Panel dans la barre latérale</summary>
 
-Choisissez le panneau en haut. À gauche se trouve la liste des rubriques dans les groupes *Affichage*, *Fonctions* et *Appareil*, chacune avec un état court ; à droite, la rubrique choisie. Sur téléphone, la liste apparaît d’abord, puis la rubrique avec une flèche de retour. Les réglages verrouillés affichent leur raison et mènent à la cause avec *Modifier* ; la *Vue d’ensemble* les rassemble sous *Remarques*. Chaque rubrique est une colonne de cartes (p. ex. *Délais*, *Réveil*) ; seuls les grands groupes s’ouvrent en sous-page depuis une liste, la ligne de chemin au-dessus ramène en arrière. Le champ de recherche dans l’en-tête (sur téléphone au-dessus de la liste des rubriques) trouve chaque réglage avec sa rubrique. L’écran se choisit avec la pastille de l’en-tête ; les flèches de cette liste changent l’ordre. Connexion, versions et constats se trouvent dans la carte d’état de la *Vue d’ensemble*. Le titre de la page porte l’aide, le menu de la carte et l’interrupteur principal d’une rubrique. Avant un changement qui empêche autre chose de fonctionner, la page demande confirmation. La rubrique *Modes* liste tous les modes. Une section peut être liée directement, p. ex. `/hapanel#screen`. Des
+Choisissez le panneau en haut. À gauche se trouve la liste des rubriques dans les groupes *Affichage*, *Fonctions* et *Appareil*, chacune avec un état court ; à droite, la rubrique choisie. Sur téléphone, la liste apparaît d’abord, puis la rubrique avec une flèche de retour. Les réglages verrouillés affichent leur raison et mènent à la cause avec *Modifier* ; la *Vue d’ensemble* les rassemble sous *Remarques* ; le nombre à côté de *Vue d’ensemble* les compte. *Ignorer* ne compte plus une remarque acceptée volontairement (le réglage reste), *Afficher à nouveau* rétablit les remarques ignorées. Chaque rubrique est une colonne de cartes (p. ex. *Délais*, *Réveil*) ; seuls les grands groupes s’ouvrent en sous-page depuis une liste, la ligne de chemin au-dessus ramène en arrière. Le champ de recherche dans l’en-tête (sur téléphone au-dessus de la liste des rubriques) trouve chaque réglage avec sa rubrique. Sur ordinateur et tablette, les écrans sont des onglets dans l’en-tête ; ce qui ne tient plus passe, depuis la droite, dans le menu *Plus*. L’ordre se change en faisant glisser un onglet (à la souris, ou appui long sur tablette) ou avec les flèches de *Modifier l’ordre …* dans *Plus*. Sur téléphone, l’écran se choisit avec la pastille de l’en-tête ; les flèches de cette liste changent l’ordre. Connexion, versions et constats se trouvent dans la carte d’état de la *Vue d’ensemble*. Le titre de la page porte l’aide, le menu de la carte et l’interrupteur principal d’une rubrique. Avant un changement qui empêche autre chose de fonctionner, la page demande confirmation. La rubrique *Modes* liste tous les modes. Une section peut être liée directement, p. ex. `/hapanel#screen`. Des
 pastilles d’état montrent la connexion, les versions et la charge. *?* explique la page ; l’icône de livre ouvre ce
 wiki ; l’icône d’info d’une carte ouvre l’aide détaillée. Le menu *⋮* d’une carte la réinitialise ou copie ses réglages
 vers d’autres panneaux.

@@ -40,11 +40,30 @@ Die Integration einmal installieren; jedes Display richtest du danach mit einem 
 <summary>adb an einem Shelly Wall Display</summary>
 
 1. Display: Einstellungen › Allgemein › Über das Gerät. Auf die Zeilen **Firmware (F)** und **Hardware (H)** tippen:
-   - X2/X2i mit Firmware 2.8.4 oder neuer: `H F H H F F F F`
-   - ältere Firmware und andere Modelle: `F H F F H F H H`
+   - Firmware 2.8.4 und 2.8.5, alle Modelle: `H F H H F F F F`
+   - Firmware bis 2.8.3: `F H F F H F H H`
 2. Die Shelly-Entwickleroptionen öffnen sich. **Android-Einstellungen öffnen** › Entwickleroptionen › **USB-Debugging** an.
 3. Ab Firmware 2.8.5: **ADB über WLAN aktivieren** einschalten. Ältere Firmware: Computer per USB anschließen,
    `adb devices` (am Display bestätigen) und `adb tcpip 5555`, abstecken. Port 5555 bleibt nach Neustarts offen.
+
+**Firmware 2.8.6:** Die Tippfolge öffnet die Entwickleroptionen nicht mehr ([ShellyElevate #125](https://github.com/RapierXbox/ShellyElevate/issues/125)). Rückweg ohne
+das Display zu öffnen: von einem Computer im selben Netz `curl -X POST http://<IP>/rpc/Shelly.UninstallAllUpdates` senden (mit Gerätepasswort zusätzlich
+`--digest -u admin:<Passwort>`). Das Display kehrt zur Auslieferungs-Firmware zurück. **Dabei wird es auf Werkseinstellungen
+zurückgesetzt**: WLAN bleibt, Shelly-Einstellungen und Szenen gehen verloren. Danach adb wie oben einschalten und HA Panel
+installieren. Auf dieser Firmware bleiben oder höchstens auf 2.8.5 aktualisieren; ob adb ein Update auf 2.8.6 übersteht, ist
+noch nicht bekannt.
+
+</details>
+
+<details>
+<summary>Firmware 2.8.6 und adb</summary>
+
+- Bis Firmware **2.8.5** klappt die Freischaltung oben. Ab **2.8.6** hat Shelly sie entfernt: Das Tippen bewirkt nichts.
+- Deshalb **adb vor jedem Firmware-Update einschalten**. Bei Updates bis 2.8.5 blieb adb an; ob es ein Update auf 2.8.6
+  übersteht, ist noch nicht bekannt, vorerst also höchstens 2.8.5.
+- Der Einrichtungsassistent liest die Firmware des Displays und warnt passend. Solange HA Panel nicht installiert ist,
+  warnt außerdem eine Reparaturmeldung, wenn die Shelly-Integration ein Update über 2.8.5 anbietet.
+- Schon auf 2.8.6: siehe Rückweg oben.
 
 </details>
 
@@ -82,7 +101,7 @@ Sperrbildschirm-Recht beim NSPanel Pro, Akku und Kamera bei Tablets.
 <details>
 <summary>Die Seite HA Panel in der Seitenleiste</summary>
 
-Oben das Display wählen. Links steht die Bereichsliste in den Gruppen *Anzeige*, *Funktionen* und *Gerät*, jeder Bereich mit Kurzstatus; rechts der gewählte Bereich. Auf dem Handy erscheint erst die Liste, dann der Bereich mit Zurück-Pfeil. Gesperrte Einstellungen zeigen ihren Grund und führen mit *Ändern* zur Ursache; die *Übersicht* sammelt sie unter *Hinweise*. Jeder Bereich ist eine Spalte aus Karten (z. B. *Zeitablauf*, *Aufwecken*); nur große Gruppen öffnen sich als Unterseite aus einer Liste, die Pfadzeile darüber führt zurück. Das Suchfeld in der Kopfzeile (am Handy über der Bereichsliste) findet jede Einstellung samt Bereich. Das Display wählt man über die Pille in der Kopfzeile; die Pfeile in dieser Liste ändern die Reihenfolge. Verbindung, Versionen und Befunde stehen in der Statuskarte der *Übersicht*. Der Seitentitel trägt Hilfe, Kartenmenü und Hauptschalter eines Bereichs. Vor einer Änderung, durch die etwas anderes nicht mehr wirkt, fragt die Seite nach. Der Bereich *Modi* listet alle Modi. Ein Bereich lässt sich direkt verlinken, z. B.
+Oben das Display wählen. Links steht die Bereichsliste in den Gruppen *Anzeige*, *Funktionen* und *Gerät*, jeder Bereich mit Kurzstatus; rechts der gewählte Bereich. Auf dem Handy erscheint erst die Liste, dann der Bereich mit Zurück-Pfeil. Gesperrte Einstellungen zeigen ihren Grund und führen mit *Ändern* zur Ursache; die *Übersicht* sammelt sie unter *Hinweise*; die Zahl neben *Übersicht* zählt sie. *Ignorieren* zählt einen bewusst gewollten Hinweis nicht mehr (die Einstellung bleibt), *Wieder zeigen* holt ignorierte Hinweise zurück. Jeder Bereich ist eine Spalte aus Karten (z. B. *Zeitablauf*, *Aufwecken*); nur große Gruppen öffnen sich als Unterseite aus einer Liste, die Pfadzeile darüber führt zurück. Das Suchfeld in der Kopfzeile (am Handy über der Bereichsliste) findet jede Einstellung samt Bereich. Auf Desktop und Tablet stehen die Displays als Reiter in der Kopfzeile; was nicht mehr passt, wandert von rechts in die Auswahl *Weitere*. Die Reihenfolge ändert man durch Ziehen eines Reiters (Maus ziehen, am Tablet lange drücken) oder über *Reihenfolge ändern …* in *Weitere* mit den Pfeilen. Am Handy wählt man das Display über die Pille in der Kopfzeile; die Pfeile in dieser Liste ändern die Reihenfolge. Verbindung, Versionen und Befunde stehen in der Statuskarte der *Übersicht*. Der Seitentitel trägt Hilfe, Kartenmenü und Hauptschalter eines Bereichs. Vor einer Änderung, durch die etwas anderes nicht mehr wirkt, fragt die Seite nach. Der Bereich *Modi* listet alle Modi. Ein Bereich lässt sich direkt verlinken, z. B.
 `/hapanel#screen`. Status-Chips zeigen Verbindung, Versionen und Last. *?* erklärt die Seite; das Buch-Symbol öffnet
 dieses Wiki; das Info-Symbol einer Karte öffnet die ausführliche Hilfe. Das Kartenmenü *⋮* setzt eine Karte zurück
 oder kopiert ihre Einstellungen auf andere Displays.

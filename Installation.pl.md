@@ -40,11 +40,29 @@ Zainstaluj integrację raz; potem każdy wyświetlacz konfiguruje się kreatorem
 <summary>adb na Shelly Wall Display</summary>
 
 1. Wyświetlacz: Ustawienia › Ogólne › O urządzeniu. Stukaj wiersze **Firmware (F)** i **Hardware (H)**:
-   - X2/X2i z firmware 2.8.4 lub nowszym: `H F H H F F F F`
-   - starszy firmware i inne modele: `F H F F H F H H`
+   - firmware 2.8.4 i 2.8.5, wszystkie modele: `H F H H F F F F`
+   - firmware do 2.8.3: `F H F F H F H H`
 2. Otwierają się opcje programisty Shelly. Stuknij **Otwórz ustawienia Androida** › Opcje programisty › **Debugowanie USB** wł.
 3. Od firmware 2.8.5: włącz **Enable ADB over WiFi**. Starszy firmware: podłącz komputer przez USB, uruchom
    `adb devices` (potwierdź na wyświetlaczu) i `adb tcpip 5555`, odłącz. Port 5555 zostaje otwarty po restarcie.
+
+**Firmware 2.8.6:** sekwencja stuknięć nie otwiera już opcji programisty ([ShellyElevate #125](https://github.com/RapierXbox/ShellyElevate/issues/125)). Droga powrotu
+bez otwierania wyświetlacza: wyślij `curl -X POST http://<IP>/rpc/Shelly.UninstallAllUpdates` z komputera w tej samej sieci (z hasłem urządzenia dodaj
+`--digest -u admin:<hasło>`). Wyświetlacz wraca do fabrycznego firmware. **Zostaje przy tym przywrócony do ustawień
+fabrycznych**: Wi-Fi zostaje, ustawienia i sceny Shelly przepadają. Potem włącz adb jak wyżej i zainstaluj HA Panel. Zostań
+na tym firmware lub aktualizuj najwyżej do 2.8.5; nie wiadomo jeszcze, czy adb przetrwa aktualizację do 2.8.6.
+
+</details>
+
+<details>
+<summary>Firmware 2.8.6 i adb</summary>
+
+- Do firmware **2.8.5** odblokowanie powyżej działa. Od **2.8.6** Shelly je usunęło: stukanie nic nie daje.
+- Dlatego **włącz adb przed każdą aktualizacją firmware**. adb pozostawało włączone po aktualizacjach do 2.8.5; nie wiadomo
+  jeszcze, czy przetrwa aktualizację do 2.8.6, więc na razie najwyżej 2.8.5.
+- Kreator konfiguracji odczytuje firmware wyświetlacza i odpowiednio ostrzega. Dopóki HA Panel nie jest zainstalowany,
+  ostrzega też zgłoszenie naprawy, gdy integracja Shelly oferuje aktualizację powyżej 2.8.5.
+- Już na 2.8.6: zobacz drogę powrotu powyżej.
 
 </details>
 
@@ -82,7 +100,7 @@ prawo blokady na NSPanel Pro, bateria i kamera na tabletach.
 <details>
 <summary>Strona HA Panel na pasku bocznym</summary>
 
-Wybierz wyświetlacz u góry. Po lewej jest lista sekcji w grupach *Wyświetlanie*, *Funkcje* i *Urządzenie*, każda z krótkim stanem; po prawej wybrana sekcja. Na telefonie najpierw pojawia się lista, potem sekcja ze strzałką wstecz. Zablokowane ustawienia pokazują powód i prowadzą do przyczyny przez *Zmień*; *Przegląd* zbiera je w *Wskazówki*. Każda sekcja to jedna kolumna kart (np. *Czasy*, *Wybudzanie*); tylko duże grupy otwierają się jako podstrona z listy, wiersz ścieżki powyżej prowadzi z powrotem. Pole wyszukiwania w nagłówku (na telefonie nad listą sekcji) znajduje każde ustawienie wraz z sekcją. Wyświetlacz wybiera się pigułką w nagłówku; strzałki na tej liście zmieniają kolejność. Połączenie, wersje i uwagi znajdują się na karcie stanu w *Przeglądzie*. Tytuł strony zawiera pomoc, menu karty i główny przełącznik sekcji. Przed zmianą, przez którą coś innego przestaje działać, strona prosi o potwierdzenie. Sekcja *Tryby* zawiera wszystkie tryby. Do sekcji można linkować
+Wybierz wyświetlacz u góry. Po lewej jest lista sekcji w grupach *Wyświetlanie*, *Funkcje* i *Urządzenie*, każda z krótkim stanem; po prawej wybrana sekcja. Na telefonie najpierw pojawia się lista, potem sekcja ze strzałką wstecz. Zablokowane ustawienia pokazują powód i prowadzą do przyczyny przez *Zmień*; *Przegląd* zbiera je w *Wskazówki*; liczba obok *Przegląd* je liczy. *Ignoruj* przestaje liczyć świadomie zaakceptowaną wskazówkę (ustawienie pozostaje), *Pokaż ponownie* przywraca zignorowane wskazówki. Każda sekcja to jedna kolumna kart (np. *Czasy*, *Wybudzanie*); tylko duże grupy otwierają się jako podstrona z listy, wiersz ścieżki powyżej prowadzi z powrotem. Pole wyszukiwania w nagłówku (na telefonie nad listą sekcji) znajduje każde ustawienie wraz z sekcją. Na komputerze i tablecie wyświetlacze są kartami w nagłówku; to, co się nie mieści, trafia od prawej do menu *Więcej*. Kolejność zmienia się, przeciągając kartę (myszą lub długim przytrzymaniem na tablecie) albo strzałkami w *Zmień kolejność …* w *Więcej*. Na telefonie wyświetlacz wybiera się pigułką w nagłówku; strzałki na tej liście zmieniają kolejność. Połączenie, wersje i uwagi znajdują się na karcie stanu w *Przeglądzie*. Tytuł strony zawiera pomoc, menu karty i główny przełącznik sekcji. Przed zmianą, przez którą coś innego przestaje działać, strona prosi o potwierdzenie. Sekcja *Tryby* zawiera wszystkie tryby. Do sekcji można linkować
 bezpośrednio, np. `/hapanel#screen`. Pigułki stanu pokazują połączenie, wersje i ładowanie. *?* objaśnia
 stronę; ikona książki otwiera tę wiki; ikona informacji karty otwiera szczegółową pomoc. Menu *⋮*
 karty resetuje ją lub kopiuje jej ustawienia na inne wyświetlacze.

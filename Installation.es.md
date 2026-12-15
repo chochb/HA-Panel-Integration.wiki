@@ -40,11 +40,29 @@ Instala la integración una vez; después cada pantalla se configura con un asis
 <summary>adb en una Shelly Wall Display</summary>
 
 1. Pantalla: Ajustes › General › Acerca del dispositivo. Toca las filas **Firmware (F)** y **Hardware (H)**:
-   - X2/X2i con firmware 2.8.4 o posterior: `H F H H F F F F`
-   - firmware anterior y otros modelos: `F H F F H F H H`
+   - firmware 2.8.4 y 2.8.5, todos los modelos: `H F H H F F F F`
+   - firmware hasta 2.8.3: `F H F F H F H H`
 2. Se abren las opciones de desarrollador de Shelly. Toca **Abrir ajustes de Android** › Opciones de desarrollador › **Depuración USB** activada.
 3. Desde el firmware 2.8.5: activa **Enable ADB over WiFi**. Firmware anterior: conecta un ordenador por USB, ejecuta
    `adb devices` (confirma en la pantalla) y `adb tcpip 5555`, desconecta. El puerto 5555 sigue abierto tras reiniciar.
+
+**Firmware 2.8.6:** la secuencia de toques ya no abre las opciones de desarrollador ([ShellyElevate #125](https://github.com/RapierXbox/ShellyElevate/issues/125)). Vuelta
+atrás sin abrir la pantalla: envía `curl -X POST http://<IP>/rpc/Shelly.UninstallAllUpdates` desde un ordenador de la misma red (con contraseña del dispositivo añade
+`--digest -u admin:<contraseña>`). La pantalla vuelve al firmware de fábrica. **Esto la restablece a los ajustes de
+fábrica**: el Wi-Fi se mantiene, los ajustes y escenas de Shelly se pierden. Después activa adb como arriba e instala HA Panel.
+Quédate en ese firmware o actualiza como mucho a 2.8.5; aún no se sabe si adb sobrevive a una actualización a 2.8.6.
+
+</details>
+
+<details>
+<summary>Firmware 2.8.6 y adb</summary>
+
+- Hasta el firmware **2.8.5** funciona el desbloqueo de arriba. Desde **2.8.6** Shelly lo eliminó: los toques no hacen nada.
+- Por eso **activa adb antes de cualquier actualización de firmware**. adb se mantuvo tras actualizaciones hasta 2.8.5; aún no
+  se sabe si sobrevive a una actualización a 2.8.6, así que por ahora como máximo 2.8.5.
+- El asistente lee el firmware de la pantalla y avisa en consecuencia. Mientras HA Panel no esté instalado, un aviso de
+  reparación advierte también cuando la integración Shelly ofrece una actualización posterior a 2.8.5.
+- Ya en 2.8.6: consulta la vuelta atrás de arriba.
 
 </details>
 
@@ -82,7 +100,7 @@ derecho de bloqueo en el NSPanel Pro, batería y cámara en tabletas.
 <details>
 <summary>La página HA Panel en la barra lateral</summary>
 
-Elige la pantalla arriba. A la izquierda está la lista de secciones en los grupos *Visualización*, *Funciones* y *Dispositivo*, cada una con un estado breve; a la derecha, la sección elegida. En el móvil aparece primero la lista y luego la sección con una flecha atrás. Los ajustes bloqueados muestran el motivo y llevan a la causa con *Cambiar*; el *Resumen* los reúne en *Avisos*. Cada sección es una columna de tarjetas (p. ej. *Tiempos*, *Despertar*); solo los grupos grandes se abren como subpágina desde una lista, y la línea de ruta de arriba lleva de vuelta. El campo de búsqueda de la cabecera (en el móvil, sobre la lista de secciones) encuentra cada ajuste con su sección. La pantalla se elige con la píldora de la cabecera; las flechas de esa lista cambian el orden. Conexión, versiones y hallazgos están en la tarjeta de estado del *Resumen*. El título de la página lleva la ayuda, el menú de la tarjeta y el interruptor principal de una sección. Antes de un cambio que deja otra cosa sin efecto, la página pide confirmación. La sección *Modos* muestra todos los modos. Una sección se puede
+Elige la pantalla arriba. A la izquierda está la lista de secciones en los grupos *Visualización*, *Funciones* y *Dispositivo*, cada una con un estado breve; a la derecha, la sección elegida. En el móvil aparece primero la lista y luego la sección con una flecha atrás. Los ajustes bloqueados muestran el motivo y llevan a la causa con *Cambiar*; el *Resumen* los reúne en *Avisos*; el número junto a *Resumen* los cuenta. *Ignorar* deja de contar un aviso aceptado a propósito (el ajuste no cambia), *Mostrar de nuevo* recupera los avisos ignorados. Cada sección es una columna de tarjetas (p. ej. *Tiempos*, *Despertar*); solo los grupos grandes se abren como subpágina desde una lista, y la línea de ruta de arriba lleva de vuelta. El campo de búsqueda de la cabecera (en el móvil, sobre la lista de secciones) encuentra cada ajuste con su sección. En escritorio y tableta las pantallas son pestañas en la cabecera; lo que ya no cabe pasa, desde la derecha, al menú *Más*. El orden se cambia arrastrando una pestaña (con el ratón, o pulsación larga en la tableta) o con las flechas de *Cambiar orden …* en *Más*. En el móvil la pantalla se elige con la píldora de la cabecera; las flechas de esa lista cambian el orden. Conexión, versiones y hallazgos están en la tarjeta de estado del *Resumen*. El título de la página lleva la ayuda, el menú de la tarjeta y el interruptor principal de una sección. Antes de un cambio que deja otra cosa sin efecto, la página pide confirmación. La sección *Modos* muestra todos los modos. Una sección se puede
 enlazar directamente, p. ej. `/hapanel#screen`. Las pastillas de estado muestran conexión, versiones y carga. *?* explica
 la página; el icono de libro abre esta wiki; el icono de información de una tarjeta abre la ayuda detallada. El menú *⋮*
 de una tarjeta la restablece o copia sus ajustes a otras pantallas.

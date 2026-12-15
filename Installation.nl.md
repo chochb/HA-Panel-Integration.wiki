@@ -40,11 +40,30 @@ Installeer de integratie één keer; daarna stel je elk display in met een wizar
 <summary>adb op een Shelly Wall Display</summary>
 
 1. Display: Instellingen › Algemeen › Over het apparaat. Tik op de regels **Firmware (F)** en **Hardware (H)**:
-   - X2/X2i met firmware 2.8.4 of nieuwer: `H F H H F F F F`
-   - oudere firmware en andere modellen: `F H F F H F H H`
+   - firmware 2.8.4 en 2.8.5, alle modellen: `H F H H F F F F`
+   - firmware t/m 2.8.3: `F H F F H F H H`
 2. De Shelly-ontwikkelaarsopties openen. Tik **Android-instellingen openen** › Ontwikkelaarsopties › **USB-foutopsporing** aan.
 3. Vanaf firmware 2.8.5: zet **Enable ADB over WiFi** aan. Oudere firmware: sluit een computer via USB aan, voer
    `adb devices` uit (bevestig op het display) en `adb tcpip 5555`, koppel los. Poort 5555 blijft open na herstarts.
+
+**Firmware 2.8.6:** de tikvolgorde opent de ontwikkelaarsopties niet meer ([ShellyElevate #125](https://github.com/RapierXbox/ShellyElevate/issues/125)). Terugweg
+zonder het display te openen: stuur `curl -X POST http://<IP>/rpc/Shelly.UninstallAllUpdates` vanaf een computer in hetzelfde netwerk (met apparaatwachtwoord voeg
+`--digest -u admin:<wachtwoord>` toe). Het display gaat terug naar de fabrieksfirmware. **Het wordt daarbij teruggezet naar
+fabrieksinstellingen**: wifi blijft, Shelly-instellingen en scènes gaan verloren. Zet daarna adb aan zoals hierboven en
+installeer HA Panel. Blijf op die firmware of werk hooguit bij naar 2.8.5; of adb een update naar 2.8.6 overleeft, is nog
+niet bekend.
+
+</details>
+
+<details>
+<summary>Firmware 2.8.6 en adb</summary>
+
+- Tot firmware **2.8.5** werkt de ontgrendeling hierboven. Vanaf **2.8.6** heeft Shelly die verwijderd: tikken doet niets.
+- Zet daarom **adb aan vóór elke firmware-update**. adb bleef aan bij updates tot 2.8.5; of het een update naar 2.8.6
+  overleeft, is nog niet bekend, dus voorlopig hoogstens 2.8.5.
+- De installatiewizard leest de firmware van het display en waarschuwt passend. Zolang HA Panel niet is geïnstalleerd,
+  waarschuwt ook een reparatiemelding wanneer de Shelly-integratie een update na 2.8.5 aanbiedt.
+- Al op 2.8.6: zie de terugweg hierboven.
 
 </details>
 
@@ -82,7 +101,7 @@ vergrendelrecht bij de NSPanel Pro, accu en camera bij tablets.
 <details>
 <summary>De pagina HA Panel in de zijbalk</summary>
 
-Kies bovenaan het display. Links staat de lijst met secties in de groepen *Weergave*, *Functies* en *Apparaat*, elk met een korte status; rechts de gekozen sectie. Op een telefoon verschijnt eerst de lijst, dan de sectie met een terugpijl. Vergrendelde instellingen tonen hun reden en leiden met *Wijzigen* naar de oorzaak; het *Overzicht* verzamelt ze onder *Meldingen*. Elke sectie is één kolom met kaarten (bijv. *Tijdsverloop*, *Wekken*); alleen grote groepen openen als subpagina vanuit een lijst, de padregel erboven leidt terug. Het zoekveld in de kopbalk (op de telefoon boven de lijst met secties) vindt elke instelling met haar sectie. Het display kies je met de pil in de kopbalk; de pijlen in die lijst wijzigen de volgorde. Verbinding, versies en bevindingen staan in de statuskaart van het *Overzicht*. De paginatitel draagt de hulp, het kaartmenu en de hoofdschakelaar van een sectie. Vóór een wijziging waardoor iets anders niet meer werkt, vraagt de pagina om bevestiging. De sectie *Modi* toont alle modi. Een sectie kan direct gelinkt worden, bijv. `/hapanel#screen`.
+Kies bovenaan het display. Links staat de lijst met secties in de groepen *Weergave*, *Functies* en *Apparaat*, elk met een korte status; rechts de gekozen sectie. Op een telefoon verschijnt eerst de lijst, dan de sectie met een terugpijl. Vergrendelde instellingen tonen hun reden en leiden met *Wijzigen* naar de oorzaak; het *Overzicht* verzamelt ze onder *Meldingen*; het getal naast *Overzicht* telt ze. *Negeren* telt een bewust geaccepteerde melding niet meer (de instelling blijft), *Weer tonen* haalt genegeerde meldingen terug. Elke sectie is één kolom met kaarten (bijv. *Tijdsverloop*, *Wekken*); alleen grote groepen openen als subpagina vanuit een lijst, de padregel erboven leidt terug. Het zoekveld in de kopbalk (op de telefoon boven de lijst met secties) vindt elke instelling met haar sectie. Op desktop en tablet staan de displays als tabbladen in de kopbalk; wat niet meer past, schuift van rechts in het menu *Meer*. De volgorde wijzig je door een tabblad te slepen (met de muis, of lang drukken op een tablet) of met de pijlen onder *Volgorde wijzigen …* in *Meer*. Op een telefoon kies je het display met de pil in de kopbalk; de pijlen in die lijst wijzigen de volgorde. Verbinding, versies en bevindingen staan in de statuskaart van het *Overzicht*. De paginatitel draagt de hulp, het kaartmenu en de hoofdschakelaar van een sectie. Vóór een wijziging waardoor iets anders niet meer werkt, vraagt de pagina om bevestiging. De sectie *Modi* toont alle modi. Een sectie kan direct gelinkt worden, bijv. `/hapanel#screen`.
 Statuschips tonen verbinding, versies en belasting. *?* legt de pagina uit; het boekpictogram opent deze wiki; het
 info-pictogram van een kaart opent uitgebreide hulp. Het kaartmenu *⋮* zet een kaart terug of kopieert de instellingen
 naar andere displays.

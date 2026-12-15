@@ -40,11 +40,29 @@ Install the integration once; every display is then set up by a wizard in Home A
 <summary>adb on a Shelly Wall Display</summary>
 
 1. Display: Settings › General › About device. Tap the rows **Firmware (F)** and **Hardware (H)**:
-   - X2/X2i with firmware 2.8.4 or newer: `H F H H F F F F`
-   - older firmware and other models: `F H F F H F H H`
+   - firmware 2.8.4 and 2.8.5, all models: `H F H H F F F F`
+   - firmware up to 2.8.3: `F H F F H F H H`
 2. The Shelly developer options open. Tap **Open Android settings** › Developer options › **USB debugging** on.
 3. From firmware 2.8.5: turn on **Enable ADB over WiFi**. Older firmware: connect a computer by USB, run
    `adb devices` (confirm on the display) and `adb tcpip 5555`, unplug. Port 5555 stays open after reboots.
+
+**Firmware 2.8.6:** the tap sequence no longer opens the developer options ([ShellyElevate #125](https://github.com/RapierXbox/ShellyElevate/issues/125)). Way back
+without opening the display: send `curl -X POST http://<IP>/rpc/Shelly.UninstallAllUpdates` from a computer on the same network (with a device password add
+`--digest -u admin:<password>`). The display goes back to the firmware it shipped with. **This resets it to factory
+settings**: Wi-Fi stays, Shelly settings and scenes are lost. Then switch on adb as above and install HA Panel. Stay on
+that firmware or update only to 2.8.5 at most; whether adb survives an update to 2.8.6 is not known yet.
+
+</details>
+
+<details>
+<summary>Firmware 2.8.6 and adb</summary>
+
+- Up to firmware **2.8.5** the unlock above works. From **2.8.6** Shelly removed it: the taps do nothing.
+- So **switch on adb before any firmware update**. adb stayed on through updates up to 2.8.5; whether it survives an
+  update to 2.8.6 is not known yet, so stay on 2.8.5 at most for now.
+- The setup wizard reads the firmware of the display and warns accordingly. As long as HA Panel is not installed,
+  a repair notice also warns when the Shelly integration offers an update past 2.8.5.
+- Already on 2.8.6: see the way back above.
 
 </details>
 
@@ -81,7 +99,7 @@ right on the NSPanel Pro, battery and camera on tablets.
 <details>
 <summary>The HA Panel page in the sidebar</summary>
 
-Pick the display at the top. On the left is the list of sections in the groups *Display*, *Features* and *Device*, each with a short status; the chosen section is on the right. On a phone the list comes first, then the section with a back arrow. Locked settings show their reason and lead to the cause with *Change*; the *Overview* collects them under *Notices*. Each section is one column of cards (e.g. *Timing*, *Wake-up*); only large groups open as a subpage from a list, and the path line above leads back. The search field in the header (on a phone above the section list) finds every setting together with its section. The display is chosen from the pill in the header; the arrows in that list change the order. Connection, versions and findings are in the status card of the *Overview*. The page title carries the help link, the card menu and the main switch of a section. Before a change that stops something else from working, the page asks for confirmation. The section *Modes* lists all modes. A section can be linked directly, e.g. `/hapanel#screen`.
+Pick the display at the top. On the left is the list of sections in the groups *Display*, *Features* and *Device*, each with a short status; the chosen section is on the right. On a phone the list comes first, then the section with a back arrow. Locked settings show their reason and lead to the cause with *Change*; the *Overview* collects them under *Notices*; the number next to *Overview* counts them. *Ignore* stops counting a notice you accept on purpose (the setting stays), *Show again* brings ignored notices back. Each section is one column of cards (e.g. *Timing*, *Wake-up*); only large groups open as a subpage from a list, and the path line above leads back. The search field in the header (on a phone above the section list) finds every setting together with its section. On desktop and tablet the displays are tabs in the header; whatever no longer fits moves, from the right, into the *More* menu. Change the order by dragging a tab (drag with the mouse, long-press on a tablet) or with the arrows under *Change order …* in *More*. On a phone the display is chosen from the pill in the header; the arrows in that list change the order. Connection, versions and findings are in the status card of the *Overview*. The page title carries the help link, the card menu and the main switch of a section. Before a change that stops something else from working, the page asks for confirmation. The section *Modes* lists all modes. A section can be linked directly, e.g. `/hapanel#screen`.
 Status pills show connection, versions and load. *?* explains the page; the book icon opens this wiki; a card's
 info icon opens detailed help. The card menu *⋮* resets a card or copies its settings to other displays.
 
