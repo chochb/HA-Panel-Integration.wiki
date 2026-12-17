@@ -17,6 +17,8 @@ HA Panel draws **201 card types** natively: Home Assistant cards, popular HACS c
 > **UIX** (successor of card-mod): `uix:` works like `card_mod:` (`uix:` wins if both are set), theme styles `uix-card`, `uix-badge` and `uix-root` like their `card-mod-*` counterparts – from app 3.3.1 / integration 3.1.0.
 >
 > **Dates and times** follow your Home Assistant profile like the browser (from app 3.3.2): language, time format (12/24 h), date format (order or custom), first weekday and time zone (server or local). Relative times ("3 minutes ago", "yesterday") use the same thresholds as HA; timestamps are read in every HA variant (with space or `T`, with or without zone, date only). HACS and M3 cards keep the look of their original card.
+>
+> **m3-nav-card and card_mod on its entries** (from app 3.3.4): rules for `.item`, `.item:first-child`, `.item:last-child` and `.item:nth-child(n)` with `background-image: linear-gradient(…)` plus `background-size`, `background-position` and `background-repeat` are drawn like in the browser, e.g. a thin divider before the last entry. Other images (`url(…)`, radial gradients) are not read.
 
 ## Typical situations
 
@@ -35,7 +37,7 @@ HA Panel draws **201 card types** natively: Home Assistant cards, popular HACS c
 - **Partly:** supported with a limitation (see note).
 - **Ignored:** keys that make no sense on a wall display (for example browser-only styling); they do not cause a finding.
 
-Generated from the app source; latest stable app version: **3.3.3**. Cards marked *(beta)* are only in the beta channel so far.
+Generated from the app source; latest stable app version: **3.3.4**. Cards marked *(beta)* are only in the beta channel so far.
 
 </details>
 
@@ -661,13 +663,8 @@ Generated from the app source; latest stable app version: **3.3.3**. Cards marke
 - **Options:** `entity`, `card_id`, `homeii_engine_instance_id`, `homeii_engine_profile_id`, `homeii_engine_mode`, `homeii_engine_timeout_ms`, `show_source_badge`, `show_quality_badge`, `action_menu_labels`, `mobile_volume_step_buttons`, `mobile_volume_step_percent`, `pinned_player_entity`, `pinned_player_entities`, `pinned_player_master`, `pinned_players_exclusive`, `excluded_player_entities`, `player_sort_mode`, `player_order_entities`, `language`, `main_opacity`, `player_design`, `player_order_entity_1`, `player_order_entity_2`, `player_order_entity_3`, `player_order_entity_4`, `player_order_entity_5`, `player_order_entity_6`, `player_order_entity_7`, `player_order_entity_8`, `player_order_entity_9`, `player_order_entity_10`, `player_order_entity_11`, `player_order_entity_12`, `player_order_entity_13`, `player_order_entity_14`, `player_order_entity_15`, `player_order_entity_16`, `player_order_entity_17`, `player_order_entity_18`, `player_order_entity_19`, `player_order_entity_20`, `mobile_library_tabs`, `screensaver_enabled`, `lrclib_lyrics_enabled`, `ambient_light_enabled`, `voice_assistant_enabled`, `radio_shortcuts_enabled`, `mobile_studio_shortcut`, `show_theme_toggle`, `volume_wheel`, `power_button_enabled`, `aux_button_2_enabled`, `aux_button_3_enabled`, `aux_button_4_enabled`, `hotel_mode`, `mobile_home_shortcut`, `mobile_show_up_next`, `mobile_cover_flow`, `night_mode`, `mobile_quick_actions`
 - **Partly:** `player_design` – Always the immersive player layout
 - **`screensaver_enabled` values:** `false`
-- **`lrclib_lyrics_enabled` values:** `false`
 - **`ambient_light_enabled` values:** `false`
 - **`voice_assistant_enabled` values:** `false`
-- **`radio_shortcuts_enabled` values:** `false`
-- **`mobile_studio_shortcut` values:** `false`
-- **`show_theme_toggle` values:** `false`
-- **`volume_wheel` values:** `false`
 - **`power_button_enabled` values:** `false`
 - **`aux_button_2_enabled` values:** `false`
 - **`aux_button_3_enabled` values:** `false`
@@ -685,13 +682,8 @@ Generated from the app source; latest stable app version: **3.3.3**. Cards marke
 - **Options:** `entity`, `card_id`, `homeii_engine_instance_id`, `homeii_engine_profile_id`, `homeii_engine_mode`, `homeii_engine_timeout_ms`, `show_source_badge`, `show_quality_badge`, `action_menu_labels`, `mobile_volume_step_buttons`, `mobile_volume_step_percent`, `pinned_player_entity`, `pinned_player_entities`, `pinned_player_master`, `pinned_players_exclusive`, `excluded_player_entities`, `player_sort_mode`, `player_order_entities`, `language`, `main_opacity`, `player_design`, `player_order_entity_1`, `player_order_entity_2`, `player_order_entity_3`, `player_order_entity_4`, `player_order_entity_5`, `player_order_entity_6`, `player_order_entity_7`, `player_order_entity_8`, `player_order_entity_9`, `player_order_entity_10`, `player_order_entity_11`, `player_order_entity_12`, `player_order_entity_13`, `player_order_entity_14`, `player_order_entity_15`, `player_order_entity_16`, `player_order_entity_17`, `player_order_entity_18`, `player_order_entity_19`, `player_order_entity_20`, `mobile_library_tabs`, `screensaver_enabled`, `lrclib_lyrics_enabled`, `ambient_light_enabled`, `voice_assistant_enabled`, `radio_shortcuts_enabled`, `mobile_studio_shortcut`, `show_theme_toggle`, `volume_wheel`, `power_button_enabled`, `aux_button_2_enabled`, `aux_button_3_enabled`, `aux_button_4_enabled`, `hotel_mode`, `mobile_home_shortcut`, `mobile_show_up_next`, `mobile_cover_flow`, `night_mode`, `mobile_quick_actions`
 - **Partly:** `player_design` – Always the immersive player layout
 - **`screensaver_enabled` values:** `false`
-- **`lrclib_lyrics_enabled` values:** `false`
 - **`ambient_light_enabled` values:** `false`
 - **`voice_assistant_enabled` values:** `false`
-- **`radio_shortcuts_enabled` values:** `false`
-- **`mobile_studio_shortcut` values:** `false`
-- **`show_theme_toggle` values:** `false`
-- **`volume_wheel` values:** `false`
 - **`power_button_enabled` values:** `false`
 - **`aux_button_2_enabled` values:** `false`
 - **`aux_button_3_enabled` values:** `false`

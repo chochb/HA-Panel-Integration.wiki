@@ -12,8 +12,9 @@ HA Panel zeichnet die Karte [HOMEii Music Flow](https://github.com/r11a/homeii-m
 
 | Bereich | Nativ |
 |---|---|
-| Player | Cover, Titel, Fortschritt, Zurück/Play/Weiter, Lautstärke, Stumm, ±-Tasten (`mobile_volume_step_buttons`) |
-| Aktionen-Fächer | Zufall, Wiederholen, Favorit, Warteschlange, Player, Gruppe, Übertragen |
+| Player | Cover, Titel, Fortschritt, Zurück/Play/Weiter, Lautstärke, Stumm, ±-Tasten (`mobile_volume_step_buttons`), Lautstärkerad (Prozentzahl antippen, `volume_wheel`) |
+| Radio-Schnellwahl | bis zu 5 Radio-Favoriten aus Music Assistant über der unteren Leiste (`radio_shortcuts_enabled`, Standard an); jedes Display hat eigene angeheftete Sender (Schnellwahl lange drücken oder Menü eines Radiosenders, bis zu 5) – die Karte selbst speichert ihre angehefteten Sender im Browser, den ein Wanddisplay nicht lesen kann |
+| Aktionen-Fächer | Zufall, Wiederholen, Favorit, Warteschlange, Player, Gruppe, Übertragen; mit `mobile_quick_actions` auch Schlaf-Timer, Liedtext (Music Assistant, mit `lrclib_lyrics_enabled` auch lrclib.net), Queue Flow (Cover der Warteschlange, Antippen springt hin), Track-Radio, Verlauf |
 | Warteschlange | abspielen, als Nächstes, hoch/runter, entfernen, leeren |
 | Player | Player wählen, Lautstärke, Stumm, Warteschlange hierher verschieben, Gruppen bilden/verlassen/auflösen |
 | Bibliothek | Playlists, Künstler, Alben, Titel, Radio, Podcasts, Favoriten-Filter (`mobile_library_tabs`); Album, Playlist, Künstler öffnen |
@@ -27,17 +28,11 @@ Ist eines dieser Extras in der Karte **eingeschaltet**, zeigt das Display einen 
 | Option | Extra |
 |---|---|
 | `screensaver_enabled` | eigener Bildschirmschoner der Karte ([HA-Panel-Schoner](Screensaver.de) nutzen) |
-| `lrclib_lyrics_enabled` | Liedtexte |
 | `ambient_light_enabled` | Ambient-Licht nach Cover-Farbe |
 | `voice_assistant_enabled` | Sprachassistent und Diktat in der Karte |
-| `radio_shortcuts_enabled` | Radio-Schnellwahl (Radio-Reiter der Bibliothek nutzen) |
-| `mobile_studio_shortcut` | Studio-Abkürzung (Karteneditor) |
-| `show_theme_toggle` | Hell/Dunkel-Schalter (Design folgt HA Panel) |
-| `volume_wheel` | Lautstärkerad (Schieberegler statt Rad) |
 | `power_button_enabled`, `aux_button_2…4_enabled` | Ein/Aus- und Zusatztasten |
 | `hotel_mode`, `night_mode` | Hotelmodus, Nachtmodus |
 | `mobile_home_shortcut`, `mobile_show_up_next`, `mobile_cover_flow` | Home-Abkürzung, „Als Nächstes“-Vorschau, Cover Flow |
-| `mobile_quick_actions` | Schnellaktionen außer *like* und *queue* (Timer, Liedtexte, Queue Flow, Radio, Verlauf) |
 
 Nicht geplant: Durchsagen (TTS) und Sendspin (Browser als Player). Alle übrigen Optionen des Originals wirken oder haben auf einem Wanddisplay keine Wirkung; die vollständige Liste steht unter [Unterstützte Karten](Cards.de).
 
