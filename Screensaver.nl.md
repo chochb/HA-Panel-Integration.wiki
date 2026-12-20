@@ -69,6 +69,12 @@ Fotowissel na tijd, bij wisseling van dagdeel en van weer, vrij te combineren. H
 Tikken op het weer of het mediablok opent het bijbehorende meer-info-venster. Live-activiteiten en badges kunnen op de
 schermbeveiliging verschijnen ([Meldingen](Notifications)).
 
+**Nu speelt** (Media › Weergave): zolang een gekozen speler speelt, toont de schermbeveiliging een grote hoes,
+titel, artiest, voortgang en knoppen vorige/afspelen/volgende; klok en weer staan
+bovenaan. *Achtergrond*: *Hoeskleur* (rustig verloop) of *Schermbeveiligingsfoto* (foto en weeranimatie achter glas, *Glas verdonkeren* 0–90 %). Met *Hoeskleur* toont *Zonder hoes: schermbeveiligingsfoto* foto en weer achter glas als het afspelen geen hoes heeft. *Positie klok* en *Positie weer*: boven of onder, links, midden of rechts (zelfde positie = onder elkaar). Optioneel start hij vanzelf zodra het afspelen begint (scherm aan en 10 s niet aangeraakt); standaard uit. Met meerdere spelers kiest *Geactiveerd door* welke het tonen (de andere blijven klein). Inhoud (titel, artiest, album, app) en *Albumhoes tonen* gelden hier ook. *Datum* uit verbergt elke datum, ook in de klok.
+
+**Klokstijlen** (Klok › Inhoud › Soort): digitaal, analoog, flipklok, wandklok, woordklok (Duits of Engels raster, minuten als stippen in de hoeken), M3-klok, Clock-Weather (weersymbool en toestand naast de tijd, vereist een weerentiteit), groot vet met kleurverloop uit de foto, minimaal gestapeld. Onder Weergave: lettertype en kleur (automatisch of vast).
+
 </details>
 
 <details>
@@ -82,7 +88,7 @@ Naast de weerentiteit kun je per display sensoren van je eigen weerstation kieze
 | Luchtvochtigheid | staat naast de temperatuur (alleen met sensor) |
 | Regen | corrigeert de toestand: meldt droog terwijl de dienst regen zegt → wolken in plaats van regen (onweer blijft onweer, natte sneeuw wordt sneeuw); meldt regen terwijl de dienst droog zegt → regen. Geldt voor foto, bewegend weer en symbool |
 
-Toestand, verwachting en weerfoto's komen nog steeds van de weerentiteit. Een regensensor kan een binaire sensor zijn (aan = regen) of een sensor met regenintensiteit, bijv. mm/h (boven 0 = regen); een dagtotaal is niet geschikt. Zolang een sensor niet beschikbaar is, geldt de waarde van de weerentiteit. Vereist app 3.3.5b7 of nieuwer.
+Toestand, verwachting en weerfoto's komen nog steeds van de weerentiteit. Een regensensor kan een binaire sensor zijn (aan = regen) of een sensor met regenintensiteit, bijv. mm/h (boven 0 = regen); een dagtotaal is niet geschikt. Zolang een sensor niet beschikbaar is, geldt de waarde van de weerentiteit. Vereist app 3.3.5 of nieuwer.
 
 </details>
 
@@ -102,7 +108,7 @@ De weerbeelden volgen het **tijdstip** naar zonnestand (ochtendschemering, dag, 
 schemering en nacht, dagfoto’s in de schemering gekleurd. HA-Panel-foto’s zijn CC0 / publiek domein en komen uit de
 [app-repository](https://github.com/chochb/HA-Panel/tree/main/weather)
 ([bronvermelding](https://github.com/chochb/HA-Panel/blob/main/weather/CREDITS.md)). Pixabay-foto’s worden door Home
-Assistant gezocht en geleverd (de sleutel verlaat HA nooit); **Past niet** verbergt de huidige Pixabay-foto voorgoed.
+Assistant gezocht en geleverd (de sleutel verlaat HA nooit); **Past niet** verbergt de huidige Pixabay-foto voorgoed. **Seizoen en regio** (standaard aan) stemt Pixabay-foto’s af op het huidige seizoen en de klimaatzone van de HA-locatie: geen sneeuw in de zomer, geen palmbomen in Midden-Europa; op het zuidelijk halfrond zijn de seizoenen gespiegeld.
 
 **Tijdstip in 6 stappen** naar zonnestand: nacht (onder −6°), ochtendschemering (−6…0°, stijgend), zonsopkomst (0…8°),
 dag, zonsondergang (8…0°, dalend), avondschemering (0…−6°).

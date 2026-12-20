@@ -69,6 +69,13 @@ Changement de photo selon le temps, au changement de moment de la journée et de
 Toucher la météo ou le bloc média ouvre la boîte de dialogue plus d’infos correspondante. Les activités en direct et
 badges peuvent s’afficher sur l’écran de veille ([Notifications](Notifications)).
 
+**Lecture en cours** (Média › Apparence) : tant qu’un lecteur choisi joue, l’écran de veille affiche une grande
+pochette, titre, artiste, progression et boutons précédent/lecture/suivant ; horloge et météo
+en haut. *Arrière-plan* : *Couleur de la pochette* (dégradé doux) ou *Photo de l'écran de veille* (photo et animation météo derrière une vitre, *Assombrir le verre* 0–90 %). Avec *Couleur de la pochette*, *Sans pochette : photo de l'écran de veille* affiche la photo et la météo derrière la vitre si la lecture n'a pas de pochette. *Position de l'horloge* et *Position de la météo* : en haut ou en bas, à gauche, au centre ou à droite (même position = l'une sous l'autre). En option, il s’active seul au début de la lecture (écran allumé et non touché depuis 10 s) ;
+désactivé par défaut. Avec plusieurs lecteurs, *Déclenché par* choisit lesquels l’affichent (les autres restent en petit). Le contenu (titre, artiste, album, app) et *Afficher la pochette* s’appliquent aussi ici. *Date* désactivée masque toute date, y compris dans l’horloge.
+
+**Styles d’horloge** (Horloge › Contenu › Type) : numérique, analogique, horloge à volets, horloge murale, horloge à mots (grille allemande ou anglaise, minutes en points dans les coins), horloge M3, Clock-Weather (symbole et état météo à côté de l’heure, nécessite une entité météo), grande en gras avec dégradé tiré de la photo, minimal empilé. Sous Apparence : police et couleur (automatique ou fixe).
+
 </details>
 
 <details>
@@ -82,7 +89,7 @@ En plus de l'entité météo, vous pouvez choisir par écran des capteurs de vot
 | Humidité | affichée à côté de la température (seulement avec un capteur) |
 | Pluie | corrige l'état : indique sec alors que le service annonce de la pluie → nuages au lieu de pluie (l'orage reste un orage, la neige fondue devient neige) ; indique de la pluie alors que le service annonce sec → pluie. Vaut pour la photo, la météo animée et l'icône |
 
-L'état, les prévisions et les photos météo viennent toujours de l'entité météo. Un capteur de pluie peut être un capteur binaire (activé = pluie) ou un capteur d'intensité de pluie, p. ex. mm/h (au-dessus de 0 = pluie) ; un cumul journalier ne convient pas. Tant qu'un capteur est indisponible, la valeur de l'entité météo s'applique. Nécessite l'app 3.3.5b7 ou plus récente.
+L'état, les prévisions et les photos météo viennent toujours de l'entité météo. Un capteur de pluie peut être un capteur binaire (activé = pluie) ou un capteur d'intensité de pluie, p. ex. mm/h (au-dessus de 0 = pluie) ; un cumul journalier ne convient pas. Tant qu'un capteur est indisponible, la valeur de l'entité météo s'applique. Nécessite l'app 3.3.5 ou plus récente.
 
 </details>
 
@@ -102,7 +109,7 @@ Les images météo suivent le **moment de la journée** selon la hauteur du sole
 pour l’aube, le crépuscule et la nuit, photos de jour teintées au crépuscule. Les photos HA-Panel sont CC0 / domaine
 public et viennent du [dépôt de l’app](https://github.com/chochb/HA-Panel/tree/main/weather)
 ([crédits](https://github.com/chochb/HA-Panel/blob/main/weather/CREDITS.md)). Les photos Pixabay sont cherchées et servies
-par Home Assistant (la clé ne quitte jamais HA) ; **Ne convient pas** masque définitivement la photo Pixabay actuelle.
+par Home Assistant (la clé ne quitte jamais HA) ; **Ne convient pas** masque définitivement la photo Pixabay actuelle. **Saison et région** (activé par défaut) adapte les photos Pixabay à la saison actuelle et à la zone climatique de l’emplacement HA : pas de neige en été, pas de palmiers en Europe centrale ; dans l’hémisphère sud, les saisons sont inversées.
 
 **Moment de la journée en 6 étapes** selon la hauteur du soleil : nuit (sous −6°), aube (−6…0°, montant), lever (0…8°),
 jour, coucher (8…0°, descendant), crépuscule (0…−6°).

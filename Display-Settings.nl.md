@@ -45,7 +45,7 @@ Ook op het apparaat: veel instellingen bestaan eerst alleen hier, zonder entitei
 
 Dashboard en startpagina bepalen wat het display toont. Thema en modus bepalen de kleuren, zoals in HA.
 
-Kaartstijl Standaard tekent zoals Home Assistant. M3 tekent badges en meer-info-vensters in de Material 3-stijl van M3 Cards; daarvoor moeten M3 Cards in HACS geïnstalleerd zijn. Stelt een kaart zelf iets in (detail_mode), dan blijft dat.
+**Pop-ups** (Dashboard › Pop-ups): hoe HA Panel een kaart als pop-up toont (tikken in de schermbeveiliging, kaart van een melding). Positie midden of blad van onderen, breedte en hoogte in % (0 = automatisch), hoeken, achtergrondvervaging (Android 12+), dimmen, dekking, kleur van de kaart (kaartkleur of kleur van de entiteit, lampen in hun lichtkleur), van het thema of vast, sluiten bij tikken ernaast en automatisch sluiten na enkele seconden zonder aanraking. Per kaart in de YAML: `hapanel_popup: {position: sheet, blur: 10, color: theme}`. Meer info toont altijd de inhoud van Home Assistant; badges volgen het thema.
 
 <!-- /help:dashboard -->
 
@@ -54,7 +54,7 @@ Kaartstijl Standaard tekent zoals Home Assistant. M3 tekent badges en meer-info-
 
 ## Gebaren en knoppen
 
-Gebaren maak je op het scherm: tikken, lang drukken, vegen, vanaf de rand, met 1 tot 3 vingers. Knoppen zijn de knoppen op de rand en de schakelingang (SW).
+Gebaren maak je op het scherm: tikken, lang drukken, vegen, vanaf de rand, met 1 tot 3 vingers. Knoppen zijn de knoppen op de rand en de schakelingang (SW). De ingang schakelt zelf geen relais: wijs hem hier toe, bijv. *Entiteit schakelen* met relais 1. In HA verschijnt hij ook als sensor *Ingang 1* en als gebeurtenis *Ingang 1 ingedrukt*.
 
 Elke toewijzing start een actie: app-functie, weergave of dashboard openen, entiteit openen of schakelen, script. „Alleen gebeurtenis naar HA” meldt het gebaar aan de entiteit „Gebaar”, een automatisering beslist. Knoppen melden hun gebeurtenis altijd, ook als ze toegewezen zijn.
 
@@ -110,6 +110,15 @@ Zelden gebruikte items staan op subpagina’s met een terugpijl.
 Kaarten kunnen bewegen zoals in de browser: card_mod-`@keyframes` met `animation` op `ha-card` (schaduw, randkleur, achtergrond, dekking, transform) en op pictogrammen (`ha-tile-icon`, `ha-state-icon`, `ha-icon`, `mushroom-shape-icon`), button-card `spin`/`rotate` en geanimeerde GIF/WebP-afbeeldingen. Zie [Kaarten](Cards.nl) › card_mod.
 
 De schakelaar **Animaties** (Dashboard en uiterlijk › Weergave, entiteit `switch.…_animaties`, standaard aan) zet ze per display uit. Ze pauzeren ook tijdens de schermbeveiliging, met het scherm uit, de app op de achtergrond of Androids animatieschaal op 0. Uit spaart rekenkracht op zwakke displays.
+
+</details>
+
+<details>
+<summary>Terugknop op subweergaven</summary>
+
+Zonder kopregel krijgen subweergaven en tijdelijk getoonde dashboards linksboven een ronde terugknop. Heeft je dashboard eigen terugknoppen (bijv. Bubble Card, M3-navigatie), zet dan **Terugknop op subweergaven** (standaard aan) per display uit. Terug via gebaar of toets blijft werken. Met kopregel blijft de terugpijl daarvan.
+
+De schakelaar is de standaard. **Subweergaven › Kiezen …** toont de subweergaven van het dashboard van het display (ook automatische dashboards); per pagina aan- of uitvinken, of *Alle aan/uit*. Alleen afwijkingen worden opgeslagen; nieuwe subweergaven volgen de standaard, verwijderde vervallen. *Tijdelijk getoonde dashboards* geldt voor dashboards die een gebaar of toets opent. Met titelbalk zijn beide grijs.
 
 </details>
 

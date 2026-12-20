@@ -69,6 +69,12 @@ Zmiana zdjęć według czasu, przy zmianie pory dnia i pogody, dowolnie łączon
 Stuknięcie pogody lub bloku multimediów otwiera odpowiednie okno szczegółów. Aktywności na żywo i plakietki mogą
 pojawiać się w wygaszaczu ([Powiadomienia](Notifications)).
 
+**Teraz gra** (Multimedia › Wygląd): gdy wybrany odtwarzacz gra, wygaszacz pokazuje dużą okładkę,
+tytuł, wykonawcę, postęp i przyciski poprzedni/odtwórz/następny; zegar i pogoda u góry. *Tło*: *Kolor okładki* (spokojny gradient) lub *Zdjęcie wygaszacza* (zdjęcie i animacja pogody za szybą, *Przyciemnij szkło* 0–90 %). Przy *Kolor okładki* opcja *Bez okładki: zdjęcie wygaszacza* pokazuje zdjęcie i pogodę za szybą, gdy odtwarzanie nie ma okładki. *Pozycja zegara* i *Pozycja pogody*: u góry lub na dole, po lewej, na środku lub po prawej (ta sama pozycja = jedno pod drugim). Opcjonalnie
+włącza się sam, gdy zaczyna się odtwarzanie (ekran włączony i nietknięty 10 s); domyślnie wyłączone. Przy kilku odtwarzaczach *Uruchamiane przez* wybiera, które ją pokazują (pozostałe zostają małe). Zawartość (tytuł, wykonawca, album, aplikacja) i *Pokaż okładkę* działają też tutaj. Wyłączona *Data* ukrywa każdą datę, także w zegarze.
+
+**Style zegara** (Zegar › Zawartość › Rodzaj): cyfrowy, analogowy, zegar klapkowy, zegar ścienny, zegar słowny (siatka niemiecka lub angielska, minuty jako kropki w rogach), zegar M3, Clock-Weather (symbol i stan pogody obok godziny, wymaga encji pogody), duży pogrubiony z gradientem ze zdjęcia, minimalny w stosie. W Wyglądzie: czcionka i kolor (automatyczny lub stały).
+
 </details>
 
 <details>
@@ -82,7 +88,7 @@ Obok encji pogody możesz dla każdego wyświetlacza wybrać czujniki własnej s
 | Wilgotność | pokazywana obok temperatury (tylko z czujnikiem) |
 | Deszcz | koryguje stan: zgłasza sucho, a serwis podaje deszcz → chmury zamiast deszczu (burza zostaje burzą, deszcz ze śniegiem staje się śniegiem); zgłasza deszcz, a serwis podaje sucho → deszcz. Dotyczy zdjęcia, ruchomej pogody i ikony |
 
-Stan, prognoza i zdjęcia pogody nadal pochodzą z encji pogody. Czujnik deszczu może być czujnikiem binarnym (włączony = deszcz) albo czujnikiem natężenia opadu, np. mm/h (powyżej 0 = deszcz); suma dzienna się nie nadaje. Dopóki czujnik jest niedostępny, obowiązuje wartość encji pogody. Wymaga aplikacji 3.3.5b7 lub nowszej.
+Stan, prognoza i zdjęcia pogody nadal pochodzą z encji pogody. Czujnik deszczu może być czujnikiem binarnym (włączony = deszcz) albo czujnikiem natężenia opadu, np. mm/h (powyżej 0 = deszcz); suma dzienna się nie nadaje. Dopóki czujnik jest niedostępny, obowiązuje wartość encji pogody. Wymaga aplikacji 3.3.5 lub nowszej.
 
 </details>
 
@@ -102,7 +108,7 @@ Obrazy pogody podążają za **porą dnia** według wysokości słońca (świt, 
 wschód, zachód i noc, zdjęcia dzienne zabarwione o zmierzchu. Zdjęcia HA-Panel to CC0 / domena publiczna i
 pochodzą z [repozytorium aplikacji](https://github.com/chochb/HA-Panel/tree/main/weather)
 ([autorzy](https://github.com/chochb/HA-Panel/blob/main/weather/CREDITS.md)). Home Assistant wyszukuje i serwuje zdjęcia
-Pixabay (klucz nigdy nie opuszcza HA); **Nie pasuje** ukrywa na stałe bieżące zdjęcie Pixabay.
+Pixabay (klucz nigdy nie opuszcza HA); **Nie pasuje** ukrywa na stałe bieżące zdjęcie Pixabay. **Pora roku i region** (domyślnie włączone) dopasowuje zdjęcia Pixabay do bieżącej pory roku i strefy klimatycznej lokalizacji HA: bez śniegu latem, bez palm w Europie Środkowej; na półkuli południowej pory roku są odwrócone.
 
 **Pora dnia w 6 krokach** według wysokości słońca: noc (poniżej −6°), świt (−6…0°, rośnie), wschód słońca (0…8°),
 dzień, zachód słońca (8…0°, maleje), zmierzch (0…−6°).

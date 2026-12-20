@@ -69,6 +69,13 @@ Cambio de foto por tiempo, al cambiar la hora del día y el tiempo, combinables.
 Tocar el tiempo o el bloque multimedia abre el diálogo de más información correspondiente. Las actividades en directo e
 insignias pueden aparecer en el salvapantallas ([Notificaciones](Notifications)).
 
+**Reproduciendo** (Multimedia › Apariencia): mientras suena un reproductor elegido, el salvapantallas muestra una
+carátula grande, título, artista, progreso y botones anterior/reproducir/siguiente;
+reloj y tiempo arriba. *Fondo*: *Color de la portada* (degradado suave) o *Foto del salvapantallas* (foto y animación del tiempo tras un cristal, *Oscurecer cristal* 0–90 %). Con *Color de la portada*, *Sin portada: foto del salvapantallas* muestra la foto y el tiempo tras el cristal si la reproducción no tiene portada. *Posición del reloj* y *Posición del tiempo*: arriba o abajo, a la izquierda, en el centro o a la derecha (misma posición = uno debajo del otro). Opcionalmente se activa solo al empezar la reproducción (pantalla encendida y sin
+tocar 10 s); desactivado de fábrica. Con varios reproductores, *Activado por* elige cuáles lo muestran (los demás siguen en pequeño). El contenido (título, artista, álbum, app) y *Mostrar carátula* también se aplican aquí. *Fecha* desactivada oculta cualquier fecha, también en el reloj.
+
+**Estilos de reloj** (Reloj › Contenido › Tipo): digital, analógico, reloj de paletas, reloj de pared, reloj de palabras (rejilla alemana o inglesa, minutos como puntos en las esquinas), reloj M3, Clock-Weather (símbolo y estado del tiempo junto a la hora, requiere una entidad de tiempo), grande en negrita con degradado de la foto, mínimo apilado. En Apariencia: fuente y color (automático o fijo).
+
 </details>
 
 <details>
@@ -82,7 +89,7 @@ Junto a la entidad del tiempo puedes elegir, por pantalla, sensores de tu propia
 | Humedad | aparece junto a la temperatura (solo con sensor) |
 | Lluvia | corrige el estado: indica seco pero el servicio dice lluvia → nubes en vez de lluvia (la tormenta sigue siendo tormenta, el aguanieve pasa a nieve); indica lluvia pero el servicio dice seco → lluvia. Vale para la foto, el tiempo animado y el icono |
 
-El estado, la previsión y las fotos del tiempo siguen viniendo de la entidad del tiempo. Un sensor de lluvia puede ser un sensor binario (encendido = lluvia) o un sensor con intensidad de lluvia, p. ej. mm/h (por encima de 0 = lluvia); un total diario no sirve. Mientras un sensor no está disponible, vale el valor de la entidad del tiempo. Requiere la app 3.3.5b7 o posterior.
+El estado, la previsión y las fotos del tiempo siguen viniendo de la entidad del tiempo. Un sensor de lluvia puede ser un sensor binario (encendido = lluvia) o un sensor con intensidad de lluvia, p. ej. mm/h (por encima de 0 = lluvia); un total diario no sirve. Mientras un sensor no está disponible, vale el valor de la entidad del tiempo. Requiere la app 3.3.5 o posterior.
 
 </details>
 
@@ -102,7 +109,7 @@ Las imágenes del tiempo siguen la **hora del día** según la altura del sol (a
 amanecer, atardecer y noche, fotos de día teñidas en el crepúsculo. Las fotos de HA-Panel son CC0 / dominio público y
 vienen del [repositorio de la app](https://github.com/chochb/HA-Panel/tree/main/weather)
 ([créditos](https://github.com/chochb/HA-Panel/blob/main/weather/CREDITS.md)). Home Assistant busca y sirve las fotos de
-Pixabay (la clave nunca sale de HA); **No encaja** oculta para siempre la foto de Pixabay actual.
+Pixabay (la clave nunca sale de HA); **No encaja** oculta para siempre la foto de Pixabay actual. **Estación y región** (activado por defecto) adapta las fotos de Pixabay a la estación actual y a la zona climática de la ubicación de HA: sin nieve en verano ni palmeras en Europa central; en el hemisferio sur las estaciones se invierten.
 
 **Hora del día en 6 pasos** según la altura del sol: noche (bajo −6°), alba (−6…0°, subiendo), salida del sol (0…8°),
 día, puesta de sol (8…0°, bajando), anochecer (0…−6°).

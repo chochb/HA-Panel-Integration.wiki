@@ -45,7 +45,7 @@ También en el dispositivo: muchos ajustes existen al principio solo aquí, sin 
 
 El panel y la página de inicio definen lo que muestra la pantalla. El tema y el modo fijan los colores, como en HA.
 
-El estilo Estándar dibuja como Home Assistant. M3 dibuja insignias y ventanas de más información en el estilo Material 3 de M3 Cards; M3 Cards debe estar instalado en HACS. Si una tarjeta ajusta algo ella misma (detail_mode), lo conserva.
+**Ventanas emergentes** (Dashboard › Pop-ups): cómo HA Panel muestra una tarjeta como ventana (toque en el salvapantallas, tarjeta de una notificación). Posición centrada u hoja desde abajo, ancho y alto en % (0 = automático), esquinas, desenfoque del fondo (Android 12+), oscurecer, opacidad, color de la tarjeta (color de la tarjeta o de la entidad, luces en su color), del tema o fijo, cerrar al tocar fuera y cerrar solo tras unos segundos sin tocar. Por tarjeta en su YAML: `hapanel_popup: {position: sheet, blur: 10, color: theme}`. Más información muestra siempre el contenido de Home Assistant; las insignias siguen el tema.
 
 <!-- /help:dashboard -->
 
@@ -54,7 +54,7 @@ El estilo Estándar dibuja como Home Assistant. M3 dibuja insignias y ventanas d
 
 ## Gestos y botones
 
-Los gestos se hacen en la pantalla: tocar, mantener pulsado, deslizar, desde el borde, con 1 a 3 dedos. Los botones son los del marco y la entrada de interruptor (SW).
+Los gestos se hacen en la pantalla: tocar, mantener pulsado, deslizar, desde el borde, con 1 a 3 dedos. Los botones son los del marco y la entrada de interruptor (SW). La entrada no conmuta ningún relé por sí sola: asígnala aquí, p. ej. *Alternar entidad* con el relé 1. En HA aparece además como sensor *Entrada 1* y como evento *Pulsación de entrada 1*.
 
 Cada asignación inicia una acción: función de la app, abrir vista o panel, abrir o conmutar entidad, script. «Solo evento a HA» informa el gesto a la entidad «Gesto» y decide una automatización. Los botones siempre informan su evento, aunque estén asignados.
 
@@ -110,6 +110,15 @@ Los elementos poco usados están en subpáginas con flecha atrás.
 Las tarjetas pueden moverse como en el navegador: `@keyframes` de card_mod con `animation` en `ha-card` (sombra, color del borde, fondo, opacidad, transform) y en iconos (`ha-tile-icon`, `ha-state-icon`, `ha-icon`, `mushroom-shape-icon`), `spin`/`rotate` de button-card e imágenes GIF/WebP animadas. Ver [Tarjetas](Cards.es) › card_mod.
 
 El interruptor **Animaciones** (Panel y apariencia › Visualización, entidad `switch.…_animaciones`, activado por defecto) las desactiva por pantalla. También se pausan con el salvapantallas, la pantalla apagada, la app en segundo plano o la escala de animación de Android en 0. Desactivado ahorra recursos en pantallas débiles.
+
+</details>
+
+<details>
+<summary>Botón atrás en subvistas</summary>
+
+Sin encabezado, las subvistas y los paneles mostrados temporalmente tienen un botón atrás redondo arriba a la izquierda. Si tu panel tiene sus propios botones atrás (p. ej. Bubble Card, navegación M3), desactiva **Botón atrás en subvistas** (activado por defecto) por pantalla. Volver con gesto o tecla sigue funcionando. Con encabezado se mantiene su flecha atrás.
+
+El interruptor es el valor predeterminado. **Subvistas › Elegir …** muestra las subvistas del panel de la pantalla (también paneles automáticos); marca o desmarca cada página, o usa *Todas activadas/desactivadas*. Solo se guardan las diferencias; las subvistas nuevas siguen el predeterminado y las eliminadas desaparecen. *Paneles mostrados temporalmente* se aplica a los que abre un gesto o una tecla. Con la barra de título, ambos aparecen en gris.
 
 </details>
 

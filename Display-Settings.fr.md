@@ -45,7 +45,7 @@ Aussi sur l’appareil : de nombreux réglages n’existent d’abord que sur ce
 
 Le tableau de bord et la page d'accueil définissent ce que l'écran affiche. Le thème et le mode fixent les couleurs, comme dans HA.
 
-Le style Standard dessine comme Home Assistant. M3 dessine badges et fenêtres d'infos dans le style Material 3 des M3 Cards ; les M3 Cards doivent être installées dans HACS. Si une carte règle elle-même quelque chose (detail_mode), elle le garde.
+**Pop-ups** (Dashboard › Pop-ups) : comment HA Panel affiche une carte en pop-up (toucher dans l’écran de veille, carte d’une notification). Position centrée ou feuille depuis le bas, largeur et hauteur en % (0 = automatique), coins, flou d’arrière-plan (Android 12+), assombrissement, opacité, couleur de la carte (couleur de la carte ou de l’entité, lumières dans leur couleur), du thème ou fixe, fermeture au toucher à côté et fermeture automatique après quelques secondes sans toucher. Par carte dans son YAML : `hapanel_popup: {position: sheet, blur: 10, color: theme}`. Plus d’infos montre toujours le contenu de Home Assistant ; les badges suivent le thème.
 
 <!-- /help:dashboard -->
 
@@ -54,7 +54,7 @@ Le style Standard dessine comme Home Assistant. M3 dessine badges et fenêtres d
 
 ## Gestes et boutons
 
-Les gestes se font sur l'écran : toucher, appui long, balayage, depuis le bord, avec 1 à 3 doigts. Les touches sont celles du cadre et l'entrée interrupteur (SW).
+Les gestes se font sur l'écran : toucher, appui long, balayage, depuis le bord, avec 1 à 3 doigts. Les touches sont celles du cadre et l'entrée interrupteur (SW). L'entrée ne commute aucun relais toute seule : affectez-la ici, p. ex. *Basculer l’entité* avec le relais 1. Dans HA, elle apparaît aussi comme capteur *Entrée 1* et comme événement *Appui entrée 1*.
 
 Chaque affectation lance une action : fonction de l'app, ouvrir une vue ou un tableau de bord, ouvrir ou basculer une entité, script. « Seulement un événement vers HA » signale le geste à l'entité « Geste », une automatisation décide. Les touches signalent toujours leur événement, même affectées.
 
@@ -110,6 +110,15 @@ Les éléments rares sont sur des sous-pages avec une flèche retour.
 Les cartes peuvent bouger comme dans le navigateur : `@keyframes` card_mod avec `animation` sur `ha-card` (ombre, couleur de bordure, fond, opacité, transform) et sur les icônes (`ha-tile-icon`, `ha-state-icon`, `ha-icon`, `mushroom-shape-icon`), `spin`/`rotate` de button-card et images GIF/WebP animées. Voir [Cartes](Cards.fr) › card_mod.
 
 L'interrupteur **Animations** (Tableau de bord et apparence › Affichage, entité `switch.…_animations`, activé par défaut) les désactive par panneau. Elles s'arrêtent aussi pendant l'économiseur d'écran, écran éteint, application en arrière-plan ou échelle d'animation Android à 0. Désactivé, il économise des ressources sur les panneaux peu puissants.
+
+</details>
+
+<details>
+<summary>Bouton retour sur les sous-vues</summary>
+
+Sans en-tête, les sous-vues et les tableaux de bord affichés temporairement ont un bouton retour rond en haut à gauche. Si votre tableau de bord a ses propres boutons retour (p. ex. Bubble Card, navigation M3), désactivez **Bouton retour sur les sous-vues** (Tableau de bord et apparence › Affichage, par défaut activé) par écran. Le retour par geste ou touche reste possible. Avec l'en-tête, sa flèche retour reste.
+
+L’interrupteur est la valeur par défaut. **Sous-vues › Choisir …** liste les sous-vues du tableau de bord de l’écran (tableaux de bord automatiques inclus) ; cochez ou décochez chaque page, ou utilisez *Tout activer/désactiver*. Seules les différences sont enregistrées ; les nouvelles sous-vues suivent la valeur par défaut, celles supprimées disparaissent. *Tableaux de bord affichés temporairement* concerne ceux ouverts par un geste ou une touche. Avec la barre de titre, les deux sont grisés.
 
 </details>
 

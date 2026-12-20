@@ -69,6 +69,13 @@ Cambio foto a tempo, al cambio di momento della giornata e di meteo, combinabili
 Toccare il meteo o il blocco multimediale apre la finestra di dettaglio corrispondente. Attività live e badge possono
 comparire nel salvaschermo ([Notifiche](Notifications)).
 
+**In riproduzione** (Multimedia › Aspetto): mentre un lettore scelto suona, il salvaschermo mostra una copertina grande,
+titolo, artista, avanzamento e pulsanti precedente/play/successivo; orologio e meteo
+in alto. *Sfondo*: *Colore della copertina* (sfumatura tranquilla) o *Foto del salvaschermo* (foto e animazione meteo dietro un vetro, *Scurisci vetro* 0–90 %). Con *Colore della copertina*, *Senza copertina: foto del salvaschermo* mostra foto e meteo dietro il vetro se la riproduzione non ha copertina. *Posizione orologio* e *Posizione meteo*: in alto o in basso, a sinistra, al centro o a destra (stessa posizione = uno sotto l'altro). Su richiesta si attiva da solo all’avvio della riproduzione (display acceso e non toccato da
+10 s); spento di fabbrica. Con più lettori, *Attivato da* sceglie quali la mostrano (gli altri restano piccoli). Contenuto (titolo, artista, album, app) e *Mostra copertina* valgono anche qui. *Data* spenta nasconde ogni data, anche nell’orologio.
+
+**Stili di orologio** (Orologio › Contenuto › Tipo): digitale, analogico, orologio a palette, orologio da parete, orologio a parole (griglia tedesca o inglese, minuti come punti negli angoli), orologio M3, Clock-Weather (simbolo e stato del meteo accanto all’ora, richiede un’entità meteo), grande in grassetto con sfumatura dalla foto, minimale impilato. In Aspetto: carattere e colore (automatico o fisso).
+
 </details>
 
 <details>
@@ -82,7 +89,7 @@ Accanto all'entità meteo puoi scegliere, per ogni display, i sensori della tua 
 | Umidità | mostrata accanto alla temperatura (solo con un sensore) |
 | Pioggia | corregge lo stato: segnala asciutto mentre il servizio dice pioggia → nuvole invece di pioggia (il temporale resta temporale, il nevischio diventa neve); segnala pioggia mentre il servizio dice asciutto → pioggia. Vale per foto, meteo animato e icona |
 
-Stato, previsioni e foto meteo arrivano sempre dall'entità meteo. Un sensore di pioggia può essere un sensore binario (acceso = pioggia) o un sensore con intensità di pioggia, ad es. mm/h (sopra 0 = pioggia); un totale giornaliero non va bene. Finché un sensore non è disponibile vale il valore dell'entità meteo. Richiede l'app 3.3.5b7 o successiva.
+Stato, previsioni e foto meteo arrivano sempre dall'entità meteo. Un sensore di pioggia può essere un sensore binario (acceso = pioggia) o un sensore con intensità di pioggia, ad es. mm/h (sopra 0 = pioggia); un totale giornaliero non va bene. Finché un sensore non è disponibile vale il valore dell'entità meteo. Richiede l'app 3.3.5 o successiva.
 
 </details>
 
@@ -102,7 +109,7 @@ Le immagini meteo seguono il **momento della giornata** secondo l'altezza del so
 alba, tramonto e notte, foto diurne colorate nel crepuscolo. Le foto HA-Panel sono CC0 / pubblico dominio e
 vengono dal [repository dell'app](https://github.com/chochb/HA-Panel/tree/main/weather)
 ([crediti](https://github.com/chochb/HA-Panel/blob/main/weather/CREDITS.md)). Home Assistant cerca e serve le foto
-Pixabay (la chiave non lascia mai HA); **Non adatta** nasconde per sempre la foto Pixabay attuale.
+Pixabay (la chiave non lascia mai HA); **Non adatta** nasconde per sempre la foto Pixabay attuale. **Stagione e regione** (attivo di default) adatta le foto Pixabay alla stagione attuale e alla zona climatica della posizione di HA: niente neve d’estate, niente palme in Europa centrale; nell’emisfero sud le stagioni sono invertite.
 
 **Momento della giornata in 6 passi** secondo l'altezza del sole: notte (sotto −6°), aurora (−6…0°, in salita), alba (0…8°),
 giorno, tramonto (8…0°, in discesa), crepuscolo (0…−6°).

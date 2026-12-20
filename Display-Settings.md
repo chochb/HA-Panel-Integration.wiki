@@ -45,7 +45,7 @@ Also on the device: many settings exist only on this page at first, without an e
 
 Dashboard and home page define what the display shows. Theme and mode set the colours, as in HA.
 
-Card style Standard draws like Home Assistant. M3 draws badges and more-info dialogs in the Material 3 style of M3 Cards; M3 Cards must be installed in HACS. If a card sets something itself (detail_mode), it keeps it.
+**Pop-ups** (Dashboard › Pop-ups): how HA Panel shows a card as pop-up (tap in the screensaver, card of a notification). Position centred or sheet from the bottom, width and height in % (0 = automatic), corners, background blur (Android 12+), dimming, opacity, colour from the card (card colour or entity colour, lights in their light colour), from the theme or fixed, close on tap outside and close automatically after a few seconds without touch. Per card in its YAML: `hapanel_popup: {position: sheet, blur: 10, color: theme}`. More-info always shows Home Assistant's content; badges follow the theme.
 
 <!-- /help:dashboard -->
 
@@ -54,7 +54,7 @@ Card style Standard draws like Home Assistant. M3 draws badges and more-info dia
 
 ## Gestures and buttons
 
-Gestures are made on the screen: tap, long press, swipe, from the edge, with 1 to 3 fingers. Buttons are the buttons on the frame and the switch input (SW).
+Gestures are made on the screen: tap, long press, swipe, from the edge, with 1 to 3 fingers. Buttons are the buttons on the frame and the switch input (SW). The input does not switch a relay by itself: assign it here, e.g. *Toggle entity* with relay 1. In HA it also appears as the sensor *Input 1* and the event *Input 1 press*.
 
 Each assignment starts an action: app function, open view or dashboard, open or toggle entity, script. “Event to HA only” reports the gesture to the “Gesture” entity and an automation decides. Buttons always report their event, even when assigned.
 
@@ -110,6 +110,15 @@ Rarely used items sit on sub-pages with a back arrow.
 Cards can move like in the browser: card_mod `@keyframes` with `animation` on `ha-card` (shadow, border colour, background, opacity, transform) and on icons (`ha-tile-icon`, `ha-state-icon`, `ha-icon`, `mushroom-shape-icon`), button-card `spin`/`rotate` and animated GIF/WebP images. See [Cards](Cards) › card_mod.
 
 The **Animations** switch (Dashboard and appearance › Display, entity `switch.…_animations`, default on) turns them off per display. They also pause while the screensaver runs, the screen is off, the app is in the background or Android's animation scale is 0 (developer options/accessibility). Off saves power on weak displays.
+
+</details>
+
+<details>
+<summary>Back button on subviews</summary>
+
+Without a title bar, subviews and dashboards shown for now get a round back button top left. If your dashboard brings its own back buttons (e.g. Bubble Card, M3 navigation), turn off **Back button on subviews** (Dashboard and appearance › Display, entity `switch.…_back_button_on_subviews`, default on) per display. Going back by gesture or key still works. With the title bar on, its back arrow stays.
+
+The switch is the default. **Subviews › Choose …** lists the subviews of the display's dashboard (automatic dashboards included); tick or untick each page, or use *All on/off*. Only differences are saved; new subviews follow the default, removed ones drop out. *Dashboards shown for now* sets the button for dashboards opened by a gesture or key. With the title bar on, both are greyed out.
 
 </details>
 

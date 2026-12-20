@@ -69,6 +69,13 @@ Bildwechsel nach Zeit, bei Tageszeit- und bei Wetterwechsel, beliebig kombinierb
 Tippen auf das Wetter oder den Medienblock öffnet den passenden Mehr-Infos-Dialog. Live-Aktivitäten und Badges können
 im Schoner erscheinen ([Mitteilungen](Notifications)).
 
+**Musik läuft** (Wiedergabe › Darstellung): Solange ein gewählter Player spielt, zeigt der Schoner ein großes Cover,
+Titel, Künstler, Fortschritt und Tasten zurück/Wiedergabe/weiter; Uhr und Wetter
+stehen oben. *Hintergrund*: *Cover-Farbe* (ruhiger Verlauf aus dem Cover) oder *Schoner-Foto* (Foto und Wetteranimation hinter Glas, *Glas abdunkeln* 0–90 %). *Ohne Cover: Schoner-Foto* zeigt bei *Cover-Farbe* Foto und Wetter hinter Glas, wenn die Wiedergabe kein Cover hat. *Position Uhr* und *Position Wetter*: je oben oder unten, links, Mitte oder rechts (gleiche Position = untereinander); auf Deutsch mit 24 h steht „Uhr“ hinter der Zeit. Auf Wunsch startet er von selbst, wenn die Wiedergabe beginnt (Display an und 10 s unberührt);
+ab Werk aus. Bei mehreren Playern legt *Auslösen durch* fest, welche die Ansicht zeigen (die übrigen bleiben klein im Schoner). Inhalt (Titel, Künstler, Album, App) und *Cover anzeigen* gelten auch hier. *Datum* aus blendet jedes Datum aus, auch in der Uhr.
+
+**Uhren** (Uhr › Inhalt › Art): Digital, Analog, Klappuhr, Wanduhr, Wortuhr (deutsches oder englisches Raster, Minuten als Punkte in den Ecken), M3-Uhr, Clock-Weather (Wettersymbol und Zustand neben der Uhrzeit, braucht eine Wetter-Entität), groß fett mit Farbverlauf aus dem Foto, minimal gestapelt. Unter Darstellung: Schrift (System, Leicht, Serifen, Monospace, Schmal, Gerundet) und Farbe (automatisch oder fest).
+
 </details>
 
 <details>
@@ -82,7 +89,7 @@ Neben der Wetter-Entität kannst du je Display Sensoren deiner eigenen Wettersta
 | Luftfeuchte | steht neben der Temperatur (nur mit Sensor) |
 | Regen | gleicht den Zustand ab: meldet trocken, der Dienst aber Regen → Wolken statt Regen (Gewitter bleibt Gewitter, Schneeregen wird Schnee); meldet Regen, der Dienst aber trocken → Regen. Gilt für Foto, bewegtes Wetter und Symbol |
 
-Zustand, Vorhersage und Wetterfotos kommen weiter von der Wetter-Entität. Ein Regensensor kann ein binärer Sensor sein (an = Regen) oder ein Sensor mit Regenrate, z. B. mm/h (über 0 = Regen); eine Tagessumme passt nicht. Solange ein Sensor nicht verfügbar ist, gilt der Wert der Wetter-Entität. Braucht App 3.3.5b7 oder neuer.
+Zustand, Vorhersage und Wetterfotos kommen weiter von der Wetter-Entität. Ein Regensensor kann ein binärer Sensor sein (an = Regen) oder ein Sensor mit Regenrate, z. B. mm/h (über 0 = Regen); eine Tagessumme passt nicht. Solange ein Sensor nicht verfügbar ist, gilt der Wert der Wetter-Entität. Braucht App 3.3.5 oder neuer.
 
 </details>
 
@@ -102,7 +109,7 @@ Die Wetterbilder folgen der **Tageszeit** nach Sonnenstand (Morgendämmerung, Ta
 Dämmerung und Nacht, Tagesfotos in der Dämmerung eingefärbt. HA-Panel-Fotos sind CC0 / gemeinfrei und kommen aus dem
 [App-Repository](https://github.com/chochb/HA-Panel/tree/main/weather)
 ([Bildnachweise](https://github.com/chochb/HA-Panel/blob/main/weather/CREDITS.md)). Pixabay-Fotos sucht und liefert
-Home Assistant (der Schlüssel verlässt HA nie); **Passt nicht** blendet das aktuelle Pixabay-Foto dauerhaft aus.
+Home Assistant (der Schlüssel verlässt HA nie); **Passt nicht** blendet das aktuelle Pixabay-Foto dauerhaft aus. **Jahreszeit und Region** (Standard an) hält Pixabay-Fotos passend zur aktuellen Jahreszeit und zur Klimazone des HA-Standorts: kein Schnee im Sommer, keine Palmen in Mitteleuropa; auf der Südhalbkugel sind die Jahreszeiten gespiegelt.
 
 **Tageszeit in 6 Stufen** nach Sonnenstand: Nacht (unter −6°), Morgendämmerung (−6…0°, steigend), Sonnenaufgang
 (0…8°), Tag, Sonnenuntergang (8…0°, sinkend), Abenddämmerung (0…−6°).

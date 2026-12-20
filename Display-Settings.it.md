@@ -45,7 +45,7 @@ Anche sul dispositivo: molte impostazioni all’inizio esistono solo qui, senza 
 
 Dashboard e pagina iniziale stabiliscono cosa mostra il display. Tema e modalità definiscono i colori, come in HA.
 
-Lo stile Standard disegna come Home Assistant. M3 disegna badge e finestre di dettaglio nello stile Material 3 delle M3 Cards; le M3 Cards devono essere installate in HACS. Se una scheda imposta qualcosa da sé (detail_mode), lo mantiene.
+**Pop-up** (Dashboard › Pop-up): come HA Panel mostra una scheda come pop-up (tocco nel salvaschermo, scheda di una notifica). Posizione centrata o foglio dal basso, larghezza e altezza in % (0 = automatico), angoli, sfocatura dello sfondo (Android 12+), oscuramento, opacità, colore dalla scheda (colore della scheda o dell’entità, luci nel loro colore), dal tema o fisso, chiusura toccando fuori e chiusura automatica dopo alcuni secondi senza tocco. Per scheda nel suo YAML: `hapanel_popup: {position: sheet, blur: 10, color: theme}`. Il dettaglio mostra sempre il contenuto di Home Assistant; i badge seguono il tema.
 
 <!-- /help:dashboard -->
 
@@ -54,7 +54,7 @@ Lo stile Standard disegna come Home Assistant. M3 disegna badge e finestre di de
 
 ## Gesti e tasti
 
-I gesti si fanno sullo schermo: tocco, pressione lunga, scorrimento, dal bordo, con 1–3 dita. I tasti sono quelli sulla cornice e l'ingresso interruttore (SW).
+I gesti si fanno sullo schermo: tocco, pressione lunga, scorrimento, dal bordo, con 1–3 dita. I tasti sono quelli sulla cornice e l'ingresso interruttore (SW). L'ingresso non commuta da solo alcun relè: assegnalo qui, ad es. *Commuta entità* con il relè 1. In HA compare anche come sensore *Ingresso 1* e come evento *Pressione ingresso 1*.
 
 Ogni assegnazione avvia un'azione: funzione dell'app, aprire vista o dashboard, aprire o commutare un'entità, script. «Solo evento a HA» segnala il gesto all'entità «Gesto», decide un'automazione. I tasti segnalano sempre il loro evento, anche se assegnati.
 
@@ -110,6 +110,15 @@ Le voci poco usate stanno in sottopagine con freccia indietro.
 Le schede possono muoversi come nel browser: `@keyframes` di card_mod con `animation` su `ha-card` (ombra, colore del bordo, sfondo, opacità, transform) e sulle icone (`ha-tile-icon`, `ha-state-icon`, `ha-icon`, `mushroom-shape-icon`), `spin`/`rotate` di button-card e immagini GIF/WebP animate. Vedi [Schede](Cards.it) › card_mod.
 
 L'interruttore **Animazioni** (Dashboard e aspetto › Visualizzazione, entità `switch.…_animazioni`, attivo di default) le disattiva per display. Si fermano anche durante lo screensaver, a schermo spento, con l'app in background o con la scala animazioni di Android a 0. Disattivato risparmia risorse sui display meno potenti.
+
+</details>
+
+<details>
+<summary>Pulsante indietro nelle sottoviste</summary>
+
+Senza intestazione, le sottoviste e le dashboard mostrate temporaneamente hanno un pulsante indietro rotondo in alto a sinistra. Se la tua dashboard ha i propri pulsanti indietro (ad es. Bubble Card, navigazione M3), disattiva **Pulsante indietro nelle sottoviste** (attivo di default) per display. Tornare indietro con gesto o tasto continua a funzionare. Con l'intestazione resta la sua freccia indietro.
+
+L’interruttore è il predefinito. **Sottoviste › Scegli …** elenca le sottoviste della dashboard del display (anche dashboard automatiche); spunta o togli la spunta per pagina, oppure *Tutte attivate/disattivate*. Si salvano solo le differenze; le nuove sottoviste seguono il predefinito, quelle rimosse spariscono. *Dashboard mostrate temporaneamente* vale per quelle aperte da gesto o tasto. Con la barra del titolo entrambi sono in grigio.
 
 </details>
 

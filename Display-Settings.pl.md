@@ -45,7 +45,7 @@ Także w urządzeniu: wiele ustawień istnieje najpierw tylko tutaj, bez encji. 
 
 Pulpit i strona startowa określają, co pokazuje wyświetlacz. Motyw i tryb ustalają kolory, jak w HA.
 
-Styl Standard rysuje jak Home Assistant. M3 rysuje plakietki i okna szczegółów w stylu Material 3 z M3 Cards; M3 Cards muszą być zainstalowane w HACS. Jeśli karta sama coś ustawia (detail_mode), zachowuje to.
+**Wyskakujące okna** (Dashboard › Pop-upy): jak HA Panel pokazuje kartę jako okno (stuknięcie w wygaszaczu, karta powiadomienia). Pozycja na środku lub arkusz od dołu, szerokość i wysokość w % (0 = automatycznie), narożniki, rozmycie tła (Android 12+), przyciemnienie, krycie, kolor z karty (kolor karty lub encji, światła w swoim kolorze), z motywu lub stały, zamykanie po stuknięciu obok i automatyczne zamykanie po kilku sekundach bez dotyku. Dla karty w jej YAML: `hapanel_popup: {position: sheet, blur: 10, color: theme}`. Szczegóły zawsze pokazują zawartość Home Assistant; plakietki podążają za motywem.
 
 <!-- /help:dashboard -->
 
@@ -54,7 +54,7 @@ Styl Standard rysuje jak Home Assistant. M3 rysuje plakietki i okna szczegółó
 
 ## Gesty i przyciski
 
-Gesty wykonujesz na ekranie: dotknięcie, długie naciśnięcie, przesunięcie, od krawędzi, 1–3 palcami. Przyciski to przyciski na ramce i wejście przełącznika (SW).
+Gesty wykonujesz na ekranie: dotknięcie, długie naciśnięcie, przesunięcie, od krawędzi, 1–3 palcami. Przyciski to przyciski na ramce i wejście przełącznika (SW). Wejście samo nie przełącza przekaźnika: przypisz je tutaj, np. *Przełącz encję* z przekaźnikiem 1. W HA pojawia się też jako czujnik *Wejście 1* i zdarzenie *Naciśnięcie wejścia 1*.
 
 Każde przypisanie uruchamia akcję: funkcja aplikacji, otwarcie widoku lub pulpitu, otwarcie lub przełączenie encji, skrypt. „Tylko zdarzenie do HA” zgłasza gest encji „Gest”, decyduje automatyzacja. Przyciski zawsze zgłaszają swoje zdarzenie, także przypisane.
 
@@ -110,6 +110,15 @@ Rzadko używane elementy są na podstronach ze strzałką wstecz.
 Karty mogą się poruszać jak w przeglądarce: `@keyframes` card_mod z `animation` na `ha-card` (cień, kolor ramki, tło, krycie, transform) i na ikonach (`ha-tile-icon`, `ha-state-icon`, `ha-icon`, `mushroom-shape-icon`), `spin`/`rotate` z button-card oraz animowane obrazy GIF/WebP. Zobacz [Karty](Cards.pl) › card_mod.
 
 Przełącznik **Animacje** (Dashboard i wygląd › Wyświetlanie, encja `switch.…_animacje`, domyślnie włączony) wyłącza je dla danego wyświetlacza. Zatrzymują się też podczas wygaszacza, przy wyłączonym ekranie, gdy aplikacja działa w tle lub skala animacji Androida wynosi 0. Wyłączenie oszczędza zasoby na słabszych wyświetlaczach.
+
+</details>
+
+<details>
+<summary>Przycisk wstecz w podwidokach</summary>
+
+Bez nagłówka podwidoki i tymczasowo pokazane dashboardy mają okrągły przycisk wstecz w lewym górnym rogu. Jeśli dashboard ma własne przyciski wstecz (np. Bubble Card, nawigacja M3), wyłącz **Przycisk wstecz w podwidokach** (domyślnie włączony) dla danego wyświetlacza. Powrót gestem lub klawiszem nadal działa. Z nagłówkiem zostaje jego strzałka wstecz.
+
+Przełącznik to ustawienie domyślne. **Podwidoki › Wybierz …** pokazuje podwidoki pulpitu wyświetlacza (także pulpitów automatycznych); zaznacz lub odznacz każdą stronę albo użyj *Wszystkie wł./wył.*. Zapisywane są tylko różnice; nowe podwidoki stosują ustawienie domyślne, usunięte znikają. *Tymczasowo pokazane pulpity* dotyczy pulpitów otwieranych gestem lub klawiszem. Przy włączonym pasku tytułu oba są wyszarzone.
 
 </details>
 

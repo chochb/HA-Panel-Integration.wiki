@@ -69,6 +69,11 @@ Change photos by time, on time-of-day and on weather change, in any combination.
 Tapping the weather or the media block opens the matching more-info dialog. Live activities and badges can show on the
 screensaver ([Notifications](Notifications)).
 
+**Now playing** (Media › Appearance): while a chosen media player plays, the screensaver shows a large cover, title, artist, progress and previous/play/next buttons; clock and weather sit at the
+top. *Background*: *Cover colour* (calm gradient from the cover) or *Screensaver photo* (photo and weather animation behind glass, *Darken glass* 0–90 %). With *Cover colour*, *Without cover: screensaver photo* shows the photo and weather behind glass when the playback has no cover. *Clock position* and *Weather position*: each top or bottom, left, centre or right (same position = stacked). Optionally it turns on by itself when playback starts (display on and untouched for 10 s); off by default. With several players, *Triggered by* picks which of them show it (the others stay small in the screensaver). Content (title, artist, album, app) and *Show cover* apply here too. *Date* off hides every date, also inside the clock.
+
+**Clock styles** (Clock › Content › Style): digital, analog, flip clock, wall clock, word clock (German or English grid, minutes as dots in the corners), M3 clock, Clock-Weather (weather symbol and condition next to the time, needs a weather entity), big bold with a colour gradient taken from the photo, minimal stacked. Under Appearance: font (system, light, serif, monospace, condensed, rounded) and colour (automatic or fixed).
+
 </details>
 
 <details>
@@ -82,7 +87,7 @@ Next to the weather entity you can pick sensors of your own weather station, per
 | Humidity | shown next to the temperature (only with a sensor) |
 | Rain | corrects the condition: reports dry while the service says rain → clouds instead of rain (thunderstorm stays a thunderstorm, sleet becomes snow); reports rain while the service says dry → rain. Applies to the photo, the moving weather and the icon |
 
-The condition, the forecast and the weather photos still come from the weather entity. A rain sensor can be a binary sensor (on = rain) or a sensor with a rain rate such as mm/h (above 0 = rain); a daily rain total is not suitable. While a sensor is unavailable, the weather entity's value applies. Needs app 3.3.5b7 or later.
+The condition, the forecast and the weather photos still come from the weather entity. A rain sensor can be a binary sensor (on = rain) or a sensor with a rain rate such as mm/h (above 0 = rain); a daily rain total is not suitable. While a sensor is unavailable, the weather entity's value applies. Needs app 3.3.5 or later.
 
 </details>
 
@@ -102,7 +107,7 @@ The weather images follow the **time of day** by sun elevation (dawn, day, dusk,
 night, day photos tinted at twilight. HA-Panel photos are CC0 / public domain and are loaded from the
 [app repository](https://github.com/chochb/HA-Panel/tree/main/weather)
 ([credits](https://github.com/chochb/HA-Panel/blob/main/weather/CREDITS.md)). Pixabay photos are searched and served
-by Home Assistant (the key never leaves HA); **Doesn't fit** hides the current Pixabay photo for good.
+by Home Assistant (the key never leaves HA); **Doesn't fit** hides the current Pixabay photo for good. **Season and region** (on by default) keeps Pixabay photos in step with the current season and the climate zone of your HA location: no snow in summer, no palm trees in Central Europe; seasons are mirrored in the southern hemisphere.
 
 **Time of day in 6 steps** by sun elevation: night (below −6°), dawn twilight (−6…0°,
 rising), sunrise (0…8°), day, sunset (8…0°, setting), dusk twilight (0…−6°).

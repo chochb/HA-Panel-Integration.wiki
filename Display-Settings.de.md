@@ -45,7 +45,7 @@ Auch im Gerät: Viele Einstellungen gibt es zunächst nur hier, ohne Entität. E
 
 Dashboard und Startseite legen fest, was das Display zeigt. Theme und Modus bestimmen die Farben, wie in HA.
 
-Kartenstil Standard zeichnet wie Home Assistant. M3 zeichnet Badges und Mehr-Infos-Fenster im Material-3-Stil der M3 Cards; dafür müssen die M3 Cards in HACS installiert sein. Stellt eine Karte selbst etwas ein (detail_mode), behält sie das.
+**Pop-ups** (Dashboard › Pop-ups): wie HA Panel eine Karte als Pop-up zeigt (Tippen im Schoner, Karte einer Mitteilung). Position mittig oder als Blatt von unten, Breite und Höhe in % (0 = automatisch), Ecken, Hintergrund-Unschärfe (ab Android 12), Abdunkeln, Deckkraft, Farbe von der Karte (Kartenfarbe oder Farbe der Entität, Lichter in ihrer Lichtfarbe), vom Theme oder fest, Schließen bei Tipp daneben und automatisch schließen nach einigen Sekunden ohne Berührung. Je Karte im YAML: `hapanel_popup: {position: sheet, blur: 10, color: theme}`. Mehr-Infos zeigen immer den Inhalt von Home Assistant; Badges folgen dem Theme.
 
 <!-- /help:dashboard -->
 
@@ -54,7 +54,7 @@ Kartenstil Standard zeichnet wie Home Assistant. M3 zeichnet Badges und Mehr-Inf
 
 ## Gesten und Tasten
 
-Gesten führst du auf dem Bildschirm aus: Tippen, lang drücken, Wischen, vom Rand, mit 1 bis 3 Fingern. Tasten sind die Tasten am Rahmen und der Schalteingang (SW).
+Gesten führst du auf dem Bildschirm aus: Tippen, lang drücken, Wischen, vom Rand, mit 1 bis 3 Fingern. Tasten sind die Tasten am Rahmen und der Schalteingang (SW). Der Eingang schaltet kein Relais von selbst: belege ihn hier, z. B. *Entität umschalten* mit Relais 1. In HA gibt es ihn außerdem als Sensor *Eingang 1* und als Ereignis *Eingang 1 Druck*.
 
 Jede Belegung startet eine Aktion: App-Funktion, Ansicht oder Dashboard öffnen, Entität öffnen oder umschalten, Skript. „Nur Ereignis an HA“ meldet die Geste an die Entität „Geste“, eine Automation entscheidet. Tasten melden ihr Ereignis immer, auch wenn sie belegt sind.
 
@@ -110,6 +110,15 @@ Selten genutzte Punkte liegen auf Unterseiten mit Zurück-Pfeil.
 Karten können sich wie im Browser bewegen: card_mod-`@keyframes` mit `animation` an `ha-card` (Schatten, Rahmenfarbe, Hintergrund, Deckkraft, transform) und an Symbolen (`ha-tile-icon`, `ha-state-icon`, `ha-icon`, `mushroom-shape-icon`), button-card `spin`/`rotate` sowie animierte GIF-/WebP-Bilder. Siehe [Karten](Cards.de) › card_mod.
 
 Der Schalter **Animationen** (Dashboard und Aussehen › Anzeige, Entität `switch.…_animationen`, Standard an) schaltet sie je Display ab. Sie ruhen außerdem, solange der Bildschirmschoner läuft, der Bildschirm aus ist, die App im Hintergrund ist oder Android die Animationsskala auf 0 setzt (Entwickleroptionen/Bedienungshilfen). Aus spart Leistung auf schwachen Displays.
+
+</details>
+
+<details>
+<summary>Zurück-Knopf auf Unterseiten</summary>
+
+Ohne Kopfzeile bekommen Unterseiten und vorübergehend gezeigte Dashboards oben links einen runden Zurück-Knopf. Hat dein Dashboard eigene Zurück-Knöpfe (z. B. Bubble Card, M3-Navigation), schalte **Zurück-Knopf auf Unterseiten** (Dashboard und Aussehen › Anzeige, Entität `switch.…_zuruck_knopf_auf_unterseiten`, Standard an) je Display ab. Zurück per Geste oder Taste geht weiter. Mit Kopfzeile bleibt deren Zurück-Pfeil.
+
+Der Schalter ist die Vorgabe. **Unterseiten › Auswählen …** listet die Unterseiten des Dashboards des Displays (auch automatische Dashboards); je Seite Haken setzen oder entfernen, oder *Alle ein/aus*. Gespeichert werden nur Abweichungen; neue Unterseiten folgen der Vorgabe, entfernte fallen weg. *Vorübergehend gezeigte Dashboards* gilt für Dashboards, die eine Geste oder Taste öffnet. Mit Kopfzeile ist beides ausgegraut.
 
 </details>
 
