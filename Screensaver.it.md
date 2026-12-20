@@ -51,7 +51,7 @@ Schermo › Tempi controlla quando parte lo screensaver e quando si spegne lo sc
 
 Le foto arrivano da una fonte: foto meteo libere (HA Panel o Pixabay), cartelle proprie dai media di HA o entità immagine e fotocamera.
 
-Il meteo animato (fonte Meteo) compone l'immagine in quattro livelli: la foto sullo sfondo, davanti il meteo in profondità, poi un vetro trasparente con gocce, scie o polvere, in primo piano orologio e informazioni. La foto è tinta in base al meteo. Provare: Foto › Provare › Prova meteo.
+Il meteo animato (fonte Meteo) compone l'immagine in quattro livelli: la foto sullo sfondo, davanti il meteo in profondità, poi un vetro trasparente con gocce, scie o polvere, in primo piano orologio e informazioni. La foto è tinta in base al meteo. Anteprima: Foto › Anteprima › Vedi foto.
 
 Cambio foto a tempo, al cambio di momento della giornata e di meteo, combinabili. Il momento segue il sole in 6 fasi. Assegna le tue foto per sottocartella o nome file: morgendaemmerung, sonnenaufgang (o morgen), tag, sonnenuntergang (o abend), abenddaemmerung, nacht. Se manca una fase, si usa quella più generale, poi foto senza tale parola.
 
@@ -71,7 +71,7 @@ comparire nel salvaschermo ([Notifiche](Notifications)).
 
 **In riproduzione** (Multimedia › Aspetto): mentre un lettore scelto suona, il salvaschermo mostra una copertina grande,
 titolo, artista, avanzamento e pulsanti precedente/play/successivo; orologio e meteo
-in alto. *Sfondo*: *Colore della copertina* (sfumatura tranquilla) o *Foto del salvaschermo* (foto e animazione meteo dietro un vetro, *Scurisci vetro* 0–90 %). Con *Colore della copertina*, *Senza copertina: foto del salvaschermo* mostra foto e meteo dietro il vetro se la riproduzione non ha copertina. *Posizione orologio* e *Posizione meteo*: in alto o in basso, a sinistra, al centro o a destra (stessa posizione = uno sotto l'altro). Su richiesta si attiva da solo all’avvio della riproduzione (display acceso e non toccato da
+in alto. *Sfondo*: *Colore della copertina* (sfumatura tranquilla) o *Foto del salvaschermo* (foto e animazione meteo dietro un vetro, *Scurisci vetro* 0–90 %). *Sfumatura della copertina* (con *Foto del salvaschermo*) sovrappone anche la sfumatura della copertina alla foto, 0–100 % (0 = disattivata). Toccare la copertina o titolo/artista/album apre il lettore come *Tocco sulla riproduzione*; toccare altrove chiude il salvaschermo; una nuova copertina e la sfumatura passano in dissolvenza. *Solo con app*: «In riproduzione» solo se sul lettore è in esecuzione una delle app scelte (ad es. Apple TV: Musica, Spotify). Con *Colore della copertina*, *Senza copertina: foto del salvaschermo* mostra foto e meteo dietro il vetro se la riproduzione non ha copertina. *Posizione orologio* e *Posizione meteo*: in alto o in basso, a sinistra, al centro o a destra (stessa posizione = uno sotto l'altro). Su richiesta si attiva da solo all’avvio della riproduzione (display acceso e non toccato da
 10 s); spento di fabbrica. Con più lettori, *Attivato da* sceglie quali la mostrano (gli altri restano piccoli). Contenuto (titolo, artista, album, app) e *Mostra copertina* valgono anche qui. *Data* spenta nasconde ogni data, anche nell’orologio.
 
 **Stili di orologio** (Orologio › Contenuto › Tipo): digitale, analogico, orologio a palette, orologio da parete, orologio a parole (griglia tedesca o inglese, minuti come punti negli angoli), orologio M3, Clock-Weather (simbolo e stato del meteo accanto all’ora, richiede un’entità meteo), grande in grassetto con sfumatura dalla foto, minimale impilato. In Aspetto: carattere e colore (automatico o fisso).
@@ -148,10 +148,7 @@ Con la fonte *Meteo* e **Meteo animato** attivo, il salvaschermo compone l'immag
 | **Ventoso** | raffiche che crescono e calano, brandelli di nuvole, polvere su tre profondità | ![Ventoso: animazione](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/weather/windy.webp) |
 | **Notte serena** | stelle che brillano solo nelle zone scure della foto, stelle cadenti | ![Notte serena: animazione](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/weather/clear-night.webp) |
 
-Registrato nell'emulatore (profilo Shelly Wall Display XL) con le foto HA-Panel. I dispositivi Android 8 (X2) disegnano
-metà delle particelle a 20 fps. **Provare › Prova meteo** mostra qualsiasi meteo per 2 minuti mentre il
-salvaschermo è attivo, **Prova momento della giornata** qualsiasi momento. Le foto del repository che mostrano già gocce su un
-vetro vengono saltate mentre l'animazione è attiva.
+Registrato nell'emulatore (profilo Shelly Wall Display XL) con le foto HA-Panel. I dispositivi Android 8 (X2) disegnano metà delle particelle a 20 fps. **Salvaschermo › Anteprima › Vedi salvaschermo** (dall’app 3.3.8) fa costruire al display il salvaschermo in modo invisibile con le sue impostazioni e inviare un’immagine; contenuto, fonte foto, meteo e ora del giorno si possono cambiare solo per l’anteprima, non viene salvato nulla. Se il salvaschermo è attivo, resta invariato; l’anteprima viene costruita invisibile accanto, quindi le scelte valgono anche allora (dall’app 3.3.8). **Foto › Anteprima** mostra, per display e con le sue impostazioni, le foto tra cui sceglie il salvaschermo, ognuna con i suoi tag colorati per motivo (meteo, momento, stagione, regione, soggetto), più l'animazione del meteo scelto; le foto Pixabay non adatte si possono scartare subito. Il display non deve essere attivo. **Provare › Prova momento della giornata** mostra qualsiasi momento per 2 minuti mentre il salvaschermo è attivo. Le foto del repository che mostrano già gocce su un vetro vengono saltate mentre l'animazione è attiva.
 
 </details>
 

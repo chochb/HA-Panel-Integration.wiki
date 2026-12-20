@@ -51,7 +51,7 @@ Pantalla › Tiempos controla cuándo se inicia el salvapantallas y cuándo se a
 
 Las fotos vienen de una fuente: fotos del tiempo libres (HA Panel o Pixabay), tus carpetas de medios de HA o entidades de imagen y cámara.
 
-El tiempo animado (fuente Tiempo) compone la imagen en cuatro capas: la foto al fondo, delante el tiempo en profundidad, luego un cristal transparente con gotas, regueros o polvo, y delante el reloj y la información. La foto se tiñe según el tiempo. Probar: Fotos › Probar › Probar el tiempo.
+El tiempo animado (fuente Tiempo) compone la imagen en cuatro capas: la foto al fondo, delante el tiempo en profundidad, luego un cristal transparente con gotas, regueros o polvo, y delante el reloj y la información. La foto se tiñe según el tiempo. Vista previa: Fotos › Vista previa › Ver fotos.
 
 Cambio de foto por tiempo, al cambiar la hora del día y el tiempo, combinables. La hora del día sigue al sol en 6 etapas. Asigna tus fotos por subcarpeta o nombre de archivo: morgendaemmerung, sonnenaufgang (o morgen), tag, sonnenuntergang (o abend), abenddaemmerung, nacht. Si falta una etapa, se usa la más general, luego fotos sin esa palabra.
 
@@ -71,7 +71,7 @@ insignias pueden aparecer en el salvapantallas ([Notificaciones](Notifications))
 
 **Reproduciendo** (Multimedia › Apariencia): mientras suena un reproductor elegido, el salvapantallas muestra una
 carátula grande, título, artista, progreso y botones anterior/reproducir/siguiente;
-reloj y tiempo arriba. *Fondo*: *Color de la portada* (degradado suave) o *Foto del salvapantallas* (foto y animación del tiempo tras un cristal, *Oscurecer cristal* 0–90 %). Con *Color de la portada*, *Sin portada: foto del salvapantallas* muestra la foto y el tiempo tras el cristal si la reproducción no tiene portada. *Posición del reloj* y *Posición del tiempo*: arriba o abajo, a la izquierda, en el centro o a la derecha (misma posición = uno debajo del otro). Opcionalmente se activa solo al empezar la reproducción (pantalla encendida y sin
+reloj y tiempo arriba. *Fondo*: *Color de la portada* (degradado suave) o *Foto del salvapantallas* (foto y animación del tiempo tras un cristal, *Oscurecer cristal* 0–90 %). *Degradado de la portada* (con *Foto del salvapantallas*) pone además el degradado de la portada sobre la foto, 0–100 % (0 = desactivado). Tocar la portada o el título/artista/álbum abre el reproductor como *Tocar reproducción*; tocar fuera cierra el salvapantallas; una portada nueva y el degradado se funden suavemente. *Solo con apps*: «Reproduciendo» solo mientras en el reproductor se ejecuta una de las apps elegidas (p. ej. Apple TV: Música, Spotify). Con *Color de la portada*, *Sin portada: foto del salvapantallas* muestra la foto y el tiempo tras el cristal si la reproducción no tiene portada. *Posición del reloj* y *Posición del tiempo*: arriba o abajo, a la izquierda, en el centro o a la derecha (misma posición = uno debajo del otro). Opcionalmente se activa solo al empezar la reproducción (pantalla encendida y sin
 tocar 10 s); desactivado de fábrica. Con varios reproductores, *Activado por* elige cuáles lo muestran (los demás siguen en pequeño). El contenido (título, artista, álbum, app) y *Mostrar carátula* también se aplican aquí. *Fecha* desactivada oculta cualquier fecha, también en el reloj.
 
 **Estilos de reloj** (Reloj › Contenido › Tipo): digital, analógico, reloj de paletas, reloj de pared, reloj de palabras (rejilla alemana o inglesa, minutos como puntos en las esquinas), reloj M3, Clock-Weather (símbolo y estado del tiempo junto a la hora, requiere una entidad de tiempo), grande en negrita con degradado de la foto, mínimo apilado. En Apariencia: fuente y color (automático o fijo).
@@ -148,10 +148,7 @@ Con la fuente *Tiempo* y **Tiempo animado** activado, el salvapantallas construy
 | **Ventoso** | ráfagas que crecen y amainan, jirones de nubes, polvo en tres profundidades | ![Ventoso: animación](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/weather/windy.webp) |
 | **Noche despejada** | estrellas que titilan solo en zonas oscuras de la foto, estrellas fugaces | ![Noche despejada: animación](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/weather/clear-night.webp) |
 
-Grabado en el emulador (perfil Shelly Wall Display XL) con las fotos de HA-Panel. Los dispositivos Android 8 (X2) dibujan
-la mitad de partículas a 20 fps. **Probar › Probar el tiempo** muestra cualquier tiempo durante 2 minutos mientras el
-salvapantallas está activo, **Probar hora del día** cualquier hora. Las fotos del repositorio que ya muestran gotas en un
-cristal se omiten mientras la animación está activa.
+Grabado en el emulador (perfil Shelly Wall Display XL) con las fotos de HA-Panel. Los dispositivos Android 8 (X2) dibujan la mitad de partículas a 20 fps. **Salvapantallas › Vista previa › Ver salvapantallas** (desde la app 3.3.8) hace que la pantalla construya el salvapantallas de forma invisible con sus propios ajustes y envíe una imagen; contenido, fuente de fotos, tiempo y hora del día se pueden cambiar solo para la vista previa, no se guarda nada. Si el salvapantallas está activo, no cambia; la vista previa se crea invisible a su lado, así que la selección también se aplica (desde la app 3.3.8). **Fotos › Vista previa** muestra, por pantalla y con sus ajustes, las fotos entre las que elige el salvapantallas, cada una con sus etiquetas coloreadas según el motivo (tiempo, hora del día, estación, región, tema), y la animación del tiempo elegido; las fotos de Pixabay que no encajan se pueden descartar ahí mismo. La pantalla no tiene que estar activa. **Probar › Probar hora del día** muestra cualquier hora durante 2 minutos mientras el salvapantallas está activo. Las fotos del repositorio que ya muestran gotas en un cristal se omiten mientras la animación está activa.
 
 </details>
 

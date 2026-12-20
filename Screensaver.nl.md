@@ -51,7 +51,7 @@ Scherm › Timing bepaalt wanneer de schermbeveiliging start en wanneer het sche
 
 Foto's komen uit één bron: vrije weerfoto's (HA Panel of Pixabay), eigen mappen uit de media van HA of afbeeldings- en camera-entiteiten.
 
-Bewegend weer (bron Weer) bouwt het beeld in vier lagen: achteraan de foto, daarvoor het weer in de diepte, dan een heldere glasplaat met druppels, strepen of stof, vooraan klok en info. De foto krijgt een tint passend bij het weer. Uitproberen: Foto's › Uitproberen › Weer testen.
+Bewegend weer (bron Weer) bouwt het beeld in vier lagen: achteraan de foto, daarvoor het weer in de diepte, dan een heldere glasplaat met druppels, strepen of stof, vooraan klok en info. De foto krijgt een tint passend bij het weer. Voorbeeld: Foto's › Voorbeeld › Foto’s bekijken.
 
 Fotowissel na tijd, bij wisseling van dagdeel en van weer, vrij te combineren. Het dagdeel volgt de zon in 6 stappen. Eigen foto's wijs je toe via submap of bestandsnaam: morgendaemmerung, sonnenaufgang (of morgen), tag, sonnenuntergang (of abend), abenddaemmerung, nacht. Ontbreekt een stap, dan komt de grovere, daarna foto's zonder zo'n woord.
 
@@ -71,7 +71,7 @@ schermbeveiliging verschijnen ([Meldingen](Notifications)).
 
 **Nu speelt** (Media › Weergave): zolang een gekozen speler speelt, toont de schermbeveiliging een grote hoes,
 titel, artiest, voortgang en knoppen vorige/afspelen/volgende; klok en weer staan
-bovenaan. *Achtergrond*: *Hoeskleur* (rustig verloop) of *Schermbeveiligingsfoto* (foto en weeranimatie achter glas, *Glas verdonkeren* 0–90 %). Met *Hoeskleur* toont *Zonder hoes: schermbeveiligingsfoto* foto en weer achter glas als het afspelen geen hoes heeft. *Positie klok* en *Positie weer*: boven of onder, links, midden of rechts (zelfde positie = onder elkaar). Optioneel start hij vanzelf zodra het afspelen begint (scherm aan en 10 s niet aangeraakt); standaard uit. Met meerdere spelers kiest *Geactiveerd door* welke het tonen (de andere blijven klein). Inhoud (titel, artiest, album, app) en *Albumhoes tonen* gelden hier ook. *Datum* uit verbergt elke datum, ook in de klok.
+bovenaan. *Achtergrond*: *Hoeskleur* (rustig verloop) of *Schermbeveiligingsfoto* (foto en weeranimatie achter glas, *Glas verdonkeren* 0–90 %). *Hoesverloop* (bij *Schermbeveiligingsfoto*) legt daarnaast het kleurverloop uit de hoes over de foto, 0–100 % (0 = uit). Tikken op de hoes of titel/artiest/album opent de speler zoals *Tikken op media*; ernaast tikken beëindigt de schermbeveiliging; een nieuwe hoes en het verloop vloeien zacht over. *Alleen bij apps*: „Nu aan het afspelen” alleen als een van de gekozen apps op de speler draait (bijv. Apple TV: Muziek, Spotify). Met *Hoeskleur* toont *Zonder hoes: schermbeveiligingsfoto* foto en weer achter glas als het afspelen geen hoes heeft. *Positie klok* en *Positie weer*: boven of onder, links, midden of rechts (zelfde positie = onder elkaar). Optioneel start hij vanzelf zodra het afspelen begint (scherm aan en 10 s niet aangeraakt); standaard uit. Met meerdere spelers kiest *Geactiveerd door* welke het tonen (de andere blijven klein). Inhoud (titel, artiest, album, app) en *Albumhoes tonen* gelden hier ook. *Datum* uit verbergt elke datum, ook in de klok.
 
 **Klokstijlen** (Klok › Inhoud › Soort): digitaal, analoog, flipklok, wandklok, woordklok (Duits of Engels raster, minuten als stippen in de hoeken), M3-klok, Clock-Weather (weersymbool en toestand naast de tijd, vereist een weerentiteit), groot vet met kleurverloop uit de foto, minimaal gestapeld. Onder Weergave: lettertype en kleur (automatisch of vast).
 
@@ -146,10 +146,7 @@ Met bron *Weer* en **Bewegend weer** aan bouwt de schermbeveiliging het beeld in
 | **Winderig** | aanzwellende en afnemende windstoten, wolkenflarden, stof in drie dieptes | ![Winderig: animatie](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/weather/windy.webp) |
 | **Heldere nacht** | twinkelende sterren alleen in donkere delen van de foto, vallende sterren | ![Heldere nacht: animatie](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/weather/clear-night.webp) |
 
-Opgenomen in de emulator (profiel Shelly Wall Display XL) met de HA-Panel-foto’s. Android 8-apparaten (X2) tekenen de
-helft van de deeltjes met 20 fps. **Uitproberen › Weer testen** toont 2 minuten lang elk weer terwijl de
-schermbeveiliging loopt, **Tijdstip testen** elk tijdstip. Repositoryfoto’s die al druppels op glas tonen, worden tijdens
-de animatie overgeslagen.
+Opgenomen in de emulator (profiel Shelly Wall Display XL) met de HA-Panel-foto’s. Android 8-apparaten (X2) tekenen de helft van de deeltjes met 20 fps. **Schermbeveiliging › Voorbeeld › Schermbeveiliging bekijken** (vanaf app 3.3.8) laat het display de schermbeveiliging onzichtbaar opbouwen met zijn eigen instellingen en een beeld sturen; inhoud, fotobron, weer en tijd van de dag kun je alleen voor het voorbeeld wisselen, er wordt niets opgeslagen. Draait de schermbeveiliging al, dan blijft die ongewijzigd; het voorbeeld wordt er onzichtbaar naast gebouwd, dus de keuze werkt dan ook (vanaf app 3.3.8). **Foto’s › Voorbeeld** toont per display en met zijn instellingen de foto’s waaruit de schermbeveiliging kiest, elk met trefwoorden gekleurd naar reden (weer, dagdeel, seizoen, regio, onderwerp), plus de animatie van het gekozen weer; ongeschikte Pixabay-foto’s kun je er meteen uitfilteren. Het display hoeft niet te draaien. **Uitproberen › Tijdstip testen** toont 2 minuten lang elk tijdstip terwijl de schermbeveiliging loopt. Repositoryfoto’s die al druppels op glas tonen, worden tijdens de animatie overgeslagen.
 
 </details>
 

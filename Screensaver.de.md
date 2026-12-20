@@ -51,7 +51,7 @@ Wann er kommt und wann der Bildschirm danach ausgeht, steht unter Bildschirm ›
 
 Fotos kommen aus einer Quelle: freie Wetterfotos (HA Panel oder Pixabay), eigene Ordner aus den Medien von HA oder Bild- und Kamera-Entitäten.
 
-Bewegtes Wetter (Quelle Wetter) baut das Bild in vier Ebenen: hinten das Foto, davor das Wetter in der Tiefe, dann eine klare Glasscheibe mit Tropfen, Schlieren oder Staub, ganz vorn Uhr und Infos. Das Foto wird passend zum Wetter getönt. Ausprobieren: Fotos › Ausprobieren › Wetter testen.
+Bewegtes Wetter (Quelle Wetter) baut das Bild in vier Ebenen: hinten das Foto, davor das Wetter in der Tiefe, dann eine klare Glasscheibe mit Tropfen, Schlieren oder Staub, ganz vorn Uhr und Infos. Das Foto wird passend zum Wetter getönt. Vorschau: Fotos › Vorschau › Fotos ansehen.
 
 Bildwechsel nach Zeit, bei Tageszeit- und bei Wetterwechsel, beliebig kombinierbar. Die Tageszeit folgt dem Sonnenstand in 6 Stufen. Eigene Fotos ordnest du per Unterordner oder Dateiname zu: morgendaemmerung, sonnenaufgang (oder morgen), tag, sonnenuntergang (oder abend), abenddaemmerung, nacht. Fehlt eine Stufe, kommt die nächstgröbere, dann Fotos ohne solches Wort.
 
@@ -69,9 +69,9 @@ Bildwechsel nach Zeit, bei Tageszeit- und bei Wetterwechsel, beliebig kombinierb
 Tippen auf das Wetter oder den Medienblock öffnet den passenden Mehr-Infos-Dialog. Live-Aktivitäten und Badges können
 im Schoner erscheinen ([Mitteilungen](Notifications)).
 
-**Musik läuft** (Wiedergabe › Darstellung): Solange ein gewählter Player spielt, zeigt der Schoner ein großes Cover,
+**Wiedergabe läuft** (Wiedergabe › Darstellung): Solange ein gewählter Player spielt, zeigt der Schoner ein großes Cover,
 Titel, Künstler, Fortschritt und Tasten zurück/Wiedergabe/weiter; Uhr und Wetter
-stehen oben. *Hintergrund*: *Cover-Farbe* (ruhiger Verlauf aus dem Cover) oder *Schoner-Foto* (Foto und Wetteranimation hinter Glas, *Glas abdunkeln* 0–90 %). *Ohne Cover: Schoner-Foto* zeigt bei *Cover-Farbe* Foto und Wetter hinter Glas, wenn die Wiedergabe kein Cover hat. *Position Uhr* und *Position Wetter*: je oben oder unten, links, Mitte oder rechts (gleiche Position = untereinander); auf Deutsch mit 24 h steht „Uhr“ hinter der Zeit. Auf Wunsch startet er von selbst, wenn die Wiedergabe beginnt (Display an und 10 s unberührt);
+stehen oben. *Hintergrund*: *Cover-Farbe* (ruhiger Verlauf aus dem Cover) oder *Schoner-Foto* (Foto und Wetteranimation hinter Glas, *Glas abdunkeln* 0–90 %). *Cover-Verlauf* (bei *Schoner-Foto*) legt zusätzlich den Farbverlauf aus dem Cover über das Foto, 0–100 % (0 = aus). Tippen auf Cover oder Titel/Künstler/Album öffnet den Player wie *Tippen auf Wiedergabe*, Tippen daneben beendet den Schoner; ein neues Cover und der Verlauf blenden weich über. *Nur bei Apps*: „Wiedergabe läuft“ nur, wenn auf dem Player eine der gewählten Apps läuft (z. B. Apple TV: Musik, Spotify; Auswahl aus den Apps/Quellen des Players). *Ohne Cover: Schoner-Foto* zeigt bei *Cover-Farbe* Foto und Wetter hinter Glas, wenn die Wiedergabe kein Cover hat. *Position Uhr* und *Position Wetter*: je oben oder unten, links, Mitte oder rechts (gleiche Position = untereinander); auf Deutsch mit 24 h steht „Uhr“ hinter der Zeit. Auf Wunsch startet er von selbst, wenn die Wiedergabe beginnt (Display an und 10 s unberührt);
 ab Werk aus. Bei mehreren Playern legt *Auslösen durch* fest, welche die Ansicht zeigen (die übrigen bleiben klein im Schoner). Inhalt (Titel, Künstler, Album, App) und *Cover anzeigen* gelten auch hier. *Datum* aus blendet jedes Datum aus, auch in der Uhr.
 
 **Uhren** (Uhr › Inhalt › Art): Digital, Analog, Klappuhr, Wanduhr, Wortuhr (deutsches oder englisches Raster, Minuten als Punkte in den Ecken), M3-Uhr, Clock-Weather (Wettersymbol und Zustand neben der Uhrzeit, braucht eine Wetter-Entität), groß fett mit Farbverlauf aus dem Foto, minimal gestapelt. Unter Darstellung: Schrift (System, Leicht, Serifen, Monospace, Schmal, Gerundet) und Farbe (automatisch oder fest).
@@ -148,10 +148,7 @@ Mit Quelle *Wetter* und **Bewegtes Wetter** an baut der Schoner das Bild in vier
 | **Windig** | anschwellende und abflauende Böen, Wolkenfetzen, Staub in drei Tiefen | ![Windig: Schoner-Animation](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/weather/windy.webp) |
 | **Klare Nacht** | funkelnde Sterne nur in dunklen Teilen des Fotos, Sternschnuppen | ![Klare Nacht: Schoner-Animation](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/weather/clear-night.webp) |
 
-Aufgenommen im Emulator (Profil Shelly Wall Display XL) mit den HA-Panel-Fotos. Android-8-Geräte (X2) zeichnen halb so
-viele Partikel mit 20 fps. **Ausprobieren › Wetter testen** zeigt 2 Minuten lang ein beliebiges Wetter, während der Schoner
-läuft, **Tageszeit testen** eine beliebige Tageszeit. Repository-Fotos, die schon Tropfen auf Glas zeigen, werden bei
-laufender Animation übersprungen.
+Aufgenommen im Emulator (Profil Shelly Wall Display XL) mit den HA-Panel-Fotos. Android-8-Geräte (X2) zeichnen halb so viele Partikel mit 20 fps. **Bildschirmschoner › Vorschau › Schoner ansehen** (ab App 3.3.8) lässt das Display den Schoner unsichtbar mit seinen eigenen Einstellungen aufbauen und ein Bild schicken; Inhalt, Fotoquelle, Wetter und Tageszeit lassen sich nur für die Vorschau wechseln, gespeichert wird nichts. Läuft der Schoner gerade, bleibt er unverändert; die Vorschau wird daneben unsichtbar gebaut, die Auswahl wirkt also auch dann (ab App 3.3.8). **Fotos › Vorschau** zeigt je Display und mit dessen Einstellungen die Fotos, aus denen der Schoner wählt, jedes mit seinen Schlagworten farbig nach Grund (Wetter, Tageszeit, Jahreszeit, Region, Motiv), dazu die Animation zum gewählten Wetter; unpassende Pixabay-Fotos lassen sich direkt aussortieren. Das Display muss dafür nicht laufen. **Ausprobieren › Tageszeit testen** zeigt 2 Minuten lang eine beliebige Tageszeit, während der Schoner läuft. Repository-Fotos, die schon Tropfen auf Glas zeigen, werden bei laufender Animation übersprungen.
 
 </details>
 

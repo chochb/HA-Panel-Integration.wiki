@@ -51,7 +51,7 @@ Screen › Timing controls when the screensaver starts and when the screen turns
 
 Photos come from one source: free weather photos (HA Panel or Pixabay), your own folders from HA media, or image and camera entities.
 
-Moving weather (source Weather) builds the picture in four layers: the photo at the back, the weather in depth in front of it, then a clear pane of glass with drops, streaks or dust, and the clock and infos in front. The photo is tinted to match the weather. Try it: Photos › Try it › Test weather.
+Moving weather (source Weather) builds the picture in four layers: the photo at the back, the weather in depth in front of it, then a clear pane of glass with drops, streaks or dust, and the clock and infos in front. The photo is tinted to match the weather. Preview: Photos › Preview › View photos.
 
 Change photos by time, on time-of-day and on weather change, in any combination. Time of day follows the sun in 6 stages. Assign your own photos by subfolder or file name: morgendaemmerung, sonnenaufgang (or morgen), tag, sonnenuntergang (or abend), abenddaemmerung, nacht. If a stage is missing, the next coarser one is used, then photos without such a word.
 
@@ -70,7 +70,7 @@ Tapping the weather or the media block opens the matching more-info dialog. Live
 screensaver ([Notifications](Notifications)).
 
 **Now playing** (Media › Appearance): while a chosen media player plays, the screensaver shows a large cover, title, artist, progress and previous/play/next buttons; clock and weather sit at the
-top. *Background*: *Cover colour* (calm gradient from the cover) or *Screensaver photo* (photo and weather animation behind glass, *Darken glass* 0–90 %). With *Cover colour*, *Without cover: screensaver photo* shows the photo and weather behind glass when the playback has no cover. *Clock position* and *Weather position*: each top or bottom, left, centre or right (same position = stacked). Optionally it turns on by itself when playback starts (display on and untouched for 10 s); off by default. With several players, *Triggered by* picks which of them show it (the others stay small in the screensaver). Content (title, artist, album, app) and *Show cover* apply here too. *Date* off hides every date, also inside the clock.
+top. *Background*: *Cover colour* (calm gradient from the cover) or *Screensaver photo* (photo and weather animation behind glass, *Darken glass* 0–90 %). *Cover gradient* (with *Screensaver photo*) also lays the colour gradient from the cover over the photo, 0–100 % (0 = off). Tapping the cover or title/artist/album opens the player like *Tap on media*; tapping elsewhere ends the screensaver; a new cover and the gradient fade over smoothly. *Only for apps*: “Now playing” only while one of the chosen apps runs on the player (e.g. Apple TV: Music, Spotify; picked from the player's apps/sources). With *Cover colour*, *Without cover: screensaver photo* shows the photo and weather behind glass when the playback has no cover. *Clock position* and *Weather position*: each top or bottom, left, centre or right (same position = stacked). Optionally it turns on by itself when playback starts (display on and untouched for 10 s); off by default. With several players, *Triggered by* picks which of them show it (the others stay small in the screensaver). Content (title, artist, album, app) and *Show cover* apply here too. *Date* off hides every date, also inside the clock.
 
 **Clock styles** (Clock › Content › Style): digital, analog, flip clock, wall clock, word clock (German or English grid, minutes as dots in the corners), M3 clock, Clock-Weather (weather symbol and condition next to the time, needs a weather entity), big bold with a colour gradient taken from the photo, minimal stacked. Under Appearance: font (system, light, serif, monospace, condensed, rounded) and colour (automatic or fixed).
 
@@ -148,10 +148,7 @@ four layers, inspired by Apple Weather:
 | **Windy** | gusts that swell and ease off, cloud wisps, dust in three depths | ![Windy: screensaver animation](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/weather/windy.webp) |
 | **Clear night** | twinkling stars only in dark parts of the photo, shooting stars | ![Clear night: screensaver animation](https://raw.githubusercontent.com/chochb/HA-Panel-Integration/main/docs/images/weather/clear-night.webp) |
 
-Recorded in the emulator (Shelly Wall Display XL profile) with the HA-Panel photos. Android 8 devices (X2) draw half
-the particles at 20 fps. **Try it › Test weather** shows any weather for 2 minutes while the screensaver runs,
-**Test time of day** any time of day. Repository photos that already show drops on glass are skipped while the
-animation is on.
+Recorded in the emulator (Shelly Wall Display XL profile) with the HA-Panel photos. Android 8 devices (X2) draw half the particles at 20 fps. **Screensaver › Preview › View screensaver** (from app 3.3.8) has the display build the screensaver invisibly with its own settings and send an image; content, photo source, weather and time of day can be switched just for the preview, nothing is saved. If the screensaver is running, it stays as it is; the preview is built invisibly next to it, so the choices apply then too (from app 3.3.8). **Photos › Preview** shows, per display and with its settings, the photos the screensaver picks from, each with its tags coloured by reason (weather, time of day, season, region, subject), plus the animation for the chosen weather; unsuitable Pixabay photos can be removed right there. The display does not need to be running. **Try it › Test time of day** shows any time of day for 2 minutes while the screensaver runs. Repository photos that already show drops on glass are skipped while the animation is on.
 
 </details>
 
