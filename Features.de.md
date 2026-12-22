@@ -41,4 +41,8 @@ Empfindlichkeit: höher erkennt leiser und weiter weg, löst aber öfter versehe
 
 Zweites Aktivwort: unter **Zweites Aktivwort** ein weiteres Wort wählen. Es hat eigene Empfindlichkeit, eigenen Ton, eigene Lautstärke und Farbe; die Entität **Assistent 2** legt seinen Assistenten fest (wie bei Voice PE). Beide Wörter sind gleichzeitig aktiv; Rückfragen bleiben beim Wort, mit dem das Gespräch begann.
 
+Schnelle Antworten: Streamt der Assistent seine Antwort (LLM-Gesprächsagent mit einer TTS-Engine, die Streaming kann, z. B. Home Assistant Cloud oder Piper), spricht das Display schon nach dem ersten Satz, statt auf die ganze Antwort zu warten. Andere Assistenten funktionieren wie bisher.
+
+Eigenes Aktivwort: unter **Eigenes Aktivwort** die Adresse eines microWakeWord-v2-Modells eintragen, im selben Format wie bei ESPHome: das Manifest (.json) mit dem .tflite-Modell daneben. Beide Dateien z. B. nach `/config/www/wakewords/` legen und `/local/wakewords/hey_aether.json` eintragen (eine volle http(s)-Adresse geht auch). Das Display lädt und prüft das Modell einmal; danach steht es unter dem Namen aus dem Manifest bei Aktivwort 1 oder 2 zur Wahl. Lädt es nicht, hört das Display auf das eingebaute Wort (*Okay Nabu*, Aktivwort 2 aus) und Home Assistant zeigt eine Reparatur mit dem Grund. Braucht App 3.3.9b3 oder neuer.
+
 <!-- /help:voice -->

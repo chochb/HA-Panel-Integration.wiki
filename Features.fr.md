@@ -41,4 +41,8 @@ Une sensibilité élevée détecte une voix plus faible ou plus éloignée, mais
 
 Deuxième mot d’activation : choisissez un autre mot sous **Deuxième mot d'activation**. Il a sa propre sensibilité, son, volume et couleur, et l’entité **Assistant 2** choisit son assistant (comme Voice PE). Les deux mots sont actifs en même temps ; les questions de suivi restent liées au mot qui a lancé la conversation.
 
+Réponses rapides : si l’assistant diffuse sa réponse en continu (agent de conversation LLM avec un moteur TTS compatible streaming, p. ex. Home Assistant Cloud ou Piper), l’écran commence à parler dès la première phrase au lieu d’attendre la réponse complète. Les autres assistants fonctionnent comme avant.
+
+Mot d'activation personnalisé : sous **Mot d'activation personnalisé**, saisissez l'adresse d'un modèle microWakeWord v2, au même format qu'ESPHome : le manifeste (.json) avec le modèle .tflite à côté. Placez les deux fichiers p. ex. dans `/config/www/wakewords/` et saisissez `/local/wakewords/hey_aether.json` (une adresse http(s) complète fonctionne aussi). L'écran télécharge et vérifie le modèle une fois ; il apparaît ensuite sous le nom du manifeste comme mot 1 ou 2. S'il ne se charge pas, l'écran écoute le mot intégré (*Okay Nabu*, mot 2 désactivé) et Home Assistant affiche une réparation avec la raison. Nécessite l'app 3.3.9b3 ou plus récente.
+
 <!-- /help:voice -->

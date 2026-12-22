@@ -41,4 +41,8 @@ Una sensibilità più alta rileva voci più deboli o più lontane, ma può attiv
 
 Seconda parola di attivazione: scegli un'altra parola in **Seconda parola di attivazione**. Ha sensibilità, suono, volume e colore propri, e l'entità **Assistente 2** seleziona il suo assistente (come Voice PE). Entrambe le parole sono attive insieme; le domande successive restano legate alla parola che ha avviato la conversazione.
 
+Risposte rapide: se l’assistente trasmette la risposta in streaming (agente di conversazione LLM con un motore TTS che supporta lo streaming, ad es. Home Assistant Cloud o Piper), il display inizia a parlare dopo la prima frase invece di attendere l’intera risposta. Gli altri assistenti funzionano come prima.
+
+Parola di attivazione personalizzata: in **Parola di attivazione personalizzata** inserisci l'indirizzo di un modello microWakeWord v2, nello stesso formato di ESPHome: il manifest (.json) con il modello .tflite accanto. Metti entrambi i file ad es. in `/config/www/wakewords/` e inserisci `/local/wakewords/hey_aether.json` (va bene anche un indirizzo http(s) completo). Il display scarica e verifica il modello una volta; poi compare con il nome del manifest come parola 1 o 2. Se non si carica, il display ascolta la parola integrata (*Okay Nabu*, parola 2 spenta) e Home Assistant mostra una riparazione con il motivo. Richiede l'app 3.3.9b3 o successiva.
+
 <!-- /help:voice -->
