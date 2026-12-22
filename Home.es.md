@@ -21,6 +21,7 @@ HA Panel muestra tus paneles de Home Assistant **de forma nativa** en cualquier 
 | usar voz, proxy Bluetooth o cámara | [Funciones](Features) |
 | cuidar la batería de una tableta | [Automatización de batería](Battery-Automation) |
 | usar un Sonoff NSPanel Pro | [NSPanel Pro](NSPanel-Pro) |
+| usar una pantalla táctil ESP32 (experimental) | [Pantallas ESP](ESP-Displays) |
 | probar primero las versiones nuevas | [Canal beta](Beta-Channel) |
 | volver a la app original o desinstalar | [App original y desinstalación](Stargate-and-Uninstall) |
 | resolver un problema | [Solución de problemas](Troubleshooting) |

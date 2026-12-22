@@ -16,6 +16,7 @@
 - [Battery automation (tablets)](Battery-Automation)
 - [Original app and uninstall](Stargate-and-Uninstall)
 - [Sonoff NSPanel Pro](NSPanel-Pro)
+- [ESP displays (experimental)](ESP-Displays)
 - [Beta channel](Beta-Channel)
 - [Troubleshooting](Troubleshooting)
 - [Reporting issues](Reporting-Issues)
